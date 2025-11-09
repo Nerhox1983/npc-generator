@@ -1,0 +1,21 @@
+{
+  "layers": [
+    { "name": "body", "zIndex": 0, "displayName": "Cuerpo" },
+    { "name": "clothes", "zIndex": 1, "displayName": "Ropa" },
+    { "name": "hair", "zIndex": 2, "displayName": "Pelo" }
+  ],
+  "options": {
+    "body": [
+      { "id": "body_male", "name": "Masculino", "file": "/assets/body/male.png" },
+      { "id": "body_female", "name": "Femenino", "file": "/assets/body/female.png" }
+    ],
+    "clothes": [
+      { "id": "shirt_blue", "name": "Camisa Azul", "file": "/assets/clothes/shirt_blue.png" },
+      { "id": "shirt_red", "name": "Camisa Roja", "file": "/assets/clothes/shirt_red.png" }
+    ],
+    "hair": [
+      { "id": "hair_long", "name": "Pelo Largo", "file": "/assets/hair/hair_long.png" },
+      { "id": "hair_short", "name": "Pelo Corto", "file": "/assets/hair/hair_short.png" }
+    ]
+  }
+}
