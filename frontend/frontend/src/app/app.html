@@ -16,3 +16,17 @@
 
 <!-- Este router-outlet es importante, no lo borres. Angular lo usa para el enrutamiento. -->
 <router-outlet />
+<h1>{{ title }}</h1>
+
+<h2>Capas Disponibles</h2>
+
+<!-- 
+  Usamos la directiva *ngIf para mostrar este bloque solo si el array 'layers' tiene elementos.
+  Luego, usamos *ngFor para crear un elemento <li> por cada 'layer' en nuestro array.
+  Finalmente, mostramos la propiedad 'displayName' de cada capa.
+-->
+<ul *ngIf="layers.length > 0">
+  <li *ngFor="let layer of layers">
+    {{ layer.displayName }} (z-index: {{ layer.zIndex }})
+  </li>
+</ul>
