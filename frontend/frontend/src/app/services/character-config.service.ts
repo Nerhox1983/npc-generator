@@ -6,7 +6,7 @@ import { Observable } from 'rxjs';
 // La ruta relativa se basa en la estructura de tu proyecto.
 // Si los modelos están en otra parte (ej: dentro de 'frontend/src/app/models'),
 // deberás ajustar esta ruta.
-import { CharacterConfig } from '../../../../../backend/character-config';
+import { CharacterConfig } from '../models/character-config';
 
 @Injectable({
   providedIn: 'root'

@@ -21,17 +21,23 @@ app.use('/assets', express.static(path.join(__dirname, 'assets')));
 
 // Endpoint principal para obtener la configuración de los assets.
 // Cuando el frontend haga una petición GET a http://localhost:3000/api/config,
-// este código se ejecutará.
-app.get('/api/config', (req, res) => {
+// este código se ejecutará. Lo cambiamos a '/api/character-config' para que coincida con el frontend.
+app.get('/api/character-config', (req, res) => {
   // Le decimos que envíe el archivo 'assets.json' como respuesta.
   // Usamos path.join para construir la ruta al archivo de forma segura.
   res.sendFile(path.join(__dirname, 'assets.json'));
+});
+
+// Añadimos una ruta para la raíz '/' para evitar el error 404.
+// Ahora, cuando visites http://localhost:3000, verás este mensaje.
+app.get('/', (req, res) => {
+  res.send('<h1>Backend del Generador de NPC</h1><p>¡El servidor está funcionando correctamente!</p>');
 });
 
 // 5. Iniciar el servidor para que empiece a escuchar peticiones
 app.listen(PORT, () => {
   console.log(`🚀 Servidor backend iniciado y escuchando en http://localhost:${PORT}`);
   console.log('Endpoints disponibles:');
-  console.log(`  - Configuración: http://localhost:${PORT}/api/config`);
+  console.log(`  - Configuración: http://localhost:${PORT}/api/character-config`);
   console.log(`  - Assets: http://localhost:${PORT}/assets/<nombre_carpeta>/<nombre_archivo.png>`);
 });
