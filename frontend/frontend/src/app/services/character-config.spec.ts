@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
-import { CharacterConfig } from '../models/character-config';
+//import { CharacterConfig } from '../models/character-config';
 
 @Injectable({
   providedIn: 'root'

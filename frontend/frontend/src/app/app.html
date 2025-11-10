@@ -1,32 +1,17 @@
-<main class="content">
-  <h1>Generador de Personajes 2D</h1>
+<h1>Generador de Personajes 2D</h1>
 
-  <div class="generator-layout">
-    <div class="options-panel">
-      <!-- Aquí irán los menús para seleccionar las partes del personaje -->
-      <p>Opciones de Personaje</p>
-    </div>
-
-    <div class="preview-panel">
-      <!-- Aquí se mostrará el personaje -->
-      <p>Vista Previa</p>
-    </div>
+<div class="container">
+  <div class="options-panel">
+    <h2>Opciones de Personaje</h2>
+    <!-- 
+      Iteramos sobre el primer nivel del árbol y pasamos cada nodo
+      a nuestro componente recursivo 'app-tree-node'.
+    -->
+    <app-tree-node *ngFor="let rootNode of categoryTree" [node]="rootNode"></app-tree-node>
   </div>
-</main>
 
-<!-- Este router-outlet es importante, no lo borres. Angular lo usa para el enrutamiento. -->
-<router-outlet />
-<h1>{{ title }}</h1>
-
-<h2>Capas Disponibles</h2>
-
-<!-- 
-  Usamos la directiva *ngIf para mostrar este bloque solo si el array 'layers' tiene elementos.
-  Luego, usamos *ngFor para crear un elemento <li> por cada 'layer' en nuestro array.
-  Finalmente, mostramos la propiedad 'displayName' de cada capa.
--->
-<ul *ngIf="layers.length > 0">
-  <li *ngFor="let layer of layers">
-    {{ layer.displayName }} (z-index: {{ layer.zIndex }})
-  </li>
-</ul>
+  <div class="preview-panel">
+    <h2>Vista Previa</h2>
+    <!-- Aquí irán las imágenes del personaje -->
+  </div>
+</div>

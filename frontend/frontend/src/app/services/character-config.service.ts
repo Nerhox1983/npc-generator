@@ -6,7 +6,7 @@ import { Observable } from 'rxjs';
 // La ruta relativa se basa en la estructura de tu proyecto.
 // Si los modelos están en otra parte (ej: dentro de 'frontend/src/app/models'),
 // deberás ajustar esta ruta.
-import { CharacterConfig } from '../models/character-config';
+import { CategoryNode } from '../models/category-node.model';
 
 @Injectable({
   providedIn: 'root'
@@ -20,7 +20,7 @@ export class CharacterConfigService {
   constructor(private http: HttpClient) { }
 
   /** Obtiene la configuración de personajes desde el servidor */
-  getConfig(): Observable<CharacterConfig> {
-    return this.http.get<CharacterConfig>(this.configUrl);
+  getConfig(): Observable<CategoryNode[]> {
+    return this.http.get<CategoryNode[]>(this.configUrl);
   }
 }

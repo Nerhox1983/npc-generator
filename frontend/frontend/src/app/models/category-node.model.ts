@@ -1,0 +1,12 @@
+export interface CategoryNode {
+  id: string;          // Identificador único, ej: "legs"
+  name: string;        // Nombre para mostrar, ej: "Legs"
+  children?: CategoryNode[]; // Sub-categorías (recursividad aquí)
+  options?: Option[];      // Opciones finales si no hay más hijos
+}
+
+export interface Option {
+  id: string;          // Identificador único, ej: "pants_gray"
+  name: string;        // Nombre para el radio button, ej: "Gray"
+  image: string;       // Ruta a la imagen de vista previa
+}

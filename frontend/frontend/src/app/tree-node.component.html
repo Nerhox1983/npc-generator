@@ -1,0 +1,22 @@
+<div class="node-header">
+  <button (click)="toggleExpand()" *ngIf="node.children && node.children.length > 0">
+    {{ isExpanded ? '▼' : '►' }}
+  </button>
+  <span>{{ node.name }}</span>
+</div>
+
+<div class="node-content" *ngIf="isExpanded">
+  <div *ngIf="node.children" class="children-container">
+    <app-tree-node *ngFor="let childNode of node.children" [node]="childNode"></app-tree-node>
+  </div>
+
+  <div *ngIf="node.options" class="options-container">
+    <div *ngFor="let option of node.options" class="option-item">
+      <input type="radio" [name]="node.id" [value]="option.id" [id]="option.id">
+      <label [for]="option.id">
+        <img *ngIf="option.image" [src]="'http://localhost:3000' + option.image" [alt]="option.name" class="option-preview-image">
+        <span>{{ option.name }}</span>
+      </label>
+    </div>
+  </div>
+</div>
