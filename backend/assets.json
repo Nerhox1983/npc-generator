@@ -3,7 +3,11 @@
     "id": "body",
     "name": "Body",
     "children": [
-      { "id": "body_male", "name": "Male", "options": [] },
+      { 
+        "id": "body_male", "name": "Male", "options": [        
+          { 
+            "id": "male_body_light", "name": "Light", "image": "/assets/previews/body/male_body_light.png" }
+      ] },
       { "id": "body_female", "name": "Female", "options": [] }
     ]
   },
@@ -11,6 +15,13 @@
     "id": "head",
     "name": "Head",
     "children": [
+      {
+        "id": "Heads",
+        "name": "Human Heads",
+        "options": [
+          { "id": "male_human_light", "name": "Light", "image": "/assets/previews/head/human/male_human_light.png" }         
+        ]
+      },
       {
         "id": "eye_color",
         "name": "Eye Color",
