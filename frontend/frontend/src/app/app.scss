@@ -1,0 +1,23 @@
+.character-preview {
+  // 1. Establece este div como el marco de referencia para sus hijos.
+  position: relative;
+
+  // 2. Dale un tamaño fijo para que las capas se alineen correctamente.
+  width: 256px; // Ajusta al tamaño de tus imágenes de personaje
+  height: 256px; // Ajusta al tamaño de tus imágenes de personaje
+  border: 1px solid #ddd; // Un borde sutil para ver el área
+}
+
+.character-layer {
+  // 3. Saca la imagen del flujo normal y la posiciona relativa al .character-preview.
+  position: absolute;
+
+  // 4. Alinea todas las imágenes en la esquina superior izquierda del contenedor.
+  top: 0;
+  left: 0;
+
+  // 5. (Pro-Tip) Esto evita que las imágenes pixel-art se vean borrosas.
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+}
