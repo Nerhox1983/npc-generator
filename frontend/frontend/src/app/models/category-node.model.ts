@@ -4,6 +4,7 @@ export interface CategoryNode {
   children?: CategoryNode[]; // Sub-categorías (recursividad aquí)
   renderLayer?: string;    // Nombre de la capa de renderizado, ej: "body", "eyes"
   zIndex?: number;         // Orden de apilamiento (números más altos van encima)
+  dependsOn?: { layer: string, optionIdPrefix: string }; // Dependencia condicional
   options?: Option[];      // Opciones finales si no hay más hijos
 }
 

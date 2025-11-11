@@ -25,6 +25,22 @@
             "file": "/assets/character/shirts/polo.png"
           }
         ]
+      },
+      {
+        "id": "female_tops",
+        "name": "Female Tops",
+        "renderLayer": "top", 
+        "zIndex": 2,
+        "options": [
+          { "id": "top_bra", "name": "Bra", "image": "/assets/previews/top/sports/female_adult_bra_pink.png", 
+          "file": "/assets/character/top/sports/female_adult_bra_pink.png" },
+          { "id": "top_bra", "name": "Bra", "image": "/assets/previews/top/sports/female_adult_bra_red.png", 
+          "file": "/assets/character/top/sports/female_adult_bra_red.png" },
+          { "id": "top_bra", "name": "Bra", "image": "/assets/previews/top/sports/female_adult_bra_white.png", 
+          "file": "/assets/character/top/sports/female_adult_bra_white.png" },
+          { "id": "top_vest", "name": "Vest", "image": "/assets/previews/top/vest.png", "file": "/assets/character/tops/vest.png" }
+        ],
+        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
       }
     ]
   },
@@ -34,18 +50,10 @@
     "children": [
       {
         "id": "Heads",
-        "name": "Human Heads",
-        "renderLayer": "head", "zIndex": 3,
+        "name": "Human Heads", "renderLayer": "head", "zIndex": 3,
         "options": [
-          { "id": "male_human_light", "name": "Male Light", "image": "/assets/previews/head/human/male_human_light.png", "file": "/assets/character/head/human/male_human_light.png" }          
-        ]
-      },
-            {
-        "id": "Heads",
-        "name": "Human Heads",
-        "renderLayer": "head", "zIndex": 3,
-        "options": [          
-          { "id": "female_human_light", "name": "Light", "image": "/assets/previews/head/human/female_human_light.png", "file": "/assets/character/head/human/female_human_light.png" }         
+          { "id": "male_human_light", "name": "Male Light", "image": "/assets/previews/head/human/male_human_light.png", "file": "/assets/character/head/human/male_human_light.png" },
+          { "id": "female_human_light", "name": "Female Light", "image": "/assets/previews/head/human/female_human_light.png", "file": "/assets/character/head/human/female_human_light.png" }
         ]
       },
       {

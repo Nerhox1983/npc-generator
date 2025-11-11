@@ -1,26 +1,27 @@
-<div class="node-header">
-  <button (click)="toggleExpand()" *ngIf="node.children && node.children.length > 0">
-    {{ isExpanded ? '▼' : '►' }}
-  </button>
-  <span>{{ node.name }}</span>
-</div>
-
-<div class="node-content" *ngIf="isExpanded">
-  <div *ngIf="node.children" class="children-container">
-    <!-- 
-      Añadimos el binding (optionSelected). Cuando un hijo emita un evento, 
-      lo capturamos y lo volvemos a emitir hacia arriba.
-    -->
-    <app-tree-node *ngFor="let childNode of node.children" [node]="childNode" (optionSelected)="optionSelected.emit($event)"></app-tree-node>
+<ng-container *ngIf="isVisible">
+  <div class="node-header">
+    <button (click)="toggleExpand()" *ngIf="node.children && node.children.length > 0">
+      {{ isExpanded ? '▼' : '►' }}
+    </button>
+    <span>{{ node.name }}</span>
   </div>
 
-  <div *ngIf="node.options" class="options-container">
-    <div *ngFor="let option of node.options" class="option-item">
-      <input type="radio" [name]="node.id" [value]="option.id" [id]="option.id" (change)="onSelectionChange(option)">
-      <label [for]="option.id">
-        <img *ngIf="option.image" [src]="'http://localhost:3000' + option.image" [alt]="option.name" class="option-preview-image">
-        <span>{{ option.name }}</span>
-      </label>
+  <div class="node-content" *ngIf="isExpanded">
+    <div *ngIf="node.children" class="children-container">
+      <!-- 
+        Añadimos el binding (optionSelected) y pasamos el characterState a los hijos.
+      -->
+      <app-tree-node *ngFor="let childNode of node.children" [node]="childNode" [characterState]="characterState" (optionSelected)="optionSelected.emit($event)"></app-tree-node>
+    </div>
+
+    <div *ngIf="node.options" class="options-container">
+      <div *ngFor="let option of node.options" class="option-item">
+        <input type="radio" [name]="node.id" [value]="option.id" [id]="option.id" (change)="onSelectionChange(option)">
+        <label [for]="option.id">
+          <img *ngIf="option.image" [src]="'http://localhost:3000' + option.image" [alt]="option.name" class="option-preview-image">
+          <span>{{ option.name }}</span>
+        </label>
+      </div>
     </div>
   </div>
-</div>
+</ng-container>

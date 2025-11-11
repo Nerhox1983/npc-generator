@@ -19,6 +19,7 @@
     <app-tree-node 
       *ngFor="let rootNode of categoryTree" 
       [node]="rootNode"
+      [characterState]="characterState"
       (optionSelected)="onOptionSelected($event)">
     </app-tree-node>
   </div>
