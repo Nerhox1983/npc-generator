@@ -29,16 +29,16 @@
       {
         "id": "female_tops",
         "name": "Female Tops",
-        "renderLayer": "top", 
-        "zIndex": 2,
+        "renderLayer": "top",
+        "zIndex": 1,
         "options": [
           { "id": "top_bra", "name": "Bra", "image": "/assets/previews/top/sports/female_adult_bra_pink.png", 
           "file": "/assets/character/top/sports/female_adult_bra_pink.png" },
           { "id": "top_bra", "name": "Bra", "image": "/assets/previews/top/sports/female_adult_bra_red.png", 
           "file": "/assets/character/top/sports/female_adult_bra_red.png" },
           { "id": "top_bra", "name": "Bra", "image": "/assets/previews/top/sports/female_adult_bra_white.png", 
-          "file": "/assets/character/top/sports/female_adult_bra_white.png" },
-          { "id": "top_vest", "name": "Vest", "image": "/assets/previews/top/vest.png", "file": "/assets/character/tops/vest.png" }
+          "file": "/assets/character/top/sports/female_adult_bra_white.png" }
+          
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
       },
@@ -54,6 +54,18 @@
           "file": "/assets/character/bottom/sports/female_adult_bikini_red.png" },
           { "id": "bottom_bikini", "name": "Bikini", "image": "/assets/previews/bottom/sports/female_adult_bikini_white.png", 
           "file": "/assets/character/bottom/sports/female_adult_bikini_white.png" }
+          
+        ],
+        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
+      },
+      {
+        "id": "female_torso",
+        "name": "One Piece",
+        "renderLayer": "torso", 
+        "zIndex": 2,
+        "options": [
+          { "id": "bottom_bikini", "name": "Bikini", "image": "/assets/previews/torso/sports/female_adult_onepieceswimsuit_white.png", 
+          "file": "/assets/character/torso/sports/female_adult_onepieceswimsuit_white.png" }          
           
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
