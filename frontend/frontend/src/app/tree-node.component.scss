@@ -6,8 +6,8 @@
   display: flex;
   align-items: center;
   cursor: pointer;
-  font-size: 1.25rem; /* Aumentamos el tamaño del texto de la categoría */
-  padding: 4px 0; /* Añadimos un poco de espacio vertical */
+  font-size: 1rem; /* Tamaño de fuente estándar para las categorías */
+  padding: 2px 0; /* Reducimos el espacio vertical */
 
   button {
     margin-right: 8px;
@@ -23,14 +23,14 @@
 .option-item {
   display: flex;
   align-items: center;
-  margin: 4px 0;
-  font-size: 1.1rem; /* Aumentamos el tamaño del texto de la opción */
+  margin: 2px 0; /* Reducimos el margen vertical */
+  font-size: 0.9rem; /* Reducimos el tamaño del texto de la opción */
 
   label { display: flex; align-items: center; cursor: pointer; }
 
   .option-preview-image { 
-    width: 32px; /* Hacemos la imagen de previsualización más grande */
-    height: 32px; 
-    margin-right: 12px; /* Aumentamos el espacio entre la imagen y el texto */
+    width: 24px; /* Volvemos a un tamaño de previsualización más compacto */
+    height: 24px; 
+    margin-right: 8px; /* Reducimos el espacio entre la imagen y el texto */
   }
 }
