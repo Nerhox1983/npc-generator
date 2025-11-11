@@ -23,15 +23,33 @@
 
 /* 2. El contenedor principal de contenido */
 .container {
-  display: flex; /* Usamos Flexbox aquí solo para las dos columnas */
-  gap: 2rem;
+  display: flex;
+  flex-direction: column; /* Apila la barra de acciones y el contenido principal verticalmente */
+  gap: 1rem; /* Espacio entre la barra de acciones y el contenido */
   padding: 2rem;
-  overflow: hidden; /* Previene scrolls inesperados en el contenedor */
+  overflow: hidden; /* Contiene el layout para evitar scrolls inesperados */
+}
+
+/* Nueva barra de acciones */
+.actions-bar {
+  flex-shrink: 0; /* Evita que la barra se encoja */
+}
+
+/* Contenedor para los dos paneles principales */
+.main-content {
+  display: flex;
+  gap: 2rem; /* Mantiene el espacio entre los paneles */
+  flex-grow: 1; /* Ocupa todo el espacio vertical restante */
+  overflow: hidden; /* Clave para que los scrolls internos funcionen */
 }
 
 /* 3. El panel de la vista previa (izquierda) */
 .preview-panel {
   /* No necesita 'sticky' ni nada complejo. Simplemente se queda en su sitio. */
+}
+
+.download-button {
+  /* El botón ya no necesita estilos de ancho o margen específicos aquí */
 }
 
 /* 4. El panel de opciones (derecha) - ¡LA CLAVE! */

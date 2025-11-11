@@ -4,26 +4,32 @@
 </header>
 
 <div class="container">
-  <div class="preview-panel">
-    <h2>Vista Previa</h2>
-    <div class="character-preview">
-      <!-- Iteramos sobre las opciones seleccionadas y mostramos su imagen final -->
-      <!-- La posición absoluta y el z-index se manejarán con CSS -->
-      <img *ngFor="let layer of selectedLayers" [src]="'http://localhost:3000' + layer.option.file" class="character-layer" [style.zIndex]="layer.zIndex">
-    </div>
+  <div class="actions-bar">
+    <button (click)="downloadSpriteSheet()" class="download-button">Descargar Sprite</button>
   </div>
 
-  <div class="options-panel">
-    <h2>Opciones de Personaje</h2>
-    <!-- 
-      Iteramos sobre el primer nivel del árbol y pasamos cada nodo
-      a nuestro componente recursivo 'app-tree-node'.
-    -->
-    <app-tree-node 
-      *ngFor="let rootNode of categoryTree" 
-      [node]="rootNode"
-      [characterState]="characterState"
-      (optionSelected)="onOptionSelected($event)">
-    </app-tree-node>
+  <div class="main-content">
+    <div class="preview-panel">
+      <h2>Vista Previa</h2>
+      <div class="character-preview">
+        <!-- Iteramos sobre las opciones seleccionadas y mostramos su imagen final -->
+        <!-- La posición absoluta y el z-index se manejarán con CSS -->
+        <img *ngFor="let layer of selectedLayers" [src]="'http://localhost:3000' + layer.option.file" class="character-layer" [style.zIndex]="layer.zIndex">
+      </div>
+    </div>
+
+    <div class="options-panel">
+      <h2>Opciones de Personaje</h2>
+      <!-- 
+        Iteramos sobre el primer nivel del árbol y pasamos cada nodo
+        a nuestro componente recursivo 'app-tree-node'.
+      -->
+      <app-tree-node 
+        *ngFor="let rootNode of categoryTree" 
+        [node]="rootNode"
+        [characterState]="characterState"
+        (optionSelected)="onOptionSelected($event)">
+      </app-tree-node>
+    </div>
   </div>
 </div>

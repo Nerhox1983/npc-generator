@@ -44,4 +44,52 @@ export class AppComponent implements OnInit {
   get selectedLayers() {
     return Object.values(this.characterState);
   }
+
+  // 2. Creamos la función de descarga, que será asíncrona para poder esperar a que las imágenes se carguen.
+  async downloadSpriteSheet() {
+    const canvas = document.createElement('canvas');
+    const ctx = canvas.getContext('2d');
+
+    if (!ctx) {
+      console.error('No se pudo obtener el contexto del canvas.');
+      return;
+    }
+
+    // Definimos el tamaño del canvas (debe coincidir con el tamaño de tus sprites)
+    const spriteWidth = 256;
+    const spriteHeight = 256;
+    canvas.width = spriteWidth;
+    canvas.height = spriteHeight;
+
+    // 3. Ordenamos las capas por zIndex para dibujarlas en el orden correcto (cuerpo primero, luego ropa, etc.)
+    const sortedLayers = this.selectedLayers.sort((a, b) => a.zIndex - b.zIndex);
+
+    // 4. Creamos una función para cargar una imagen, que devuelve una Promesa
+    const loadImage = (src: string): Promise<HTMLImageElement> => {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.crossOrigin = 'Anonymous'; // Necesario si las imágenes vienen de otro dominio
+        img.onload = () => resolve(img);
+        img.onerror = reject;
+        img.src = src;
+      });
+    };
+
+    // 5. Dibujamos cada capa en el canvas, una por una
+    for (const layer of sortedLayers) {
+      const imageUrl = `http://localhost:3000${layer.option.file}`;
+      try {
+        const image = await loadImage(imageUrl);
+        ctx.drawImage(image, 0, 0, spriteWidth, spriteHeight);
+      } catch (error) {
+        console.error(`Error al cargar la capa: ${imageUrl}`, error);
+      }
+    }
+
+    // 6. Creamos un enlace temporal para descargar la imagen del canvas
+    const link = document.createElement('a');
+    link.download = 'mi-personaje.png';
+    link.href = canvas.toDataURL('image/png');
+    link.click();
+  }
 }
