@@ -1,6 +1,15 @@
 <h1>Generador de Personajes 2D</h1>
 
 <div class="container">
+  <div class="preview-panel">
+    <h2>Vista Previa</h2>
+    <div class="character-preview">
+      <!-- Iteramos sobre las opciones seleccionadas y mostramos su imagen final -->
+      <!-- La posición absoluta y el z-index se manejarán con CSS -->
+      <img *ngFor="let layer of selectedLayers" [src]="'http://localhost:3000' + layer.option.file" class="character-layer" [style.zIndex]="layer.zIndex">
+    </div>
+  </div>
+
   <div class="options-panel">
     <h2>Opciones de Personaje</h2>
     <!-- 
@@ -12,14 +21,5 @@
       [node]="rootNode"
       (optionSelected)="onOptionSelected($event)">
     </app-tree-node>
-  </div>
-
-  <div class="preview-panel">
-    <h2>Vista Previa</h2>
-    <div class="character-preview">
-      <!-- Iteramos sobre las opciones seleccionadas y mostramos su imagen final -->
-      <!-- La posición absoluta y el z-index se manejarán con CSS -->
-      <img *ngFor="let layer of selectedLayers" [src]="'http://localhost:3000' + layer.option.file" class="character-layer" [style.zIndex]="layer.zIndex">
-    </div>
   </div>
 </div>

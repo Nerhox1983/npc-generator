@@ -1,3 +1,27 @@
+/* Estilos para el contenedor principal */
+.container {
+  display: flex; /* 1. Activa el modo Flexbox para alinear los hijos horizontalmente. */
+  align-items: flex-start; /* Alinea los paneles en la parte superior. */
+  gap: 2rem; /* Añade un espacio de 32px entre los paneles. */
+  height: calc(100vh - 100px); /* 2. Ocupa toda la altura de la pantalla menos un margen para el título. */
+}
+
+/* Estilos para el panel de la izquierda (Vista Previa) */
+.preview-panel {
+  /* 3. La vista previa se mantendrá fija en su lugar. */
+  position: sticky;
+  top: 20px; /* Un pequeño margen desde la parte superior. */
+}
+
+/* Estilos para el panel de la derecha (Opciones) */
+.options-panel {
+  flex: 1; /* 4. Ocupa todo el espacio restante. */
+  overflow-y: auto; /* 5. Si el contenido es más alto que el panel, muestra una barra de scroll. */
+  height: 100%; /* Ocupa toda la altura disponible que le da el .container. */
+}
+
+/* --- Estilos existentes --- */
+
 .character-preview {
   // 1. Establece este div como el marco de referencia para sus hijos.
   position: relative;
