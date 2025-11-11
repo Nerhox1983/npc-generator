@@ -1,21 +1,30 @@
 [
   {
-    "id": "body",
+    "id": "body_and_torso",
     "name": "Body",
     "children": [
       { 
-        "id": "body_male", "name": "Male", "renderLayer": "body", "zIndex": 0, 
-        "options": 
-        [        
-          { "id": "male_body_light", "name": "Light", "image": "/assets/previews/body/male_body_light.png", "file": "/assets/character/body/male_body_light.png" }
-        ] 
+        "id": "base_body",
+        "name": "Base Body",
+        "renderLayer": "body",
+        "zIndex": 0,
+        "options": [
+          { "id": "male_body_light", "name": "Male Light", "image": "/assets/previews/body/male_body_light.png", "file": "/assets/character/body/male_body_light.png" },
+          { "id": "female_body_light", "name": "Female Light", "image": "/assets/previews/body/female_body_light.png", "file": "/assets/character/body/female_body_light.png" }
+        ]
       },
-      { 
-        "id": "body_female", "name": "Female", "renderLayer": "body", 
-        "options": 
-        [
-          { "id": "female_body_light", "name": "Light", "image": "/assets/previews/body/female_body_light.png", "file": "/assets/character/body/female_body_light.png"           }
-        ]         
+      {
+        "id": "shirts",
+        "name": "Shirts",
+        "renderLayer": "shirt", 
+        "zIndex": 2,
+        "options": [
+          { 
+            "id": "shirt_polo", "name": "Polo", 
+            "image": "/assets/previews/shirts/polo.png",
+            "file": "/assets/character/shirts/polo.png"
+          }
+        ]
       }
     ]
   },
@@ -26,7 +35,7 @@
       {
         "id": "Heads",
         "name": "Human Heads",
-        "renderLayer": "head", "zIndex": 1,
+        "renderLayer": "head", "zIndex": 3,
         "options": [
           { "id": "male_human_light", "name": "Male Light", "image": "/assets/previews/head/human/male_human_light.png", "file": "/assets/character/head/human/male_human_light.png" }          
         ]
@@ -34,7 +43,7 @@
             {
         "id": "Heads",
         "name": "Human Heads",
-        "renderLayer": "head", "zIndex": 1,
+        "renderLayer": "head", "zIndex": 3,
         "options": [          
           { "id": "female_human_light", "name": "Light", "image": "/assets/previews/head/human/female_human_light.png", "file": "/assets/character/head/human/female_human_light.png" }         
         ]
@@ -42,24 +51,11 @@
       {
         "id": "eye_color",
         "name": "Eye Color",
-        "renderLayer": "eyes", "zIndex": 2,
+        "renderLayer": "eyes", "zIndex": 4,
         "options": [
           { "id": "eye_black", "name": "Black", "image": "/assets/previews/eyes/black.png", "file": "/assets/character/eyes/black.png" },
           { "id": "eye_blue", "name": "Blue", "image": "/assets/previews/eyes/blue.png", "file": "/assets/character/eyes/blue.png" },
           { "id": "eye_green", "name": "Green", "image": "/assets/previews/eyes/green.png", "file": "/assets/character/eyes/green.png" }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "torso",
-    "name": "Torso",
-    "children": [
-      {
-        "id": "shirts",
-        "name": "Shirts",
-        "options": [
-          { "id": "shirt_polo", "name": "Polo", "image": "/assets/previews/shirts/polo.png" }
         ]
       }
     ]
@@ -71,6 +67,8 @@
       {
         "id": "pants",
         "name": "Pants",
+        "renderLayer": "pants",
+        "zIndex": 1,
         "options": [
           { "id": "pants_gray", "name": "Gray", "image": "/assets/previews/pants/gray.png" },
           { "id": "pants_green", "name": "Green", "image": "/assets/previews/pants/green.png" }
