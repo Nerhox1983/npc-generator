@@ -41,6 +41,22 @@
           { "id": "top_vest", "name": "Vest", "image": "/assets/previews/top/vest.png", "file": "/assets/character/tops/vest.png" }
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
+      },
+      {
+        "id": "female_bottoms",
+        "name": "Female Bottoms",
+        "renderLayer": "bottom", 
+        "zIndex": 2,
+        "options": [
+          { "id": "bottom_bikini", "name": "Bikini", "image": "/assets/previews/bottom/sports/female_adult_bikini_pink.png", 
+          "file": "/assets/character/bottom/sports/female_adult_bikini_pink.png" },
+          { "id": "bottom_bikini", "name": "Bikini", "image": "/assets/previews/bottom/sports/female_adult_bikini_red.png", 
+          "file": "/assets/character/bottom/sports/female_adult_bikini_red.png" },
+          { "id": "bottom_bikini", "name": "Bikini", "image": "/assets/previews/bottom/sports/female_adult_bikini_white.png", 
+          "file": "/assets/character/bottom/sports/female_adult_bikini_white.png" }
+          
+        ],
+        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
       }
     ]
   },
