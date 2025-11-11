@@ -1,1 +1,42 @@
 /* You can add global styles to this file, and also import other style files */
+
+/* 1. Definir la fuente de Pixel Art */
+@font-face {
+  font-family: 'PixelFont'; /* Le damos un nombre a nuestra fuente */
+  src: url('assets/fonts/vcr_osd_mono.ttf') format('truetype'); /* ¡Asegúrate de que este nombre coincida con tu archivo! */
+}
+
+/* 2. Definir la paleta de colores como variables CSS */
+:root {
+  --background-color: #1a1c2c; /* Fondo oscuro */
+  --text-color: #e0e0e0;       /* Texto principal claro */
+  --primary-color: #5d576b;    /* Color para paneles y fondos secundarios */
+  --accent-color: #ffcc00;      /* Color de acento para títulos o elementos importantes */
+  --border-color: #444;       /* Color para bordes sutiles */
+}
+
+/* 3. Aplicar los estilos globalmente */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'PixelFont', monospace; /* Usamos nuestra fuente pixelada como principal */
+  margin: 0;
+  /* Quitamos el padding de aquí para que el banner pueda ocupar todo el ancho */
+
+  /* ¡Truco clave! Esto asegura que las fuentes se vean nítidas y no borrosas */
+  font-smooth: never;
+  -webkit-font-smoothing: none;
+}
+
+h1, h2, h3 {
+  color: var(--accent-color);
+  letter-spacing: 1px; /* Un poco de espacio entre letras mejora la legibilidad */
+}
+
+button {
+  font-family: 'PixelFont', monospace; /* Asegurarse de que los botones también usen la fuente */
+  background-color: var(--primary-color);
+  color: var(--text-color);
+  border: 2px solid var(--border-color);
+  padding: 8px 16px;
+}

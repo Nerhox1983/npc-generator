@@ -1,9 +1,24 @@
+/* Estilos para el nuevo banner */
+.app-header {
+  width: 100%;
+  height: 180px; /* La altura que definimos */
+  background-image: url('../assets/images/banner.png'); /* Ruta relativa al banner */
+  background-size: cover; /* Asegura que la imagen cubra todo el espacio, puede recortar un poco los lados */
+  background-position: center; /* Centra la imagen */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 2px solid var(--border-color); /* Usa el color de borde de tu paleta global */
+}
+
 /* Estilos para el contenedor principal */
 .container {
   display: flex; /* 1. Activa el modo Flexbox para alinear los hijos horizontalmente. */
   align-items: flex-start; /* Alinea los paneles en la parte superior. */
   gap: 2rem; /* Añade un espacio de 32px entre los paneles. */
-  height: calc(100vh - 100px); /* 2. Ocupa toda la altura de la pantalla menos un margen para el título. */
+  /* 2. Ocupa toda la altura de la pantalla menos la altura del banner y el padding. */
+  height: calc(100vh - 180px - 4rem); 
+  padding: 2rem; /* 3. Añadimos el padding aquí para que el contenido tenga márgenes. */
 }
 
 /* Estilos para el panel de la izquierda (Vista Previa) */
