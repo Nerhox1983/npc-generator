@@ -16,6 +16,12 @@
 }
 
 /* 3. Aplicar los estilos globalmente */
+
+/* ¡LA BASE FUNDAMENTAL! */
+html, body {
+  height: 100%;
+}
+
 body {
   background-color: var(--background-color);
   color: var(--text-color);

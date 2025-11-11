@@ -6,6 +6,8 @@
   display: flex;
   align-items: center;
   cursor: pointer;
+  font-size: 1.25rem; /* Aumentamos el tamaño del texto de la categoría */
+  padding: 4px 0; /* Añadimos un poco de espacio vertical */
 
   button {
     margin-right: 8px;
@@ -13,6 +15,8 @@
     border: none;
     background: none;
     cursor: pointer;
+    color: var(--text-color); /* Hereda el color del texto global */
+    font-size: 1rem; /* Ajustamos el tamaño del icono de flecha */
   }
 }
 
@@ -20,8 +24,13 @@
   display: flex;
   align-items: center;
   margin: 4px 0;
+  font-size: 1.1rem; /* Aumentamos el tamaño del texto de la opción */
 
   label { display: flex; align-items: center; cursor: pointer; }
 
-  .option-preview-image { width: 24px; height: 24px; margin-right: 8px; /* border: 1px solid #ccc; */ }
+  .option-preview-image { 
+    width: 32px; /* Hacemos la imagen de previsualización más grande */
+    height: 32px; 
+    margin-right: 12px; /* Aumentamos el espacio entre la imagen y el texto */
+  }
 }

@@ -13,26 +13,26 @@
 
 /* Estilos para el contenedor principal */
 .container {
-  display: flex; /* 1. Activa el modo Flexbox para alinear los hijos horizontalmente. */
-  align-items: flex-start; /* Alinea los paneles en la parte superior. */
+  display: flex;
+  align-items: stretch; /* 2. FUERZA a ambos paneles a tener la misma altura. */
   gap: 2rem; /* Añade un espacio de 32px entre los paneles. */
-  /* 2. Ocupa toda la altura de la pantalla menos la altura del banner y el padding. */
-  height: calc(100vh - 180px - 4rem); 
-  padding: 2rem; /* 3. Añadimos el padding aquí para que el contenido tenga márgenes. */
+  padding: 2rem;
+  /* 3. Le damos una altura que es casi toda la pantalla, menos el header. */
+  height: calc(100% - 180px - 4rem); /* Usamos 100% del padre (body) en lugar de 100vh */
 }
 
 /* Estilos para el panel de la izquierda (Vista Previa) */
 .preview-panel {
-  /* 3. La vista previa se mantendrá fija en su lugar. */
+  /* 4. La vista previa se mantendrá fija en su lugar. */
   position: sticky;
-  top: 20px; /* Un pequeño margen desde la parte superior. */
+  top: 2rem; /* Un pequeño margen desde la parte superior. */
 }
 
 /* Estilos para el panel de la derecha (Opciones) */
 .options-panel {
-  flex: 1; /* 4. Ocupa todo el espacio restante. */
-  overflow-y: auto; /* 5. Si el contenido es más alto que el panel, muestra una barra de scroll. */
-  height: 100%; /* Ocupa toda la altura disponible que le da el .container. */
+  flex: 1; /* 5. Ocupa todo el espacio restante. */
+  overflow-y: auto; /* 6. Si el contenido es más alto que el panel, muestra una barra de scroll. */
+  /* Ya no necesita una altura explícita, 'stretch' se la dará. */
 }
 
 /* --- Estilos existentes --- */
