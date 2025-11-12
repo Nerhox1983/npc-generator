@@ -24,76 +24,89 @@ export class AppComponent implements OnInit {
   // Ahora el valor será un objeto que contiene la opción y su zIndex.
   public characterState: { [layer: string]: { option: Option, zIndex: number } } = {};
 
+  // Nuevo mapa para indexar opciones por su ID para búsquedas rápidas
+  private indexedOptions: Map<string, { node: CategoryNode, option: Option }> = new Map();
+
   constructor(private characterConfigService: CharacterConfigService) {}
 
   ngOnInit(): void {
     this.characterConfigService.getConfig().subscribe((treeData: CategoryNode[]) => {
       this.categoryTree = treeData;
+      // Movemos la construcción del índice aquí, para asegurarnos de que se ejecute
+      // DESPUÉS de que los datos del JSON hayan sido cargados en categoryTree.
+      this.buildOptionIndex(this.categoryTree);
     });
   }
 
   // Este método se ejecutará cuando el TreeNodeComponent emita un evento.
-  onOptionSelected(selection: { layer: string, option: Option, zIndex: number }, isSyncCall = false) {
+  onOptionSelected(selection: { layer: string, option: Option, zIndex: number }) {
     // Si la opción ya está seleccionada, no hacemos nada para evitar bucles infinitos.
-    if (!isSyncCall && this.characterState[selection.layer]?.option.id === selection.option.id) {
+    if (this.characterState[selection.layer]?.option.id === selection.option.id) {
       return;
     }
 
+    // Creamos una copia del estado actual para modificarla.
     let newState = { ...this.characterState };
+
+    // 1. Añadimos la selección actual del usuario al nuevo estado.
     newState[selection.layer] = { option: selection.option, zIndex: selection.zIndex };
 
-    // Comprobamos si esta selección debe sincronizarse con otra.
+    // 2. Comprobamos si esta selección debe sincronizarse con otra.
     const syncRule = selection.option.syncWith;
-    // Solo ejecutamos la sincronización si no es una llamada de sincronización recursiva.
-    if (syncRule && !isSyncCall) {
+    if (syncRule) {
       const { node, option } = this.findOptionById(syncRule.optionId);
       if (node && option) {
-        // En lugar de modificar directamente, llamamos recursivamente a la función
-        // para que la lógica de limpieza también se pueda aplicar si es necesario.
-        // Esto es más robusto, aunque en este caso no causa un bucle.
-        this.onOptionSelected({ layer: syncRule.layer, option, zIndex: node.zIndex! }, true);
-        // Recargamos el estado después de la llamada recursiva
-        newState = { ...this.characterState };
-        newState[selection.layer] = { option: selection.option, zIndex: selection.zIndex };
+        // Añadimos la opción sincronizada directamente al nuevo estado.
+        newState[syncRule.layer] = { option, zIndex: node.zIndex! };
       }
     }
 
-    // --- INICIO DE LA NUEVA LÓGICA DE LIMPIEZA ---
-    // Si el cambio fue en el cuerpo, validamos todas las demás prendas.
+    // 3. Lógica de limpieza: Si el cambio fue en el cuerpo, validamos las prendas dependientes.
     if (selection.layer === 'body') {
       for (const layerKey in newState) {
-        // No validamos el cuerpo en sí mismo, ni los ojos (que queremos conservar).
-        if (layerKey === 'body' || layerKey === 'eyes') continue;
+        // No validamos el cuerpo, la cabeza (ya sincronizada) ni los ojos.
+        if (layerKey === 'body' || layerKey === 'head' || layerKey === 'eyes') continue;
 
         const { node } = this.findOptionById(newState[layerKey].option.id);
-        // Si la prenda tiene una dependencia y esta no se cumple con el nuevo cuerpo, la eliminamos.
-        if (node?.dependsOn && !newState[layerKey].option.id.startsWith(node.dependsOn.optionIdPrefix)) {
-           delete newState[layerKey];
+        if (node?.dependsOn && !selection.option.id.startsWith(node.dependsOn.optionIdPrefix)) {
+          delete newState[layerKey];
         }
       }
     }
-    // --- FIN DE LA NUEVA LÓGICA DE LIMPIEZA ---
 
-    // Forzamos la creación de un nuevo objeto para que la detección de cambios de Angular funcione.
+    // 4. Asignamos el nuevo estado. Al ser un objeto nuevo, Angular detectará el cambio.
     this.characterState = newState;
     console.log('Estado del personaje actualizado:', this.characterState);
   }
 
-  // Función auxiliar para buscar un nodo y una opción por el ID de la opción en todo el árbol.
+  // Función auxiliar para buscar un nodo y una opción por el ID de la opción.
+  // Ahora utiliza el índice para una búsqueda O(1) en promedio.
   private findOptionById(optionId: string): { node: CategoryNode | null, option: Option | null } {
-    const findRecursive = (nodes: CategoryNode[]): { node: CategoryNode | null, option: Option | null } => {
-      for (const node of nodes) {
-        const foundOption = node.options?.find(opt => opt.id === optionId);
-        if (foundOption) return { node, option: foundOption };
+    const found = this.indexedOptions.get(optionId);
+    return found ? found : { node: null, option: null };
+  }
+
+  // Nuevo método para construir el índice de opciones
+  private buildOptionIndex(nodes: CategoryNode[]): void {
+    this.indexedOptions.clear(); // Limpiar el índice antes de reconstruirlo
+    const traverse = (currentNodes: CategoryNode[]) => {
+      for (const node of currentNodes) {
+        if (node.options) {
+          for (const option of node.options) {
+            this.indexedOptions.set(option.id, { node, option });
+          }
+        }
         if (node.children) {
-          const result = findRecursive(node.children);
-          if (result.node) return result;
+          traverse(node.children);
         }
       }
-      return { node: null, option: null };
     };
-    return findRecursive(this.categoryTree);
+    traverse(nodes);
   }
+
+  // Asegurarse de que el índice se construya después de que `categoryTree` tenga datos.
+  // Esto se hace en ngOnInit, pero si `categoryTree` se actualiza dinámicamente,
+  // deberías llamar a `buildOptionIndex` cada vez que `categoryTree` cambie.
 
   // Helper para obtener las capas seleccionadas como un array para el *ngFor
   get selectedLayers() {

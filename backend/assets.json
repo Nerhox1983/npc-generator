@@ -28,6 +28,21 @@
         ]
       },
       {
+        "id": "traditionals",
+        "name": "Ponchos",
+        "renderLayer": "poncho", 
+        "zIndex": 3,
+        "options":
+        [
+          {
+            "id": "traditional_poncho",
+            "name": "Lila",
+            "image": "/assets/previews/top/traditional/adult_poncho_lila.png",
+            "file": "/assets/character/top/traditional/adult_poncho_lila.png"
+          }            
+        ]
+      },
+      {
         "id": "female_tops",
         "name": "Sostenes",
         "renderLayer": "top",
