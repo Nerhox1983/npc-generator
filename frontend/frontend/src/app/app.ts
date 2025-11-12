@@ -39,7 +39,7 @@ export class AppComponent implements OnInit {
       return;
     }
 
-    const newState = { ...this.characterState };
+    let newState = { ...this.characterState };
     newState[selection.layer] = { option: selection.option, zIndex: selection.zIndex };
 
     // Comprobamos si esta selección debe sincronizarse con otra.
@@ -48,9 +48,31 @@ export class AppComponent implements OnInit {
     if (syncRule && !isSyncCall) {
       const { node, option } = this.findOptionById(syncRule.optionId);
       if (node && option) {
-        newState[syncRule.layer] = { option, zIndex: node.zIndex! };
+        // En lugar de modificar directamente, llamamos recursivamente a la función
+        // para que la lógica de limpieza también se pueda aplicar si es necesario.
+        // Esto es más robusto, aunque en este caso no causa un bucle.
+        this.onOptionSelected({ layer: syncRule.layer, option, zIndex: node.zIndex! }, true);
+        // Recargamos el estado después de la llamada recursiva
+        newState = { ...this.characterState };
+        newState[selection.layer] = { option: selection.option, zIndex: selection.zIndex };
       }
     }
+
+    // --- INICIO DE LA NUEVA LÓGICA DE LIMPIEZA ---
+    // Si el cambio fue en el cuerpo, validamos todas las demás prendas.
+    if (selection.layer === 'body') {
+      for (const layerKey in newState) {
+        // No validamos el cuerpo en sí mismo, ni los ojos (que queremos conservar).
+        if (layerKey === 'body' || layerKey === 'eyes') continue;
+
+        const { node } = this.findOptionById(newState[layerKey].option.id);
+        // Si la prenda tiene una dependencia y esta no se cumple con el nuevo cuerpo, la eliminamos.
+        if (node?.dependsOn && !newState[layerKey].option.id.startsWith(node.dependsOn.optionIdPrefix)) {
+           delete newState[layerKey];
+        }
+      }
+    }
+    // --- FIN DE LA NUEVA LÓGICA DE LIMPIEZA ---
 
     // Forzamos la creación de un nuevo objeto para que la detección de cambios de Angular funcione.
     this.characterState = newState;
