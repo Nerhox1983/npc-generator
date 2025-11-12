@@ -29,6 +29,21 @@
       },
       {
         "id": "traditionals",
+        "name": "Traditional hats",
+        "renderLayer": "colombian hats", 
+        "zIndex": 4,
+        "options":
+        [
+          {
+            "id": "adult_wide-brimmed_hat",
+            "name": "Beige",
+            "image": "/assets/previews/top/traditional/adult_wide-brimmed_hat_beige.png",
+            "file": "/assets/character/top/traditional/adult_wide-brimmed_hat_beige.png"
+          }            
+        ]
+      },
+      {
+        "id": "traditionals",
         "name": "Ponchos",
         "renderLayer": "poncho", 
         "zIndex": 3,
@@ -101,6 +116,19 @@
           { "id": "male_human_light", "name": "Masculino claro ", "image": "/assets/previews/head/human/male_human_light.png", "file": "/assets/character/head/human/male_human_light.png", "syncWith": { "layer": "body", "optionId": "male_body_light" } },
           { "id": "female_human_light", "name": "Femenino claro", "image": "/assets/previews/head/human/female_human_light.png", "file": "/assets/character/head/human/female_human_light.png", "syncWith": { "layer": "body", "optionId": "female_body_light" } }
         ]
+      },
+      {
+        "id": "adult_short_curved_top_hairstyle",
+        "name": "Peinado corto curvado",
+        "renderLayer": "hairstyle",
+        "zIndex": 4,
+        "options": [
+          {"id": "adult_short_curved_top_hairstyle_black", 
+          "name": "Negro", 
+          "image": "/assets/previews/hairstyle/adult_short_curved_top_hairstyle_black.png", 
+          "file": "/assets/character/hairstyle/adult_short_curved_top_hairstyle_black.png" 
+        }          
+        ]        
       },
       {
         "id": "eye_color_01",
