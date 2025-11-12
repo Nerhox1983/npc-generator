@@ -1,26 +1,27 @@
 [
   {
     "id": "body_and_torso",
-    "name": "Body",
+    "name": "Cuerpos",
     "children": [
       { 
         "id": "base_body",
-        "name": "Base Body",
+        "name": "Torsos Humanos",
         "renderLayer": "body",
         "zIndex": 0,
         "options": [
-          { "id": "male_body_light", "name": "Male Light", "image": "/assets/previews/body/male_body_light.png", "file": "/assets/character/body/male_body_light.png" },
-          { "id": "female_body_light", "name": "Female Light", "image": "/assets/previews/body/female_body_light.png", "file": "/assets/character/body/female_body_light.png" }
+          { "id": "male_body_light", "name": "Masculino claro", "image": "/assets/previews/body/male_body_light.png", "file": "/assets/character/body/male_body_light.png" },
+          { "id": "female_body_light", "name": "Femenino claro", "image": "/assets/previews/body/female_body_light.png", "file": "/assets/character/body/female_body_light.png" }
         ]
       },
       {
         "id": "shirts",
-        "name": "Shirts",
+        "name": "Polos",
         "renderLayer": "shirt", 
         "zIndex": 2,
         "options": [
           { 
-            "id": "shirt_polo", "name": "Polo", 
+            "id": "shirt_polo", 
+            "name": "Manga corta azul", 
             "image": "/assets/previews/shirts/polo.png",
             "file": "/assets/character/shirts/polo.png"
           }
@@ -28,15 +29,15 @@
       },
       {
         "id": "female_tops",
-        "name": "Female Tops",
+        "name": "Sostenes",
         "renderLayer": "top",
         "zIndex": 1,
         "options": [
-          { "id": "top_bra", "name": "Bra", "image": "/assets/previews/top/sports/female_adult_bra_pink.png", 
+          { "id": "top_bra", "name": "Rosado", "image": "/assets/previews/top/sports/female_adult_bra_pink.png", 
           "file": "/assets/character/top/sports/female_adult_bra_pink.png" },
-          { "id": "top_bra", "name": "Bra", "image": "/assets/previews/top/sports/female_adult_bra_red.png", 
+          { "id": "top_bra", "name": "Rojo", "image": "/assets/previews/top/sports/female_adult_bra_red.png", 
           "file": "/assets/character/top/sports/female_adult_bra_red.png" },
-          { "id": "top_bra", "name": "Bra", "image": "/assets/previews/top/sports/female_adult_bra_white.png", 
+          { "id": "top_bra", "name": "Blanco", "image": "/assets/previews/top/sports/female_adult_bra_white.png", 
           "file": "/assets/character/top/sports/female_adult_bra_white.png" }
           
         ],
@@ -44,15 +45,15 @@
       },
       {
         "id": "female_bottoms",
-        "name": "Female Bottoms",
+        "name": "Bikinis",
         "renderLayer": "bottom", 
-        "zIndex": 2,
+        "zIndex": 1,
         "options": [
-          { "id": "bottom_bikini", "name": "Bikini", "image": "/assets/previews/bottom/sports/female_adult_bikini_pink.png", 
+          { "id": "bottom_bikini", "name": "Rosado", "image": "/assets/previews/bottom/sports/female_adult_bikini_pink.png", 
           "file": "/assets/character/bottom/sports/female_adult_bikini_pink.png" },
-          { "id": "bottom_bikini", "name": "Bikini", "image": "/assets/previews/bottom/sports/female_adult_bikini_red.png", 
+          { "id": "bottom_bikini", "name": "Rojo", "image": "/assets/previews/bottom/sports/female_adult_bikini_red.png", 
           "file": "/assets/character/bottom/sports/female_adult_bikini_red.png" },
-          { "id": "bottom_bikini", "name": "Bikini", "image": "/assets/previews/bottom/sports/female_adult_bikini_white.png", 
+          { "id": "bottom_bikini", "name": "Blanco", "image": "/assets/previews/bottom/sports/female_adult_bikini_white.png", 
           "file": "/assets/character/bottom/sports/female_adult_bikini_white.png" }
           
         ],
@@ -60,11 +61,11 @@
       },
       {
         "id": "female_torso",
-        "name": "One Piece",
+        "name": "Bañador de una pieza femenino",
         "renderLayer": "torso", 
-        "zIndex": 2,
+        "zIndex": 1,
         "options": [
-          { "id": "bottom_bikini", "name": "Bikini", "image": "/assets/previews/torso/sports/female_adult_onepieceswimsuit_white.png", 
+          { "id": "bottom_bikini", "name": "Bañador de una pieza blanco", "image": "/assets/previews/torso/sports/female_adult_onepieceswimsuit_white.png", 
           "file": "/assets/character/torso/sports/female_adult_onepieceswimsuit_white.png" }          
           
         ],
@@ -74,41 +75,57 @@
   },
   {
     "id": "head",
-    "name": "Head",
+    "name": "Cabezas",
         "children": [
       {
-        "id": "Heads",
-        "name": "Human Heads", "renderLayer": "head", "zIndex": 1,
+        "id": "Cabezas",
+        "name": "Humanas",
+        "renderLayer": "head",
+        "zIndex": 1,
         "options": [
-          { "id": "male_human_light", "name": "Male Light", "image": "/assets/previews/head/human/male_human_light.png", "file": "/assets/character/head/human/male_human_light.png" },
-          { "id": "female_human_light", "name": "Female Light", "image": "/assets/previews/head/human/female_human_light.png", "file": "/assets/character/head/human/female_human_light.png" }
+          { "id": "male_human_light", "name": "Masculino claro ", "image": "/assets/previews/head/human/male_human_light.png", "file": "/assets/character/head/human/male_human_light.png" },
+          { "id": "female_human_light", "name": "Femenino claro", "image": "/assets/previews/head/human/female_human_light.png", "file": "/assets/character/head/human/female_human_light.png" }
         ]
       },
       {
-        "id": "eye_color",
-        "name": "Eye Color",
+        "id": "eye_color_01",
+        "name": "Ojos tipo 01",
         "renderLayer": "eyes", "zIndex": 4,
         "options": [
-          { "id": "eye_black", "name": "Black", "image": "/assets/previews/eyes/black.png", "file": "/assets/character/eyes/black.png" },
-          { "id": "eye_blue", "name": "Blue", "image": "/assets/previews/eyes/blue.png", "file": "/assets/character/eyes/blue.png" },
-          { "id": "eye_green", "name": "Green", "image": "/assets/previews/eyes/green.png", "file": "/assets/character/eyes/green.png" }
+          { "id": "eye01_black", "name": "Negro", "image": "/assets/previews/eyes/type01_black.png", "file": "/assets/character/eyes/type01_black.png" },
+          { "id": "eye01_blue", "name": "Azul", "image": "/assets/previews/eyes/type01_blue.png", "file": "/assets/character/eyes/type01_blue.png" },
+          { "id": "eye01_brown", "name": "Marron", "image": "/assets/previews/eyes/type01_brown.png", "file": "/assets/character/eyes/type01_brown.png" },
+          { "id": "eye01_green", "name": "Verde", "image": "/assets/previews/eyes/type01_green.png", "file": "/assets/character/eyes/type01_green.png" },
+          { "id": "eye01_pink", "name": "Rosa", "image": "/assets/previews/eyes/type01_pink.png", "file": "/assets/character/eyes/type01_pink.png" }
+        ]
+      },
+      {
+        "id": "eye_color_02",
+        "name": "Ojos tipo 02",
+        "renderLayer": "eyes", "zIndex": 4,
+        "options": [
+          { "id": "eye02_black", "name": "Negro", "image": "/assets/previews/eyes/type02_black.png", "file": "/assets/character/eyes/type02_black.png" },
+          { "id": "eye02_blue", "name": "Azul", "image": "/assets/previews/eyes/type02_blue.png", "file": "/assets/character/eyes/type02_blue.png" },
+          { "id": "eye02_green", "name": "Verde", "image": "/assets/previews/eyes/type02_green.png", "file": "/assets/character/eyes/type02_green.png" },
+          { "id": "eye02_brown", "name": "Marron", "image": "/assets/previews/eyes/type02_brown.png", "file": "/assets/character/eyes/type02_brown.png" },
+          { "id": "eye02_pink", "name": "Rosa", "image": "/assets/previews/eyes/type02_pink.png", "file": "/assets/character/eyes/type02_pink.png" }
         ]
       }
     ]
   },
   {
     "id": "legs",
-    "name": "Legs",
+    "name": "Pantalones",
     "children": [
       {
         "id": "pants",
-        "name": "Pants",
+        "name": "Jeans",
         "renderLayer": "pants",
-        "zIndex": 1,
+        "zIndex": 2,
         "options": [
-          { "id": "jeans_blue", "name": "Blue", "image": "/assets/previews/bottom/pants/adult_jeans_blue.png", 
+          { "id": "jeans_blue", "name": "Azul", "image": "/assets/previews/bottom/pants/adult_jeans_blue.png", 
           "file": "/assets/character/bottom/pants/adult_jeans_blue.png" },
-          { "id": "pants_gray", "name": "Green", "image": "/assets/previews/bottom/pants/adult_jeans_green.png", 
+          { "id": "pants_gray", "name": "Verde", "image": "/assets/previews/bottom/pants/adult_jeans_green.png", 
           "file": "/assets/character/bottom/pants/adult_jeans_green.png" }
         ]
       }
