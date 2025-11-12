@@ -106,8 +106,10 @@
         "renderLayer": "pants",
         "zIndex": 1,
         "options": [
-          { "id": "pants_gray", "name": "Gray", "image": "/assets/previews/pants/gray.png" },
-          { "id": "pants_green", "name": "Green", "image": "/assets/previews/pants/green.png" }
+          { "id": "jeans_blue", "name": "Blue", "image": "/assets/previews/bottom/pants/adult_jeans_blue.png", 
+          "file": "/assets/character/bottom/pants/adult_jeans_blue.png" },
+          { "id": "pants_gray", "name": "Green", "image": "/assets/previews/bottom/pants/adult_jeans_green.png", 
+          "file": "/assets/character/bottom/pants/adult_jeans_green.png" }
         ]
       }
     ]
