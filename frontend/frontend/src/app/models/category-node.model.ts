@@ -13,4 +13,5 @@ export interface Option {
   name: string;        // Nombre para el radio button, ej: "Gray"
   image: string;       // Ruta a la imagen de vista previa
   file: string;        // Ruta a la imagen final para renderizar
+  syncWith?: { layer: string, optionId: string }; // Sincronización con otra opción
 }

@@ -33,11 +33,44 @@ export class AppComponent implements OnInit {
   }
 
   // Este método se ejecutará cuando el TreeNodeComponent emita un evento.
-  onOptionSelected(selection: { layer: string, option: Option, zIndex: number }) {
-    this.characterState[selection.layer] = { option: selection.option, zIndex: selection.zIndex };
+  onOptionSelected(selection: { layer: string, option: Option, zIndex: number }, isSyncCall = false) {
+    // Si la opción ya está seleccionada, no hacemos nada para evitar bucles infinitos.
+    if (!isSyncCall && this.characterState[selection.layer]?.option.id === selection.option.id) {
+      return;
+    }
+
+    const newState = { ...this.characterState };
+    newState[selection.layer] = { option: selection.option, zIndex: selection.zIndex };
+
+    // Comprobamos si esta selección debe sincronizarse con otra.
+    const syncRule = selection.option.syncWith;
+    // Solo ejecutamos la sincronización si no es una llamada de sincronización recursiva.
+    if (syncRule && !isSyncCall) {
+      const { node, option } = this.findOptionById(syncRule.optionId);
+      if (node && option) {
+        newState[syncRule.layer] = { option, zIndex: node.zIndex! };
+      }
+    }
+
     // Forzamos la creación de un nuevo objeto para que la detección de cambios de Angular funcione.
-    this.characterState = { ...this.characterState };
+    this.characterState = newState;
     console.log('Estado del personaje actualizado:', this.characterState);
+  }
+
+  // Función auxiliar para buscar un nodo y una opción por el ID de la opción en todo el árbol.
+  private findOptionById(optionId: string): { node: CategoryNode | null, option: Option | null } {
+    const findRecursive = (nodes: CategoryNode[]): { node: CategoryNode | null, option: Option | null } => {
+      for (const node of nodes) {
+        const foundOption = node.options?.find(opt => opt.id === optionId);
+        if (foundOption) return { node, option: foundOption };
+        if (node.children) {
+          const result = findRecursive(node.children);
+          if (result.node) return result;
+        }
+      }
+      return { node: null, option: null };
+    };
+    return findRecursive(this.categoryTree);
   }
 
   // Helper para obtener las capas seleccionadas como un array para el *ngFor

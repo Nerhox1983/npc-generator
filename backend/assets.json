@@ -9,8 +9,8 @@
         "renderLayer": "body",
         "zIndex": 0,
         "options": [
-          { "id": "male_body_light", "name": "Masculino claro", "image": "/assets/previews/body/male_body_light.png", "file": "/assets/character/body/male_body_light.png" },
-          { "id": "female_body_light", "name": "Femenino claro", "image": "/assets/previews/body/female_body_light.png", "file": "/assets/character/body/female_body_light.png" }
+          { "id": "male_body_light", "name": "Masculino claro", "image": "/assets/previews/body/male_body_light.png", "file": "/assets/character/body/male_body_light.png", "syncWith": { "layer": "head", "optionId": "male_human_light" } },
+          { "id": "female_body_light", "name": "Femenino claro", "image": "/assets/previews/body/female_body_light.png", "file": "/assets/character/body/female_body_light.png", "syncWith": { "layer": "head", "optionId": "female_human_light" } }
         ]
       },
       {
@@ -83,8 +83,8 @@
         "renderLayer": "head",
         "zIndex": 1,
         "options": [
-          { "id": "male_human_light", "name": "Masculino claro ", "image": "/assets/previews/head/human/male_human_light.png", "file": "/assets/character/head/human/male_human_light.png" },
-          { "id": "female_human_light", "name": "Femenino claro", "image": "/assets/previews/head/human/female_human_light.png", "file": "/assets/character/head/human/female_human_light.png" }
+          { "id": "male_human_light", "name": "Masculino claro ", "image": "/assets/previews/head/human/male_human_light.png", "file": "/assets/character/head/human/male_human_light.png", "syncWith": { "layer": "body", "optionId": "male_body_light" } },
+          { "id": "female_human_light", "name": "Femenino claro", "image": "/assets/previews/head/human/female_human_light.png", "file": "/assets/character/head/human/female_human_light.png", "syncWith": { "layer": "body", "optionId": "female_body_light" } }
         ]
       },
       {
