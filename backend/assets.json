@@ -22,8 +22,8 @@
           { 
             "id": "shirt_polo", 
             "name": "Manga corta azul", 
-            "image": "/assets/previews/shirts/polo.png",
-            "file": "/assets/character/shirts/polo.png"
+            "image": "/assets/previews/shirts/polo_blue.png",
+            "file": "/assets/character/shirts/polo_blue.png"
           }
         ]
       },
