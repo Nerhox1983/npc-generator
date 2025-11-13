@@ -6,6 +6,10 @@
 <div class="container">
   <div class="actions-bar">
     <button (click)="downloadSpriteSheet()" class="download-button">Descargar Sprite</button>
+    <combo-box 
+      [options]="movementTypes" 
+      [(selectedOption)]="selectedMovementType" 
+      (selectionChange)="onMovementTypeChange($event)"></combo-box>
   </div>
 
   <div class="main-content">
@@ -14,7 +18,7 @@
       <div class="character-preview">
         <!-- Iteramos sobre las opciones seleccionadas y mostramos su imagen final -->
         <!-- La posición absoluta y el z-index se manejarán con CSS -->
-        <img *ngFor="let layer of selectedLayers" [src]="'http://localhost:3000' + layer.option.file" class="character-layer" [style.zIndex]="layer.zIndex">
+        <img *ngFor="let layer of selectedLayers" [src]="getLayerSrc(layer)" class="character-layer" [style.zIndex]="layer.zIndex">
       </div>
     </div>
 

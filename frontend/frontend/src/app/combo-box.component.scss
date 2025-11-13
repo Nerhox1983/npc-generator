@@ -1,0 +1,13 @@
+:host {
+  display: inline-block; /* Permite que el componente se comporte como un elemento de bloque pero en línea */
+}
+
+.combo-box-select {
+  font-family: 'PixelFont', monospace; /* Usa la fuente pixelada global */
+  background-color: var(--primary-color);
+  color: var(--text-color);
+  border: 2px solid var(--border-color);
+  padding: 8px 12px; /* Ajusta el padding para que se vea bien */
+  height: 40px; /* Misma altura que el botón para consistencia */
+  cursor: pointer;
+}

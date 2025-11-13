@@ -1,0 +1,8 @@
+<!-- 
+  Usamos un <select> estándar de HTML.
+  - [value]="selectedOption": Asegura que el <select> muestre la opción correcta que viene del padre.
+  - (change)="onSelection($event)": Llama a nuestro método en el .ts cuando el usuario elige algo nuevo.
+-->
+<select class="combo-box-select" [value]="selectedOption" (change)="onSelection($event)">
+  <option *ngFor="let option of options" [value]="option">{{ option }}</option>
+</select>

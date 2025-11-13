@@ -4,13 +4,14 @@ import { RouterOutlet } from '@angular/router';
 import { CharacterConfigService } from './services/character-config.service';
 // Importamos el nuevo componente de árbol y el nuevo modelo de datos
 import { TreeNodeComponent } from './tree-node.component';
+import { ComboBoxComponent } from './combo-box.component'; // <-- 1. Importar el nuevo componente
 import { CategoryNode, Option } from './models/category-node.model';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  // Añadimos TreeNodeComponent a los imports
-  imports: [CommonModule, RouterOutlet, TreeNodeComponent],
+  // 2. Añadir ComboBoxComponent a los imports
+  imports: [CommonModule, RouterOutlet, TreeNodeComponent, ComboBoxComponent],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
@@ -23,6 +24,12 @@ export class AppComponent implements OnInit {
   // Objeto para mantener el estado de las selecciones. La clave es el 'renderLayer'.
   // Ahora el valor será un objeto que contiene la opción y su zIndex.
   public characterState: { [layer: string]: { option: Option, zIndex: number } } = {};
+
+  // Propiedades para el ComboBox de movimiento
+  public movementTypes: string[] = ['Idle', 'Walk', 'Run', 'Sleep'];
+  public selectedMovementType: string = 'Idle'; // Valor inicial
+
+  private baseAssetUrl = 'http://localhost:3000';
 
   // Nuevo mapa para indexar opciones por su ID para búsquedas rápidas
   private indexedOptions: Map<string, { node: CategoryNode, option: Option }> = new Map();
@@ -104,6 +111,22 @@ export class AppComponent implements OnInit {
     traverse(nodes);
   }
 
+  // Implementación del método para manejar el cambio de movimiento
+  onMovementTypeChange(newMovement: string) {
+    console.log(`El tipo de movimiento ha cambiado a: ${newMovement}`);
+    this.selectedMovementType = newMovement;
+    // No es necesario hacer más nada aquí. El cambio en `selectedMovementType`
+    // será detectado por Angular, y los `[src]` de las imágenes en el HTML
+    // se actualizarán automáticamente gracias al método `getLayerSrc`.
+  }
+
+  // Nuevo método para construir la URL de la imagen dinámicamente
+  getLayerSrc(layer: { option: Option }): string {
+    // Asumimos una estructura de carpetas como: /assets/character/walk/body/...
+    // y que el 'file' en assets.json es: /assets/character/body/...
+    const basePath = layer.option.file.replace('/assets/character/', `/assets/character/${this.selectedMovementType.toLowerCase()}/`);
+    return `${this.baseAssetUrl}${basePath}`;
+  }
   // Asegurarse de que el índice se construya después de que `categoryTree` tenga datos.
   // Esto se hace en ngOnInit, pero si `categoryTree` se actualiza dinámicamente,
   // deberías llamar a `buildOptionIndex` cada vez que `categoryTree` cambie.
