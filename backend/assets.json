@@ -22,8 +22,22 @@
           { 
             "id": "shirt_polo", 
             "name": "Manga corta azul", 
-            "image": "/assets/previews/shirts/polo_blue.png",
-            "file": "/assets/character/shirts/polo_blue.png"
+            "image": "/assets/previews/top/shirts/adult_polo_blue.png",
+            "file": "/assets/character/top/shirts/adult_polo_blue.png"
+          }
+        ]
+      },
+      {
+        "id": "everyday-work_shirts",
+        "name": "Camisas de trabajo",
+        "renderLayer": "shirt",
+        "zIndex": 2,
+        "options": [
+          { 
+            "id": "shirt_everyday-work", 
+            "name": "Manga larga beige", 
+            "image": "/assets/previews/top/shirts/adult_everyday-work_beige.png",
+            "file": "/assets/character/top/shirts/adult_everyday-work_beige.png"
           }
         ]
       },
@@ -31,7 +45,7 @@
         "id": "traditionals",
         "name": "Traditional hats",
         "renderLayer": "colombian hats", 
-        "zIndex": 4,
+        "zIndex": 5,
         "options":
         [
           {
