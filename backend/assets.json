@@ -43,7 +43,7 @@
       },
       {
         "id": "traditionals",
-        "name": "Traditional hats",
+        "name": "Sombreros tradicionales",
         "renderLayer": "colombian hats", 
         "zIndex": 5,
         "options":
@@ -184,6 +184,24 @@
           "file": "/assets/character/bottom/pants/adult_jeans_blue.png" },
           { "id": "pants_gray", "name": "Verde", "image": "/assets/previews/bottom/pants/adult_jeans_green.png", 
           "file": "/assets/character/bottom/pants/adult_jeans_green.png" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "feet",
+    "name": "Calzado",
+    "children": [
+      {
+        "id": "traditionals",
+        "name": "Calzado tradicional",
+        "renderLayer": "feetwear",
+        "zIndex": 3,
+        "options": [
+          { "id": "Alpargata_beige", 
+          "name": "Alpargata", 
+          "image": "/assets/previews/bottom/feetwear/adult_alpargatas.png", 
+          "file": "/assets/character/bottom/feetwear/adult_alpargatas.png" }          
         ]
       }
     ]
