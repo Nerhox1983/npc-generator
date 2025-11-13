@@ -22,8 +22,8 @@
           { 
             "id": "shirt_polo", 
             "name": "Manga corta azul", 
-            "image": "/assets/previews/top/shirts/adult_polo_blue.png",
-            "file": "/assets/character/top/shirts/adult_polo_blue.png"
+            "image": "/assets/previews/top/shirts/adult_male_polo_blue.png",
+            "file": "/assets/character/top/shirts/adult_male_polo_blue.png"
           }
         ]
       },
@@ -72,7 +72,7 @@
         ]
       },
       {
-        "id": "female_tops",
+        "id": "female_bras",
         "name": "Sostenes",
         "renderLayer": "top",
         "zIndex": 1,
@@ -82,8 +82,20 @@
           { "id": "top_bra", "name": "Rojo", "image": "/assets/previews/top/sports/female_adult_bra_red.png", 
           "file": "/assets/character/top/sports/female_adult_bra_red.png" },
           { "id": "top_bra", "name": "Blanco", "image": "/assets/previews/top/sports/female_adult_bra_white.png", 
-          "file": "/assets/character/top/sports/female_adult_bra_white.png" }
-          
+          "file": "/assets/character/top/sports/female_adult_bra_white.png" }          
+        ],
+        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
+      },
+      {
+        "id": "female_shirts",
+        "name": "Polos femeninos",
+        "renderLayer": "shirt",
+        "zIndex": 2,
+        "options": [
+          { "id": "top_polo", 
+          "name": "Azul", 
+          "image": "/assets/previews/top/shirts/adult_female_polo_blue.png", 
+          "file": "/assets/character/top/shirts/adult_female_polo_blue.png" }                   
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
       },
