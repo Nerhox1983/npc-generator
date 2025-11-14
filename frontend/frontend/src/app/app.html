@@ -5,7 +5,37 @@
 
 <div class="container">
   <div class="actions-bar">
-    <button (click)="downloadSpriteSheet()" class="download-button">Descargar Sprite</button>
+<div class="table-responsive">
+  <table>
+    <thead>
+      <tr>
+        <th>
+          <h2>Opciones</h2>
+        </th>        
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <button (click)="downloadSpriteSheet()" class="download-button">Descargar Sprite</button>
+        </td>
+        <td>(Prox...)</td>
+        <td>(Prox...)</td>        
+      </tr>
+      <tr>
+        <td>      
+          <div class="animation-panel">          
+          <!-- Aquí irá el componente de previsualización de animaciones -->
+          <app-animation-preview></app-animation-preview>
+        </div>      
+      </td>
+      <td>Otro dato</td>
+    
+      </tr>
+    </tbody>
+  </table>
+</div>
+    
     <combo-box 
       [options]="movementTypes" 
       [(selectedOption)]="selectedMovementType" 
@@ -14,7 +44,7 @@
   </div>
   <div class="main-content">  
         <div class="options-panel">
-      <h2>Opciones de Personaje</h2>
+      <h2>Personalizar Personaje</h2>
       <!-- 
         Iteramos sobre el primer nivel del árbol y pasamos cada nodo
         a nuestro componente recursivo 'app-tree-node'.
@@ -34,13 +64,6 @@
           <img *ngFor="let layer of selectedLayers" [src]="getLayerSrc(layer)" class="character-layer" [style.zIndex]="layer.zIndex">
         </div>
       </div>
-      <div class="animation-panel">
-        <h2>Animacion</h2>
-        <!-- Aquí irá el componente de previsualización de animaciones -->
-        <app-animation-preview></app-animation-preview>
-      </div>
     </div>
-
-
   </div>
 </div>
