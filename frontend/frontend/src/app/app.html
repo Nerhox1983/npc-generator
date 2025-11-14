@@ -13,7 +13,21 @@
     </combo-box>
   </div>
   <div class="main-content">  
-    <div class="left-column">
+        <div class="options-panel">
+      <h2>Opciones de Personaje</h2>
+      <!-- 
+        Iteramos sobre el primer nivel del árbol y pasamos cada nodo
+        a nuestro componente recursivo 'app-tree-node'.
+      -->
+      <app-tree-node 
+        *ngFor="let rootNode of categoryTree" 
+        [node]="rootNode"
+        [characterState]="characterState"
+        (optionSelected)="onOptionSelected($event)">
+      </app-tree-node>
+    </div>
+    
+    <div class="right-column">
       <div class="preview-panel">
         <h2>Vista Previa</h2>
         <div class="character-preview">
@@ -27,18 +41,6 @@
       </div>
     </div>
 
-    <div class="options-panel">
-      <h2>Opciones de Personaje</h2>
-      <!-- 
-        Iteramos sobre el primer nivel del árbol y pasamos cada nodo
-        a nuestro componente recursivo 'app-tree-node'.
-      -->
-      <app-tree-node 
-        *ngFor="let rootNode of categoryTree" 
-        [node]="rootNode"
-        [characterState]="characterState"
-        (optionSelected)="onOptionSelected($event)">
-      </app-tree-node>
-    </div>
+
   </div>
 </div>

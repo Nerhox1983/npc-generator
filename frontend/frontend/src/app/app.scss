@@ -45,9 +45,10 @@
 }
 
 /* Nuevo contenedor para los paneles de la izquierda */
-.left-column {
+.right-column {
   display: flex;
   flex-direction: column;
+  flex: 1; /* <-- AÑADIDO: Hace que esta columna también ocupe el espacio disponible */
   gap: 2rem; /* Espacio entre la vista previa y el panel de animación */
 }
 
