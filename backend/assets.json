@@ -9,8 +9,16 @@
         "renderLayer": "body",
         "zIndex": 0,
         "options": [
-          { "id": "male_body_light", "name": "Masculino claro", "image": "/assets/previews/body/male_body_light.png", "file": "/assets/character/body/male_body_light.png", "syncWith": { "layer": "head", "optionId": "male_human_light" } },
-          { "id": "female_body_light", "name": "Femenino claro", "image": "/assets/previews/body/female_body_light.png", "file": "/assets/character/body/female_body_light.png", "syncWith": { "layer": "head", "optionId": "female_human_light" } }
+          { "id": "male_body_light", 
+          "name": "Masculino claro", 
+          "image": "/assets/previews/body/male_body_light.png",          
+          "file": "/assets/character/body/male_body_light.png", 
+          "syncWith": { "layer": "head", "optionId": "male_human_light" } },
+          { "id": "female_body_light", 
+          "name": "Femenino claro", 
+          "image": "/assets/previews/body/female_body_light.png", 
+          "file": "/assets/character/body/female_body_light.png", 
+          "syncWith": { "layer": "head", "optionId": "female_human_light" } }
         ]
       },
       {
@@ -77,11 +85,11 @@
         "renderLayer": "top",
         "zIndex": 1,
         "options": [
-          { "id": "top_bra", "name": "Rosado", "image": "/assets/previews/top/sports/female_adult_bra_pink.png", 
+          { "id": "top_bra_pink", "name": "Rosado", "image": "/assets/previews/top/sports/female_adult_bra_pink.png", 
           "file": "/assets/character/top/sports/female_adult_bra_pink.png" },
-          { "id": "top_bra", "name": "Rojo", "image": "/assets/previews/top/sports/female_adult_bra_red.png", 
+          { "id": "top_bra_red", "name": "Rojo", "image": "/assets/previews/top/sports/female_adult_bra_red.png", 
           "file": "/assets/character/top/sports/female_adult_bra_red.png" },
-          { "id": "top_bra", "name": "Blanco", "image": "/assets/previews/top/sports/female_adult_bra_white.png", 
+          { "id": "top_bra_white", "name": "Blanco", "image": "/assets/previews/top/sports/female_adult_bra_white.png", 
           "file": "/assets/character/top/sports/female_adult_bra_white.png" }          
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
@@ -105,11 +113,11 @@
         "renderLayer": "bottom", 
         "zIndex": 1,
         "options": [
-          { "id": "bottom_bikini", "name": "Rosado", "image": "/assets/previews/bottom/sports/female_adult_bikini_pink.png", 
+          { "id": "bottom_bikini_pink", "name": "Rosado", "image": "/assets/previews/bottom/sports/female_adult_bikini_pink.png", 
           "file": "/assets/character/bottom/sports/female_adult_bikini_pink.png" },
-          { "id": "bottom_bikini", "name": "Rojo", "image": "/assets/previews/bottom/sports/female_adult_bikini_red.png", 
+          { "id": "bottom_bikini_red", "name": "Rojo", "image": "/assets/previews/bottom/sports/female_adult_bikini_red.png", 
           "file": "/assets/character/bottom/sports/female_adult_bikini_red.png" },
-          { "id": "bottom_bikini", "name": "Blanco", "image": "/assets/previews/bottom/sports/female_adult_bikini_white.png", 
+          { "id": "bottom_bikini_white", "name": "Blanco", "image": "/assets/previews/bottom/sports/female_adult_bikini_white.png", 
           "file": "/assets/character/bottom/sports/female_adult_bikini_white.png" }
           
         ],

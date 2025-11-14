@@ -122,9 +122,12 @@ export class AppComponent implements OnInit {
 
   // Nuevo método para construir la URL de la imagen dinámicamente
   getLayerSrc(layer: { option: Option }): string {
-    // Asumimos una estructura de carpetas como: /assets/character/walk/body/...
-    // y que el 'file' en assets.json es: /assets/character/body/...
-    const basePath = layer.option.file.replace('/assets/character/', `/assets/character/${this.selectedMovementType.toLowerCase()}/`);
+    // Esta es la ruta base, sin movimiento. Ej: /assets/character/body/male_body_light.png
+    const baseFile = layer.option.file;
+    // Eliminamos cualquier posible carpeta de movimiento que ya exista en la ruta para evitar duplicados.
+    const cleanPath = baseFile.replace(/\/idle\/|\/walk\/|\/run\/|\/sleep\//, '/');
+    // Ahora, insertamos la carpeta del movimiento seleccionado.
+    const basePath = cleanPath.replace('/assets/character/', `/assets/character/${this.selectedMovementType.toLowerCase()}/`);
     return `${this.baseAssetUrl}${basePath}`;
   }
   // Asegurarse de que el índice se construya después de que `categoryTree` tenga datos.
@@ -147,7 +150,7 @@ export class AppComponent implements OnInit {
     }
 
     // Definimos el tamaño del canvas (debe coincidir con el tamaño de tus sprites)
-    const spriteWidth = 64;
+    const spriteWidth = 128;
     const spriteHeight = 64;
     canvas.width = spriteWidth;
     canvas.height = spriteHeight;
@@ -168,7 +171,8 @@ export class AppComponent implements OnInit {
 
     // 5. Dibujamos cada capa en el canvas, una por una
     for (const layer of sortedLayers) {
-      const imageUrl = `http://localhost:3000${layer.option.file}`;
+      // ¡CORRECCIÓN CLAVE! Usamos getLayerSrc para obtener la URL correcta que incluye el movimiento.
+      const imageUrl = this.getLayerSrc(layer);
       try {
         const image = await loadImage(imageUrl);
         ctx.drawImage(image, 0, 0, spriteWidth, spriteHeight);
