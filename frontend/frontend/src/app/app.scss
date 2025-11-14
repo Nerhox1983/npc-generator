@@ -27,6 +27,7 @@
   flex-direction: column; /* Apila la barra de acciones y el contenido principal verticalmente */
   gap: 1rem; /* Espacio entre la barra de acciones y el contenido */
   padding: 2rem;
+  height: 100%; /* <-- AÑADIDO: Clave para que el contenedor sepa su altura */
   overflow: hidden; /* Contiene el layout para evitar scrolls inesperados */
 }
 
@@ -43,10 +44,17 @@
   overflow: hidden; /* Clave para que los scrolls internos funcionen */
 }
 
-/* 3. El panel de la vista previa (izquierda) */
-.preview-panel {
-  /* No necesita 'sticky' ni nada complejo. Simplemente se queda en su sitio. */
+/* Nuevo contenedor para los paneles de la izquierda */
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem; /* Espacio entre la vista previa y el panel de animación */
 }
+
+/* 3. Paneles de la izquierda (Vista previa y Animación) */
+.preview-panel, .animation-panel {
+  /* No necesitan estilos complejos, se acomodan solos en la columna */
+} 
 
 .download-button {
   /* El botón ya no necesita estilos de ancho o margen específicos aquí */
@@ -66,6 +74,14 @@
   width: 128px;
   height: 64px;
   border: 1px solid var(--border-color);
+}
+
+.animation-preview {
+  position: relative;
+  width: 256px;
+  height: 256px;
+  border: 1px solid var(--border-color);
+  background-color: var(--preview-bg-color);
 }
 
 .character-layer {

@@ -9,16 +9,21 @@
     <combo-box 
       [options]="movementTypes" 
       [(selectedOption)]="selectedMovementType" 
-      (selectionChange)="onMovementTypeChange($event)"></combo-box>
+      (selectionChange)="onMovementTypeChange($event)">
+    </combo-box>
   </div>
-
-  <div class="main-content">
-    <div class="preview-panel">
-      <h2>Vista Previa</h2>
-      <div class="character-preview">
-        <!-- Iteramos sobre las opciones seleccionadas y mostramos su imagen final -->
-        <!-- La posición absoluta y el z-index se manejarán con CSS -->
-        <img *ngFor="let layer of selectedLayers" [src]="getLayerSrc(layer)" class="character-layer" [style.zIndex]="layer.zIndex">
+  <div class="main-content">  
+    <div class="left-column">
+      <div class="preview-panel">
+        <h2>Vista Previa</h2>
+        <div class="character-preview">
+          <img *ngFor="let layer of selectedLayers" [src]="getLayerSrc(layer)" class="character-layer" [style.zIndex]="layer.zIndex">
+        </div>
+      </div>
+      <div class="animation-panel">
+        <h2>Animacion</h2>
+        <!-- Aquí irá el componente de previsualización de animaciones -->
+        <app-animation-preview></app-animation-preview>
       </div>
     </div>
 

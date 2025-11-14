@@ -6,12 +6,17 @@ import { CharacterConfigService } from './services/character-config.service';
 import { TreeNodeComponent } from './tree-node.component';
 import { ComboBoxComponent } from './combo-box.component'; // <-- 1. Importar el nuevo componente
 import { CategoryNode, Option } from './models/category-node.model';
+import { AnimationPreviewComponent } from './animation-preview.component'; // <-- 1. Importa el componente de animación
 
 @Component({
   selector: 'app-root',
   standalone: true,
   // 2. Añadir ComboBoxComponent a los imports
-  imports: [CommonModule, RouterOutlet, TreeNodeComponent, ComboBoxComponent],
+  imports: [CommonModule,
+    RouterOutlet, 
+    TreeNodeComponent, 
+    ComboBoxComponent,
+    AnimationPreviewComponent], // <-- 2. Añádelo aquí
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
