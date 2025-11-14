@@ -1,1 +1,22 @@
+<!-- Contenedor principal para las 4 animaciones de dirección -->
+<div class="directions-container">
 
+  <!-- Iteramos sobre cada una de las 4 direcciones (back, left, front, right) -->
+  <div *ngFor="let direction of directions; let i = index" class="direction-wrapper">
+    
+    <!-- El título de la dirección -->
+    <div class="direction-label">{{ direction }}</div>
+
+    <!-- El viewport que recorta y muestra solo un frame de la animación -->
+    <div class="animation-viewport">
+
+      <!-- Contenedor para todas las capas del personaje (cuerpo, pelo, ropa, etc.) -->
+      <!-- La clase 'animate' y la variable CSS '--direction-row' controlan la animación -->
+      <div class="character-layers-container animate" [style.--direction-row]="i">
+
+        <!-- Dibujamos cada capa del personaje (una imagen encima de otra) -->
+        <img *ngFor="let layer of sortedLayers" [src]="getSpriteSheetSrc(layer)" class="character-layer-spritesheet" [style.zIndex]="layer.zIndex">
+      </div>
+    </div>
+  </div>
+</div>

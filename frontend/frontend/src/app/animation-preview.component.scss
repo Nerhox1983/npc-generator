@@ -1,0 +1,65 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+/* Contenedor para las 4 vistas de dirección */
+.directions-container {
+  display: flex;
+  justify-content: space-around; /* Distribuye el espacio entre las animaciones */
+  gap: 10px; /* Espacio entre cada animación */
+  width: 100%;
+}
+
+/* Contenedor para una animación individual y su etiqueta */
+.direction-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.direction-label {
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
+
+/* El "viewport" o "ventana" que mostrará un solo frame.
+   Su tamaño es el de un único frame del personaje (64x64). */
+.animation-viewport {
+  width: 64px;
+  height: 64px;
+  border: 1px solid var(--border-color);
+  overflow: hidden; /* ¡La magia está aquí! Oculta el resto de la hoja de sprites. */
+  position: relative;
+  background-color: var(--preview-bg-color, #333);
+}
+
+/* Contenedor que se moverá dentro del viewport. */
+.character-layers-container {
+  position: absolute;
+  width: 128px;  /* Ancho total de la hoja de sprites */
+  height: 256px; /* Alto total de la hoja de sprites */
+}
+
+/* Cada una de las imágenes de capa (cuerpo, pelo, etc.) */
+.character-layer-spritesheet {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated; /* Mantiene el estilo pixel art */
+}
+
+/* La animación en sí */
+.animate {
+  /* Usamos la variable --direction-row para seleccionar la fila correcta de la hoja de sprites. */
+  /* steps(2) indica que la animación tiene 2 frames (las 2 columnas). */
+  animation: cycle-frames 1s steps(2) infinite;
+}
+
+@keyframes cycle-frames {
+  from { transform: translate(0, calc(var(--direction-row, 0) * -64px)); }
+  to   { transform: translate(-128px, calc(var(--direction-row, 0) * -64px)); }
+}

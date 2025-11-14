@@ -25,8 +25,12 @@
       <tr>
         <td>      
           <div class="animation-panel">          
-          <!-- Aquí irá el componente de previsualización de animaciones -->
-          <app-animation-preview></app-animation-preview>
+          <!-- Pasamos los datos necesarios al componente de animación -->
+          <app-animation-preview
+            [characterState]="characterState"
+            [movementType]="selectedMovementType"
+            [baseAssetUrl]="baseAssetUrl"
+          ></app-animation-preview>
         </div>      
       </td>
       <td>Otro dato</td>

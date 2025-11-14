@@ -34,7 +34,7 @@ export class AppComponent implements OnInit {
   public movementTypes: string[] = ['Idle', 'Walk', 'Run', 'Sleep'];
   public selectedMovementType: string = 'Idle'; // Valor inicial
 
-  private baseAssetUrl = 'http://localhost:3000';
+  public baseAssetUrl = 'http://localhost:3000';
 
   // Nuevo mapa para indexar opciones por su ID para búsquedas rápidas
   private indexedOptions: Map<string, { node: CategoryNode, option: Option }> = new Map();
