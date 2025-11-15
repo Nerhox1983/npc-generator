@@ -44,8 +44,8 @@
           { 
             "id": "shirt_everyday-work", 
             "name": "Manga larga beige", 
-            "image": "/assets/previews/top/shirts/adult_everyday-work_beige.png",
-            "file": "/assets/character/top/shirts/adult_everyday-work_beige.png"
+            "image": "/assets/previews/top/shirts/adult_male_everyday-work_beige.png",
+            "file": "/assets/character/top/shirts/adult__male_everyday-work_beige.png"
           }
         ]
       },
@@ -93,7 +93,7 @@
           "file": "/assets/character/top/sports/female_adult_bra_white.png" }          
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
-      },
+      },      
       {
         "id": "female_shirts",
         "name": "Polos femeninos",
@@ -106,6 +106,20 @@
           "file": "/assets/character/top/shirts/adult_female_polo_blue.png" }                   
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
+      },
+      {
+        "id": "everyday-work_shirts",
+        "name": "Camisas de trabajo",
+        "renderLayer": "shirt",
+        "zIndex": 2,
+        "options": [
+          { 
+            "id": "shirt_everyday-work", 
+            "name": "Manga larga beige", 
+            "image": "/assets/previews/top/shirts/adult_female_everyday-work_beige.png",
+            "file": "/assets/character/idle/top/shirts/adult_female_everyday-work_beige.png"
+          }
+        ]
       },
       {
         "id": "female_bottoms",
