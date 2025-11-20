@@ -170,14 +170,31 @@
         "name": "Peinado corto curvado",
         "renderLayer": "hairstyle",
         "zIndex": 4,
-        "options": [
-          {"id": "adult_short_curved_top_hairstyle_black", 
+        "options": 
+        [
+          {
+            "id": "adult_short_curved_top_hairstyle_black", 
           "name": "Negro", 
           "image": "/assets/previews/hairstyle/adult_short_curved_top_hairstyle_black.png", 
           "file": "/assets/character/hairstyle/adult_short_curved_top_hairstyle_black.png" 
-        }          
+          }          
         ]        
-      },
+      },      
+      {
+        "id": "adult_long_curved_top_hairstyle",
+        "name": "Peinado largo curvado",
+        "renderLayer": "hairstyle",
+        "zIndex": 4,
+        "options": 
+        [
+          {
+            "id": "adult_long_curved_top_hairstyle_black", 
+          "name": "Negro", 
+          "image": "/assets/previews/hairstyle/adult_long_curved_top_hairstyle_black.png", 
+          "file": "/assets/character/hairstyle/adult_long_curved_top_hairstyle_black.png" 
+          }          
+        ]        
+      },      
       {
         "id": "eye_color_01",
         "name": "Ojos tipo 01",
