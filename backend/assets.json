@@ -1,10 +1,10 @@
 [
   {
     "id": "body_and_torso",
-    "name": "Cuerpos",
+    "name": "Cuerpo y Torso",
     "children": [
       { 
-        "id": "base_body",
+        "id": "base_body_male",
         "name": "Torsos Masculinos",
         "renderLayer": "body",
         "zIndex": 0,
@@ -13,10 +13,19 @@
           { 
             "id": "male_body_light", 
             "name": "Masculino claro", 
-            "image": "/assets/previews/body/male_body_light.png",          
+            "image": "/assets/previews/body/male_body_light.png",
             "file": "/assets/character/body/male_body_light.png", 
             "syncWith": { "layer": "head", "optionId": "male_human_light" } 
-          },
+          }
+        ]
+      },
+      { 
+        "id": "base_body_female",
+        "name": "Torsos Femeninos",
+        "renderLayer": "body",
+        "zIndex": 0,
+        "options": 
+        [
           { 
             "id": "female_body_light", 
             "name": "Femenino claro", 
@@ -24,156 +33,7 @@
             "file": "/assets/character/body/female_body_light.png", 
             "syncWith": { "layer": "head", "optionId": "female_human_light" } 
           }
-        ]
-      },
-      {
-        "id": "shirts",
-        "name": "Polos",
-        "renderLayer": "shirt", 
-        "zIndex": 2,
-        "options": [
-          { 
-            "id": "shirt_polo", 
-            "name": "Manga corta azul", 
-            "image": "/assets/previews/top/shirts/adult_male_polo_blue.png",
-            "file": "/assets/character/top/shirts/adult_male_polo_blue.png"
-          }
-        ]
-      },
-      {
-        "id": "everyday-work_shirts",
-        "name": "Camisas de trabajo",
-        "renderLayer": "shirt",
-        "zIndex": 2,
-        "options": [
-          { 
-            "id": "shirt_everyday-work", 
-            "name": "Manga larga beige", 
-            "image": "/assets/previews/top/shirts/adult_male_everyday-work_beige.png",
-            "file": "/assets/character/top/shirts/adult__male_everyday-work_beige.png"
-          }
-        ]
-      },
-      {
-        "id": "traditionals",
-        "name": "Sombreros tradicionales",
-        "renderLayer": "colombian hats", 
-        "zIndex": 5,
-        "options":
-        [
-          {
-            "id": "adult_wide-brimmed_hat",
-            "name": "Beige",
-            "image": "/assets/previews/top/traditional/adult_wide-brimmed_hat_beige.png",
-            "file": "/assets/character/top/traditional/adult_wide-brimmed_hat_beige.png"
-          }            
-        ]
-      },
-      {
-        "id": "traditionals",
-        "name": "Ponchos",
-        "renderLayer": "poncho", 
-        "zIndex": 3,
-        "options":
-        [
-          {
-            "id": "traditional_poncho",
-            "name": "Lila",
-            "image": "/assets/previews/top/traditional/adult_poncho_lila.png",
-            "file": "/assets/character/top/traditional/adult_poncho_lila.png"
-          }            
-        ]
-      },
-      {
-        "id": "female_bras",
-        "name": "Sostenes",
-        "renderLayer": "top",
-        "zIndex": 1,
-        "options": [
-          { "id": "top_bra_pink", "name": "Rosado", "image": "/assets/previews/top/sports/female_adult_bra_pink.png", 
-          "file": "/assets/character/top/sports/female_adult_bra_pink.png" },
-          { "id": "top_bra_red", "name": "Rojo", "image": "/assets/previews/top/sports/female_adult_bra_red.png", 
-          "file": "/assets/character/top/sports/female_adult_bra_red.png" },
-          { "id": "top_bra_white", "name": "Blanco", "image": "/assets/previews/top/sports/female_adult_bra_white.png", 
-          "file": "/assets/character/top/sports/female_adult_bra_white.png" }          
-        ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
-      },      
-      {
-        "id": "female_shirts",
-        "name": "Polos femeninos",
-        "renderLayer": "shirt",
-        "zIndex": 2,
-        "options": [
-          { "id": "top_polo", 
-          "name": "Azul", 
-          "image": "/assets/previews/top/shirts/adult_female_polo_blue.png", 
-          "file": "/assets/character/top/shirts/adult_female_polo_blue.png" }                   
-        ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
-      },
-      {
-        "id": "everyday-work_shirts",
-        "name": "Camisas de trabajo",
-        "renderLayer": "shirt",
-        "zIndex": 2,
-        "options": [
-          { 
-            "id": "shirt_everyday-work", 
-            "name": "Manga larga beige", 
-            "image": "/assets/previews/top/shirts/adult_female_everyday-work_beige.png",
-            "file": "/assets/character/idle/top/shirts/adult_female_everyday-work_beige.png"
-          }
-        ]
-      },
-      {
-        "id": "female_bottoms",
-        "name": "Bikinis",
-        "renderLayer": "bottom", 
-        "zIndex": 1,
-        "options": [
-          { "id": "bottom_bikini_pink", "name": "Rosado", "image": "/assets/previews/bottom/sports/female_adult_bikini_pink.png", 
-          "file": "/assets/character/bottom/sports/female_adult_bikini_pink.png" },
-          { "id": "bottom_bikini_red", "name": "Rojo", "image": "/assets/previews/bottom/sports/female_adult_bikini_red.png", 
-          "file": "/assets/character/bottom/sports/female_adult_bikini_red.png" },
-          { "id": "bottom_bikini_white", "name": "Blanco", "image": "/assets/previews/bottom/sports/female_adult_bikini_white.png", 
-          "file": "/assets/character/bottom/sports/female_adult_bikini_white.png" }
-          
-        ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
-      },
-      {
-        "id": "female_torso",
-        "name": "Bañador de una pieza femenino",
-        "renderLayer": "torso", 
-        "zIndex": 1,
-        "options": [
-          { "id": "bottom_bikini", "name": "Bañador de una pieza blanco", "image": "/assets/previews/torso/sports/female_adult_onepieceswimsuit_white.png", 
-          "file": "/assets/character/torso/sports/female_adult_onepieceswimsuit_white.png" }          
-          
-        ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
-      }
-    ]
-  },
-   {
-    "id": "body_and_torso",
-    "name": "Cuerpos Femeninos",
-    "children": [
-      { 
-        "id": "base_body",
-        "name": "Torsos Femeninos",
-        "renderLayer": "body",
-        "zIndex": 0,
-        "options": 
-        [
-          { 
-            "id": "male_body_light", 
-            "name": "Fememino claro", 
-            "image": "/assets/previews/body/female_body_light.png",          
-            "file": "/assets/character/body/female_body_light.png", 
-            "syncWith": { "layer": "head", "optionId": "female_human_light" } 
-          },
+          ,
           { 
             "id": "female_body_amber", 
             "name": "Femenino Trigueño", 
@@ -198,7 +58,7 @@
         ]
       },
       {
-        "id": "everyday-work_shirts",
+        "id": "everyday-work_shirts_male",
         "name": "Camisas de trabajo",
         "renderLayer": "shirt",
         "zIndex": 2,
@@ -212,7 +72,7 @@
         ]
       },
       {
-        "id": "traditionals",
+        "id": "traditional_hats",
         "name": "Sombreros tradicionales",
         "renderLayer": "colombian hats", 
         "zIndex": 5,
@@ -227,7 +87,7 @@
         ]
       },
       {
-        "id": "traditionals",
+        "id": "traditional_ponchos",
         "name": "Ponchos",
         "renderLayer": "poncho", 
         "zIndex": 3,
@@ -270,7 +130,7 @@
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
       },
       {
-        "id": "everyday-work_shirts",
+        "id": "everyday-work_shirts_female",
         "name": "Camisas de trabajo",
         "renderLayer": "shirt",
         "zIndex": 2,
@@ -324,7 +184,8 @@
         "zIndex": 1,
         "options": [
           { "id": "male_human_light", "name": "Masculino claro ", "image": "/assets/previews/head/human/male_human_light.png", "file": "/assets/character/head/human/male_human_light.png", "syncWith": { "layer": "body", "optionId": "male_body_light" } },
-          { "id": "female_human_light", "name": "Femenino claro", "image": "/assets/previews/head/human/female_human_light.png", "file": "/assets/character/head/human/female_human_light.png", "syncWith": { "layer": "body", "optionId": "female_body_light" } }
+          { "id": "female_human_light", "name": "Femenino claro", "image": "/assets/previews/head/human/female_human_light.png", "file": "/assets/character/head/human/female_human_light.png", "syncWith": { "layer": "body", "optionId": "female_body_light" } },
+          { "id": "female_human_amber", "name": "Femenino Trigueño", "image": "/assets/previews/head/human/female_human_amber.png", "file": "/assets/character/head/human/female_human_amber.png", "syncWith": { "layer": "body", "optionId": "female_body_amber" } }
         ]
       },
       {
@@ -399,6 +260,22 @@
           "file": "/assets/character/bottom/pants/adult_jeans_green.png" }
         ]
       }
+      ,
+      {
+        "id": "traditional_skirts_female",
+        "name": "Faldas tradicionales",
+        "renderLayer": "pants",
+        "zIndex": 2,
+        "options": [
+          { 
+            "id": "adult_female_white_skirt_turquoise_pink_purple", 
+            "name": "Falda tradicional blanca", 
+            "image": "/assets/previews/bottom/traditional/adult_female_white_skirt_turquoise_pink_purple.png", 
+            "file": "/assets/character/idle/bottom/traditional/adult_female_white_skirt_turquoise_pink_purple.png" 
+          }
+        ],
+        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
+      }
     ]
   },
   {
@@ -406,15 +283,23 @@
     "name": "Calzado",
     "children": [
       {
-        "id": "traditionals",
+        "id": "traditional_feetwear",
         "name": "Calzado tradicional",
         "renderLayer": "feetwear",
         "zIndex": 3,
         "options": [
-          { "id": "Alpargata_beige", 
-          "name": "Alpargata", 
-          "image": "/assets/previews/bottom/feetwear/adult_alpargatas.png", 
-          "file": "/assets/character/bottom/feetwear/adult_alpargatas.png" }          
+          { 
+            "id": "Alpargata_beige", 
+            "name": "Alpargata", 
+            "image": "/assets/previews/bottom/feetwear/adult_alpargatas.png", 
+            "file": "/assets/character/bottom/feetwear/adult_alpargatas.png" 
+          },          
+          { 
+            "id": "Alpargata_blue", 
+            "name": "Alpargata Azul", 
+            "image": "/assets/previews/bottom/feetwear/adult_alpargatas.png", 
+            "file": "/assets/character/bottom/feetwear/adult_alpargatas.png" 
+          }
         ]
       }
     ]

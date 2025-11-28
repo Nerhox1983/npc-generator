@@ -27,7 +27,6 @@
   flex-direction: column; /* Apila la barra de acciones y el contenido principal verticalmente */
   gap: 1rem; /* Espacio entre la barra de acciones y el contenido */
   padding: 2rem;
-  height: 100%; /* <-- AÑADIDO: Clave para que el contenedor sepa su altura */
   overflow: hidden; /* Contiene el layout para evitar scrolls inesperados */
 }
 

@@ -1,0 +1,6 @@
+projectKey=app-web-npc
+serverUrl=http://localhost:9005
+serverVersion=25.10.0.114319
+dashboardUrl=http://localhost:9005/dashboard?id=app-web-npc
+ceTaskId=75944ba1-7b03-4f31-8883-caaa4e8dcbd8
+ceTaskUrl=http://localhost:9005/api/ce/task?id=75944ba1-7b03-4f31-8883-caaa4e8dcbd8
