@@ -156,7 +156,7 @@ export class AppComponent implements OnInit {
 
     // Definimos el tamaño del canvas (debe coincidir con el tamaño de tus sprites)
     const spriteWidth = 128;
-    const spriteHeight = 64;
+    const spriteHeight = 256;
     canvas.width = spriteWidth;
     canvas.height = spriteHeight;
 

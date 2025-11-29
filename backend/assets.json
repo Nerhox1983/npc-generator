@@ -32,14 +32,28 @@
             "image": "/assets/previews/body/female_body_light.png", 
             "file": "/assets/character/body/female_body_light.png", 
             "syncWith": { "layer": "head", "optionId": "female_human_light" } 
-          }
-          ,
+          },
           { 
             "id": "female_body_amber", 
             "name": "Femenino Trigueño", 
             "image": "/assets/previews/body/female_body_amber.png", 
             "file": "/assets/character/body/female_body_amber.png", 
             "syncWith": { "layer": "head", "optionId": "female_human_amber" } 
+          }
+        ]
+      },
+      {
+        "id": "headclothes",
+        "name": "Accesorios para la cabeza",
+        "renderLayer": "head accessory",
+        "zIndex": 5,
+        "options": 
+        [
+          {
+            "id": "headband",
+            "name": "Balaca Lila",
+            "image": "/assets/previews/top/headclothes/adult_female_lila_headband.png",
+            "file": "/assets/character/top/headclothes/adult_female_lila_headband.png"
           }
         ]
       },
@@ -67,7 +81,7 @@
             "id": "shirt_everyday-work", 
             "name": "Manga larga beige", 
             "image": "/assets/previews/top/shirts/adult_male_everyday-work_beige.png",
-            "file": "/assets/character/top/shirts/adult__male_everyday-work_beige.png"
+            "file": "/assets/character/top/shirts/adult_male_everyday-work_beige.png"
           }
         ]
       },
@@ -141,6 +155,26 @@
             "image": "/assets/previews/top/shirts/adult_female_everyday-work_beige.png",
             "file": "/assets/character/idle/top/shirts/adult_female_everyday-work_beige.png"
           }
+        ]
+      },
+      {
+        "id": "traditonal-blouses",
+        "name": "Blusas tradicionales",
+        "renderLayer": "shirt",
+        "zIndex": 2,
+        "options": [
+          { 
+            "id": "blouse-white", 
+            "name": "Blusa Tradicional Blanca con bordados turquesa, rosado y morado", 
+            "image": "/assets/previews/top/traditional/adult_female_white_blouse_turquoise_pink_purple.png",
+            "file": "/assets/character/idle/top/traditional/adult_female_white_blouse_turquoise_pink_purple.png"
+          },
+          {
+            "id": "blouse-yellow", 
+            "name": "Blusa Tradicional Amarilla con bordados azul y rojo", 
+            "image": "/assets/previews/top/traditional/adult_female_yellow_blouse_blue_red.png",
+            "file": "/assets/character/idle/top/traditional/adult_female_yellow_blouse_blue_red.png"
+          }          
         ]
       },
       {
@@ -272,6 +306,12 @@
             "name": "Falda tradicional blanca", 
             "image": "/assets/previews/bottom/traditional/adult_female_white_skirt_turquoise_pink_purple.png", 
             "file": "/assets/character/idle/bottom/traditional/adult_female_white_skirt_turquoise_pink_purple.png" 
+          },
+          {
+            "id": "adult_female_yellow_skirt_blue_red",
+            "name": "Falda tradicional amarilla",
+            "image": "/assets/previews/bottom/traditional/adult_female_yellow_skirt_blue_red.png",
+            "file": "/assets/character/idle/bottom/traditional/adult_female_yellow_skirt_blue_red.png"
           }
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
