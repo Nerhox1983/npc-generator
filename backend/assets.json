@@ -58,6 +58,27 @@
         ]
       },
       {
+        "id": "earrings",
+        "name": "Aretes",
+        "renderLayer": "earrings",
+        "zIndex": 5,
+        "options":
+        [
+          {
+            "id": "left_earring_gold_hoop",
+            "name": "Arete izquierdo de aro dorado",
+            "image": "/assets/previews/top/headclothes/adult_left_earring_gold_hoop.png",
+            "file": "/assets/character/idle/top/headclothes/adult_left_earring_gold_hoop.png"
+          },
+          {
+            "id": "right_earring_gold_hoop",
+            "name": "Arete derecho de aro dorado",
+            "image": "/assets/previews/top/headclothes/adult_right_earring_gold_hoop.png",
+            "file": "/assets/character/idle/top/headclothes/adult_right_earring_gold_hoop.png"
+          }
+        ]
+      },
+      {
         "id": "shirts",
         "name": "Polos",
         "renderLayer": "shirt", 
