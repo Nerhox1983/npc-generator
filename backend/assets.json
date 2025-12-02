@@ -58,23 +58,44 @@
         ]
       },
       {
-        "id": "earrings",
-        "name": "Aretes",
-        "renderLayer": "earrings",
+        "id": "left_earrings",
+        "name": "Arete Izquierdo",
+        "renderLayer": "left_earring",
         "zIndex": 5,
-        "options":
-        [
+        "options": [
           {
             "id": "left_earring_gold_hoop",
             "name": "Arete izquierdo de aro dorado",
             "image": "/assets/previews/top/headclothes/adult_left_earring_gold_hoop.png",
             "file": "/assets/character/idle/top/headclothes/adult_left_earring_gold_hoop.png"
-          },
+          }
+        ]
+      },
+      {
+        "id": "right_earrings",
+        "name": "Arete Derecho",
+        "renderLayer": "right_earring",
+        "zIndex": 5,
+        "options": [
           {
             "id": "right_earring_gold_hoop",
             "name": "Arete derecho de aro dorado",
             "image": "/assets/previews/top/headclothes/adult_right_earring_gold_hoop.png",
             "file": "/assets/character/idle/top/headclothes/adult_right_earring_gold_hoop.png"
+          }
+        ]
+      },
+      {
+        "id": "female_jackets",
+        "name": "Chaquetas femeninas",
+        "renderLayer": "jacket",
+        "zIndex": 3,
+        "options": [
+          {
+            "id": "female_jacket_blue",
+            "name": "Azul",
+            "image": "/assets/previews/top/jackets/adult_female_jacket_bluejean.png",
+            "file": "/assets/character/top/jackets/adult_female_jacket_bluejean.png"
           }
         ]
       },
@@ -220,13 +241,40 @@
         "renderLayer": "torso", 
         "zIndex": 1,
         "options": [
-          { "id": "bottom_bikini", "name": "Bañador de una pieza blanco", "image": "/assets/previews/torso/sports/female_adult_onepieceswimsuit_white.png", 
-          "file": "/assets/character/torso/sports/female_adult_onepieceswimsuit_white.png" }          
-          
+          { 
+            "id": "bottom_bikini", 
+            "name": "Bañador de una pieza blanco", 
+            "image": "/assets/previews/torso/sports/female_adult_onepieceswimsuit_white.png", 
+            "file": "/assets/character/torso/sports/female_adult_onepieceswimsuit_white.png" 
+          }                    
         ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
-      }
-    ]
+        "dependsOn": 
+        { 
+          "layer": "body", 
+          "optionIdPrefix": "female" 
+        }        
+      },
+      {
+        "id": "female_dresses",
+        "name": "Vestidos una pieza femenino",
+        "renderLayer": "torso", 
+        "zIndex": 1,
+        "options": 
+        [
+          { 
+            "id": "female_dress_red_dotted", 
+            "name": "Vestido rojo con puntos", 
+            "image": "/assets/previews/torso/traditional/female_adult_dress_red_dotted.png", 
+            "file": "/assets/character/idle/torso/traditional/female_adult_dress_red_dotted.png"
+          }                    
+        ],
+        "dependsOn": 
+        { 
+          "layer": "body", 
+          "optionIdPrefix": "female" 
+        }
+      } 
+    ]   
   },
   {
     "id": "head",
@@ -308,14 +356,14 @@
         "name": "Jeans",
         "renderLayer": "pants",
         "zIndex": 2,
-        "options": [
+        "options": 
+        [
           { "id": "jeans_blue", "name": "Azul", "image": "/assets/previews/bottom/pants/adult_jeans_blue.png", 
           "file": "/assets/character/bottom/pants/adult_jeans_blue.png" },
           { "id": "pants_gray", "name": "Verde", "image": "/assets/previews/bottom/pants/adult_jeans_green.png", 
           "file": "/assets/character/bottom/pants/adult_jeans_green.png" }
         ]
-      }
-      ,
+      },
       {
         "id": "traditional_skirts_female",
         "name": "Faldas tradicionales",
