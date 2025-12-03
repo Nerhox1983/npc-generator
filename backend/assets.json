@@ -69,10 +69,16 @@
         "options": 
         [
           {
-            "id": "headband",
+            "id": "headband lila",
             "name": "Balaca Lila",
             "image": "/assets/previews/top/headclothes/adult_female_lila_headband.png",
             "file": "/assets/character/top/headclothes/adult_female_lila_headband.png"
+          },
+          {
+            "id": "headwarp red",
+            "name": "Pañoleta Roja con nudo",
+            "image": "/assets/previews/top/headclothes/adult_female_red_headwarp.png",
+            "file": "/assets/character/top/headclothes/adult_female_red_headwarp.png"
           }
         ]
       },
@@ -292,6 +298,21 @@
           "layer": "body", 
           "optionIdPrefix": "female" 
         }
+      },
+      {
+        "id": "female_aprons",
+        "name": "Delantales femeninos",
+        "renderLayer": "torso", 
+        "zIndex": 4,
+        "options": 
+        [
+          {
+            "id": "female_apron_white",
+            "name": "Delantal Blanco",
+            "image": "/assets/previews/torso/traditional/female_adult_apron_white.png",
+            "file": "/assets/character/torso/traditional/female_adult_apron_white.png"            
+            }
+        ]
       } 
     ]   
   },
@@ -307,7 +328,11 @@
         "options": [
           { "id": "male_human_light", "name": "Masculino claro ", "image": "/assets/previews/head/human/male_human_light.png", "file": "/assets/character/head/human/male_human_light.png", "syncWith": { "layer": "body", "optionId": "male_body_light" } },
           { "id": "female_human_light", "name": "Femenino claro", "image": "/assets/previews/head/human/female_human_light.png", "file": "/assets/character/head/human/female_human_light.png", "syncWith": { "layer": "body", "optionId": "female_body_light" } },
-          { "id": "female_human_amber", "name": "Femenino Trigueño", "image": "/assets/previews/head/human/female_human_amber.png", "file": "/assets/character/head/human/female_human_amber.png", "syncWith": { "layer": "body", "optionId": "female_body_amber" } }
+          { "id": "female_human_amber", "name": "Femenino Trigueño", "image": "/assets/previews/head/human/female_human_amber.png", "file": "/assets/character/head/human/female_human_amber.png", "syncWith": { "layer": "body", "optionId": "female_body_amber" } },
+          { "id": "female_human_olive", "name": "Femenino Moreno Claro", "image": "/assets/previews/head/human/female_human_olive.png", "file": "/assets/character/head/human/female_human_olive.png", "syncWith": { "layer": "body", "optionId": "female_body_olive" } },
+          { "id": "female_human_olive", "name": "Femenino Moreno Claro", "image": "/assets/previews/head/human/female_human_olive.png", "file": "/assets/character/head/human/female_human_olive.png", "syncWith": { "layer": "body", "optionId": "female_body_olive" } },
+          { "id": "female_human_amber", "name": "Femenino Trigueño", "image": "/assets/previews/head/human/female_human_amber.png", "file": "/assets/character/head/human/female_human_amber.png", "syncWith": { "layer": "body", "optionId": "female_body_amber" } },
+          { "id": "female_human_olive", "name": "Femenino Moreno Claro", "image": "/assets/previews/head/human/female_human_olive.png", "file": "/assets/character/head/human/female_human_olive.png", "syncWith": { "layer": "body", "optionId": "female_body_olive" } }
         ]
       },
       {
