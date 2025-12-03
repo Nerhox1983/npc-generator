@@ -31,14 +31,33 @@
             "name": "Femenino claro", 
             "image": "/assets/previews/body/female_body_light.png", 
             "file": "/assets/character/body/female_body_light.png", 
-            "syncWith": { "layer": "head", "optionId": "female_human_light" } 
+            "syncWith": 
+            { 
+              "layer": "head", 
+              "optionId": "female_human_light" 
+            } 
           },
           { 
             "id": "female_body_amber", 
             "name": "Femenino Trigueño", 
             "image": "/assets/previews/body/female_body_amber.png", 
             "file": "/assets/character/body/female_body_amber.png", 
-            "syncWith": { "layer": "head", "optionId": "female_human_amber" } 
+            "syncWith": 
+            { 
+              "layer": "head", 
+              "optionId": "female_human_amber" 
+            } 
+          },
+          { 
+            "id": "female_body_olive", 
+            "name": "Femenino Moreno Claro", 
+            "image": "/assets/previews/body/female_body_olive.png", 
+            "file": "/assets/character/body/female_body_olive.png", 
+            "syncWith": 
+            { 
+              "layer": "head", 
+              "optionId": "female_human_olive" 
+            } 
           }
         ]
       },
