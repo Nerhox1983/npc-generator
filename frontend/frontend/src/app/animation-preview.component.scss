@@ -53,13 +53,22 @@
 }
 
 /* La animación en sí */
-.animate {
+.animate 
+{
   /* Usamos la variable --direction-row para seleccionar la fila correcta de la hoja de sprites. */
   /* steps(2) indica que la animación tiene 2 frames (las 2 columnas). */
   animation: cycle-frames 1s steps(2) infinite;
 }
 
-@keyframes cycle-frames {
-  from { transform: translate(0, calc(var(--direction-row, 0) * -64px)); }
-  to   { transform: translate(-128px, calc(var(--direction-row, 0) * -64px)); }
+@keyframes cycle-frames 
+{
+  from 
+  { 
+    transform: translate(0, calc(var(--direction-row, 0) * -64px)); 
+  }
+  to   
+  { 
+    transform: translate(-128px, calc(var(--direction-row, 0) * -64px)); 
+  }
 }
+
