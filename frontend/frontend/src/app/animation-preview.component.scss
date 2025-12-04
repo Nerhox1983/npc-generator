@@ -37,9 +37,11 @@
 
 /* Contenedor que se moverá dentro del viewport. */
 .character-layers-container {
-  position: absolute;
-  width: 128px;  /* Ancho total de la hoja de sprites */
-  height: 256px; /* Alto total de la hoja de sprites */
+  position: relative; /* Cambiado de absolute a relative */
+  /* El ancho de este contenedor debe ser el mismo que el de la hoja de sprites
+     para que la animación se calcule correctamente. */
+  width: calc(var(--animation-total-width, 128) * 1px);
+  height: 256px; /* Alto total del spritesheet (4 direcciones * 64px) */
 }
 
 /* Cada una de las imágenes de capa (cuerpo, pelo, etc.) */
@@ -56,19 +58,20 @@
 .animate 
 {
   /* Usamos la variable --direction-row para seleccionar la fila correcta de la hoja de sprites. */
-  /* steps(2) indica que la animación tiene 2 frames (las 2 columnas). */
-  animation: cycle-frames 1s steps(2) infinite;
+  /* La función steps() usa la variable --animation-frames para saber cuántos fotogramas tiene. */
+  animation: cycle-frames 1s steps(var(--animation-frames, 2)) infinite;
 }
 
 @keyframes cycle-frames 
 {
   from 
   { 
-    transform: translate(0, calc(var(--direction-row, 0) * -64px)); 
+    transform: translate(0, calc(var(--direction-row, 0) * -64px));
   }
   to   
   { 
-    transform: translate(-128px, calc(var(--direction-row, 0) * -64px)); 
+    /* El 'transform' debe moverse el ancho TOTAL de la hoja de sprites.
+       La función steps() se encarga de dividir este movimiento en los fotogramas correctos. */
+    transform: translate(calc(var(--animation-total-width, 128) * -1px), calc(var(--direction-row, 0) * -64px));
   }
 }
-

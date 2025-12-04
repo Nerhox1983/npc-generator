@@ -71,7 +71,7 @@
             "id": "left_earring_gold_hoop",
             "name": "Arete izquierdo de aro dorado",
             "image": "/assets/previews/top/headclothes/adult_left_earring_gold_hoop.png",
-            "file": "/assets/character/idle/top/headclothes/adult_left_earring_gold_hoop.png"
+            "file": "/assets/character/top/headclothes/adult_left_earring_gold_hoop.png"
           }
         ]
       },
@@ -85,7 +85,7 @@
             "id": "right_earring_gold_hoop",
             "name": "Arete derecho de aro dorado",
             "image": "/assets/previews/top/headclothes/adult_right_earring_gold_hoop.png",
-            "file": "/assets/character/idle/top/headclothes/adult_right_earring_gold_hoop.png"
+            "file": "/assets/character/top/headclothes/adult_right_earring_gold_hoop.png"
           }
         ]
       },
@@ -199,7 +199,7 @@
             "id": "shirt_everyday-work", 
             "name": "Manga larga beige", 
             "image": "/assets/previews/top/shirts/adult_female_everyday-work_beige.png",
-            "file": "/assets/character/idle/top/shirts/adult_female_everyday-work_beige.png"
+            "file": "/assets/character/top/shirts/adult_female_everyday-work_beige.png"
           }
         ]
       },
@@ -213,13 +213,13 @@
             "id": "blouse-white", 
             "name": "Blusa Tradicional Blanca con bordados turquesa, rosado y morado", 
             "image": "/assets/previews/top/traditional/adult_female_white_blouse_turquoise_pink_purple.png",
-            "file": "/assets/character/idle/top/traditional/adult_female_white_blouse_turquoise_pink_purple.png"
+            "file": "/assets/character/top/traditional/adult_female_white_blouse_turquoise_pink_purple.png"
           },
           {
             "id": "blouse-yellow", 
             "name": "Blusa Tradicional Amarilla con bordados azul y rojo", 
             "image": "/assets/previews/top/traditional/adult_female_yellow_blouse_blue_red.png",
-            "file": "/assets/character/idle/top/traditional/adult_female_yellow_blouse_blue_red.png"
+            "file": "/assets/character/top/traditional/adult_female_yellow_blouse_blue_red.png"
           }          
         ]
       },
@@ -269,7 +269,7 @@
             "id": "female_dress_red_dotted", 
             "name": "Vestido rojo con puntos", 
             "image": "/assets/previews/torso/traditional/female_adult_dress_red_dotted.png", 
-            "file": "/assets/character/idle/torso/traditional/female_adult_dress_red_dotted.png"
+            "file": "/assets/character/torso/traditional/female_adult_dress_red_dotted.png"
           }                    
         ],
         "dependsOn": 
@@ -475,13 +475,13 @@
             "id": "adult_female_white_skirt_turquoise_pink_purple", 
             "name": "Falda tradicional blanca", 
             "image": "/assets/previews/bottom/traditional/adult_female_white_skirt_turquoise_pink_purple.png", 
-            "file": "/assets/character/idle/bottom/traditional/adult_female_white_skirt_turquoise_pink_purple.png" 
+            "file": "/assets/character/bottom/traditional/adult_female_white_skirt_turquoise_pink_purple.png" 
           },
           {
             "id": "adult_female_yellow_skirt_blue_red",
             "name": "Falda tradicional amarilla",
             "image": "/assets/previews/bottom/traditional/adult_female_yellow_skirt_blue_red.png",
-            "file": "/assets/character/idle/bottom/traditional/adult_female_yellow_skirt_blue_red.png"
+            "file": "/assets/character/bottom/traditional/adult_female_yellow_skirt_blue_red.png"
           }
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }

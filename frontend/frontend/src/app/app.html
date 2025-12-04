@@ -23,18 +23,15 @@
         <td>(Prox...)</td>        
       </tr>
       <tr>
-        <td>      
-          <div class="animation-panel">          
-          <!-- Pasamos los datos necesarios al componente de animación -->
-          <app-animation-preview
-            [characterState]="characterState"
-            [movementType]="selectedMovementType"
-            [baseAssetUrl]="baseAssetUrl"
-          ></app-animation-preview>
-        </div>      
-      </td>
-      <td>Otro dato</td>
-    
+        <td colspan="3">
+          <div class="animation-panel">
+            <app-animation-preview
+              [characterState]="characterState"
+              [movementType]="selectedMovementType"
+              [baseAssetUrl]="baseAssetUrl"
+            ></app-animation-preview>
+          </div>
+        </td>
       </tr>
     </tbody>
   </table>
@@ -42,7 +39,7 @@
     
     <combo-box 
       [options]="movementTypes" 
-      [(selectedOption)]="selectedMovementType" 
+      [selectedOption]="selectedMovementType" 
       (selectionChange)="onMovementTypeChange($event)">
     </combo-box>
   </div>

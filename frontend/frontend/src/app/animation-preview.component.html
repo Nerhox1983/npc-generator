@@ -12,10 +12,11 @@
 
       <!-- Contenedor para todas las capas del personaje (cuerpo, pelo, ropa, etc.) -->
       <!-- La clase 'animate' y la variable CSS '--direction-row' controlan la animación -->
-      <div class="character-layers-container animate" [style.--direction-row]="i">
+      <div class="character-layers-container animate" [style.--animation-frames]="animationFrames"
+          [style.--animation-total-width]="animationTotalWidth" [style.--direction-row]="i">
 
         <!-- Dibujamos cada capa del personaje (una imagen encima de otra) -->
-        <img *ngFor="let layer of sortedLayers" [src]="getSpriteSheetSrc(layer)" class="character-layer-spritesheet" [style.zIndex]="layer.zIndex">
+        <img *ngFor="let layer of sortedLayers" [src]="getSpriteSheetSrc(layer)" class="character-layer-spritesheet" [style.zIndex]="layer.zIndex" [attr.data-debug-src]="getSpriteSheetSrc(layer)">        
       </div>
     </div>
   </div>

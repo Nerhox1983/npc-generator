@@ -118,7 +118,7 @@ export class AppComponent implements OnInit {
 
   // Implementación del método para manejar el cambio de movimiento
   onMovementTypeChange(newMovement: string) {
-    console.log(`El tipo de movimiento ha cambiado a: ${newMovement}`);
+    //console.log(`El tipo de movimiento ha cambiado a: ${newMovement}`);
     this.selectedMovementType = newMovement;
     // No es necesario hacer más nada aquí. El cambio en `selectedMovementType`
     // será detectado por Angular, y los `[src]` de las imágenes en el HTML
@@ -129,11 +129,15 @@ export class AppComponent implements OnInit {
   getLayerSrc(layer: { option: Option }): string {
     // Esta es la ruta base, sin movimiento. Ej: /assets/character/body/male_body_light.png
     const baseFile = layer.option.file;
+
     // Eliminamos cualquier posible carpeta de movimiento que ya exista en la ruta para evitar duplicados.
     const cleanPath = baseFile.replace(/\/idle\/|\/walk\/|\/run\/|\/sleep\//, '/');
+
     // Ahora, insertamos la carpeta del movimiento seleccionado.
-    const basePath = cleanPath.replace('/assets/character/', `/assets/character/${this.selectedMovementType.toLowerCase()}/`);
+    const basePath = cleanPath.replace('/assets/character', `/assets/character/${this.selectedMovementType.toLowerCase()}`);
+    console.log(`Buscando hoja de sprites en: ${basePath}`);
     return `${this.baseAssetUrl}${basePath}`;
+    
   }
   // Asegurarse de que el índice se construya después de que `categoryTree` tenga datos.
   // Esto se hace en ngOnInit, pero si `categoryTree` se actualiza dinámicamente,
