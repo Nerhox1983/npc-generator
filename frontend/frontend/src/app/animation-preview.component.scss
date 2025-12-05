@@ -59,7 +59,7 @@
 {
   /* Usamos la variable --direction-row para seleccionar la fila correcta de la hoja de sprites. */
   /* La función steps() usa la variable --animation-frames para saber cuántos fotogramas tiene. */
-  animation: cycle-frames 1s steps(var(--animation-frames, 2)) infinite;
+  animation: cycle-frames var(--animation-duration, 1s) steps(var(--animation-frames, 2)) infinite;
 }
 
 @keyframes cycle-frames 

@@ -93,7 +93,7 @@ export class AppComponent implements OnInit {
 
   // Función auxiliar para buscar un nodo y una opción por el ID de la opción.
   // Ahora utiliza el índice para una búsqueda O(1) en promedio.
-  private findOptionById(optionId: string): { node: CategoryNode | null, option: Option | null } {
+  public findOptionById = (optionId: string): { node: CategoryNode | null, option: Option | null } => {
     const found = this.indexedOptions.get(optionId);
     return found ? found : { node: null, option: null };
   }
