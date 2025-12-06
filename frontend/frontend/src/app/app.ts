@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterOutlet } from '@angular/router';
 import { CharacterConfigService } from './services/character-config.service';
+import { AnimationConfig } from './models/animation-config.model';
 // Importamos el nuevo componente de árbol y el nuevo modelo de datos
 import { TreeNodeComponent } from './tree-node.component';
 import { ComboBoxComponent } from './combo-box.component'; // <-- 1. Importar el nuevo componente
@@ -33,6 +34,15 @@ export class AppComponent implements OnInit {
   // Propiedades para el ComboBox de movimiento
   public movementTypes: string[] = ['Idle', 'Walk', 'Run', 'Sleep'];
   public selectedMovementType: string = 'Idle'; // Valor inicial
+
+  // Mapa para las configuraciones de animación
+  public animationConfigs: Map<string, AnimationConfig> = new Map([
+    ['Idle',  { frames: 2, duration: '1s', frameWidth: 64 }],
+    ['Walk',  { frames: 4, duration: '1s', frameWidth: 64 }],
+    // Puedes añadir 'Run' y 'Sleep' aquí cuando tengas sus sprites
+  ]);
+
+  public currentAnimationConfig: AnimationConfig = this.animationConfigs.get('Idle')!;
 
   public baseAssetUrl = 'http://localhost:3000';
 
@@ -120,6 +130,7 @@ export class AppComponent implements OnInit {
   onMovementTypeChange(newMovement: string) {
     //console.log(`El tipo de movimiento ha cambiado a: ${newMovement}`);
     this.selectedMovementType = newMovement;
+    this.currentAnimationConfig = this.animationConfigs.get(newMovement) || this.animationConfigs.get('Idle')!;
     // No es necesario hacer más nada aquí. El cambio en `selectedMovementType`
     // será detectado por Angular, y los `[src]` de las imágenes en el HTML
     // se actualizarán automáticamente gracias al método `getLayerSrc`.
