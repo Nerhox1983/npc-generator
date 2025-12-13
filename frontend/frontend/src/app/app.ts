@@ -169,11 +169,19 @@ export class AppComponent implements OnInit {
       return;
     }
 
-    // Definimos el tamaño del canvas (debe coincidir con el tamaño de tus sprites)
-    const spriteWidth = 128;
-    const spriteHeight = 256;
-    canvas.width = spriteWidth;
-    canvas.height = spriteHeight;
+    // Definimos el tamaño del canvas dinámicamente según el movimiento
+    let canvasWidth: number;
+    let canvasHeight: number;
+
+    if (this.selectedMovementType.toLowerCase() === 'walk') {
+      canvasWidth = 9 * 64; // 576px
+      canvasHeight = 4 * 64; // 256px
+    } else { // 'idle' y otros casos
+      canvasWidth = 128;
+      canvasHeight = 256;
+    }
+    canvas.width = canvasWidth;
+    canvas.height = canvasHeight;
 
     // 3. Ordenamos las capas por zIndex para dibujarlas en el orden correcto (cuerpo primero, luego ropa, etc.)
     const sortedLayers = this.selectedLayers.sort((a, b) => a.zIndex - b.zIndex);
@@ -195,7 +203,7 @@ export class AppComponent implements OnInit {
       const imageUrl = this.getLayerSrc(layer);
       try {
         const image = await loadImage(imageUrl);
-        ctx.drawImage(image, 0, 0, spriteWidth, spriteHeight);
+        ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
       } catch (error) {
         console.error(`Error al cargar la capa: ${imageUrl}`, error);
       }

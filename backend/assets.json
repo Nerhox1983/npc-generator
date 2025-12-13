@@ -15,7 +15,22 @@
             "name": "Masculino claro", 
             "image": "/assets/previews/body/male_body_light.png",
             "file": "/assets/character/body/male_body_light.png", 
-            "syncWith": { "layer": "head", "optionId": "male_human_light" } 
+            "syncWith": 
+            { 
+              "layer": "head", 
+              "optionId": "male_human_light" 
+            } 
+          },
+          { 
+            "id": "male_body_amber", 
+            "name": "Masculino Trigueño", 
+            "image": "/assets/previews/body/male_body_amber.png",
+            "file": "/assets/character/body/male_body_amber.png", 
+            "syncWith": 
+            { 
+              "layer": "head", 
+              "optionId": "male_human_amber" 
+            } 
           }
         ]
       },
@@ -319,6 +334,17 @@
             { 
               "layer": "body", 
               "optionId": "male_body_light" 
+            } 
+          },
+          { 
+            "id": "male_human_amber", "name": 
+            "Masculino Trigueño", 
+            "image": "/assets/previews/head/human/male_human_amber.png", 
+            "file": "/assets/character/head/human/male_human_amber.png", 
+            "syncWith": 
+            { 
+              "layer": "body", 
+              "optionId": "male_body_amber" 
             } 
           },
           { 
