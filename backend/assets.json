@@ -31,6 +31,17 @@
               "layer": "head", 
               "optionId": "male_human_amber" 
             } 
+          },
+          { 
+            "id": "male_body_olive", 
+            "name": "Masculino Moreno Claro", 
+            "image": "/assets/previews/body/male_body_olive.png",
+            "file": "/assets/character/body/male_body_olive.png", 
+            "syncWith": 
+            { 
+              "layer": "head", 
+              "optionId": "male_human_olive" 
+            } 
           }
         ]
       },
@@ -326,8 +337,8 @@
         "zIndex": 1,
         "options": [
           { 
-            "id": "male_human_light", "name": 
-            "Masculino claro ", 
+            "id": "male_human_light", 
+            "name": "Masculino claro ", 
             "image": "/assets/previews/head/human/male_human_light.png", 
             "file": "/assets/character/head/human/male_human_light.png", 
             "syncWith": 
@@ -348,6 +359,17 @@
             } 
           },
           { 
+            "id": "female_human_olive", 
+            "name": "Masculino Moreno Claro", 
+            "image": "/assets/previews/head/human/male_human_olive.png", 
+            "file": "/assets/character/head/human/male_human_olive.png", 
+            "syncWith": 
+            { 
+              "layer": "body", 
+              "optionId": "male_body_olive" 
+            } 
+          },
+          { 
             "id": "female_human_light", 
             "name": "Femenino claro", 
             "image": "/assets/previews/head/human/female_human_light.png", 
@@ -356,8 +378,8 @@
             { 
               "layer": "body", 
               "optionId": "female_body_light" 
-              } 
-            },
+            } 
+          },
           { 
             "id": "female_human_amber", 
             "name": "Femenino Trigueño", 
