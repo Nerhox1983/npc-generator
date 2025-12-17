@@ -36,7 +36,7 @@
             "id": "male_body_olive", 
             "name": "Masculino Moreno Claro", 
             "image": "/assets/previews/body/male_body_olive.png",
-            "file": "/assets/character/body/male_body_olive.png", 
+            "file": "/assets/character/walk/body/male_body_olive.png", 
             "syncWith": 
             { 
               "layer": "head", 
@@ -83,6 +83,17 @@
             { 
               "layer": "head", 
               "optionId": "female_human_olive" 
+            } 
+          },
+          { 
+            "id": "female_body_Taupe", 
+            "name": "Femenino Moreno", 
+            "image": "/assets/previews/body/female_body_taupe.png", 
+            "file": "/assets/character/body/female_body_taupe.png", 
+            "syncWith": 
+            { 
+              "layer": "head", 
+              "optionId": "female_human_taupe" 
             } 
           }
         ]
@@ -335,7 +346,8 @@
         "name": "Humanas",
         "renderLayer": "head",
         "zIndex": 1,
-        "options": [
+        "options": 
+        [
           { 
             "id": "male_human_light", 
             "name": "Masculino claro ", 
@@ -359,14 +371,25 @@
             } 
           },
           { 
-            "id": "female_human_olive", 
+            "id": "male_human_olive", 
             "name": "Masculino Moreno Claro", 
-            "image": "/assets/previews/head/human/male_human_olive.png", 
+            "image": "/assets/previews/head/human/male_human_olive.png",            
             "file": "/assets/character/head/human/male_human_olive.png", 
             "syncWith": 
             { 
               "layer": "body", 
               "optionId": "male_body_olive" 
+            } 
+          },
+          { 
+            "id": "male_human_taupe", 
+            "name": "Masculino Moreno", 
+            "image": "/assets/previews/head/human/male_human_taupe.png",            
+            "file": "/assets/character/head/human/male_human_taupe.png", 
+            "syncWith": 
+            { 
+              "layer": "body", 
+              "optionId": "male_body_taupe" 
             } 
           },
           { 
@@ -389,8 +412,8 @@
             { 
               "layer": "body", 
               "optionId": "female_body_amber" 
-              } 
-            },
+            } 
+          },
           { 
             "id": "female_human_olive", 
             "name": "Femenino Moreno Claro", 
@@ -401,9 +424,20 @@
               "layer": "body", 
               "optionId": "female_body_olive" 
               } 
+            },
+            { 
+              "id": "female_human_taupe", 
+              "name": "Femenino Moreno", 
+              "image": "/assets/previews/head/human/female_human_taupe.png",            
+              "file": "/assets/character/head/human/female_human_taupe.png", 
+              "syncWith": 
+              { 
+                "layer": "body", 
+                "optionId": "female_body_taupe" 
+              } 
             }          
-        ]
-      },
+          ]
+      },          
       {
         "id": "headclothes",
         "name": "Accesorios para la cabeza",
@@ -456,6 +490,48 @@
         ]        
       },
       {
+        "id": "adult_short_hight_bun_sandy",
+        "name": "Peinado corto con Rodete",
+        "renderLayer": "hairstyle",
+        "zIndex": 4,
+        "options": 
+        [
+          {
+            "id": "adult_short_hight_bun_sandy", 
+            "name": "Sandy", 
+            "image": "/assets/previews/hairstyle/adult_short_hight_bun_sandy.png", 
+            "file": "/assets/character/hairstyle/adult_short_hight_bun_sandy.png" 
+          },
+          {
+            "id": "adult_short_hight_bun_black", 
+            "name": "Negro", 
+            "image": "/assets/previews/hairstyle/adult_short_hight_bun_black.png", 
+            "file": "/assets/character/hairstyle/adult_short_hight_bun_black.png" 
+          }          
+        ] 
+      },    
+      {
+        "id": "adult_wavy_hairstyle",
+        "name": "Peinado Ondulado",
+        "renderLayer": "hairstyle",
+        "zIndex": 4,
+        "options": 
+        [
+          {
+            "id": "adult_wavy_dark_brown", 
+            "name": "Marron Oscuro", 
+            "image": "/assets/previews/hairstyle/adult_wavy_dark_brown.png", 
+            "file": "/assets/character/hairstyle/adult_wavy_dark_brown.png" 
+          },
+          {
+            "id": "adult_wavy_dark_blonde", 
+            "name": "Rubio", 
+            "image": "/assets/previews/hairstyle/adult_wavy_blonde.png", 
+            "file": "/assets/character/hairstyle/adult_wavy_blonde.png" 
+          }          
+        ]        
+      },
+      {
         "id": "adult_short_hight_bun",
         "name": "Peinado corto con Rodete",
         "renderLayer": "hairstyle",
@@ -501,17 +577,35 @@
     "name": "Pantalones",
     "children": [
       {
-        "id": "pants",
-        "name": "Jeans",
+        "id": "male_pants",
+        "name": "Jeans (Masculino)",
         "renderLayer": "pants",
         "zIndex": 2,
-        "options": 
-        [
-          { "id": "jeans_blue", "name": "Azul", "image": "/assets/previews/bottom/pants/adult_jeans_blue.png", 
-          "file": "/assets/character/bottom/pants/adult_jeans_blue.png" },
-          { "id": "pants_gray", "name": "Verde", "image": "/assets/previews/bottom/pants/adult_jeans_green.png", 
-          "file": "/assets/character/bottom/pants/adult_jeans_green.png" }
-        ]
+        "options": [
+          {
+            "id": "male_jeans_blue",
+            "name": "Azul",
+            "image": "/assets/previews/bottom/pants/adult_jeans_blue.png",
+            "file": "/assets/character/bottom/pants/adult_male_jeans_blue.png"
+          },
+          {
+            "id": "male_pants_gray",
+            "name": "Verde",
+            "image": "/assets/previews/bottom/pants/adult_jeans_green.png",
+            "file": "/assets/character/bottom/pants/adult_jeans_green.png"
+          }
+        ],
+        "dependsOn": { "layer": "body", "optionIdPrefix": "male" }
+      },
+      {
+        "id": "female_pants",
+        "name": "Jeans (Femenino)",
+        "renderLayer": "pants",
+        "zIndex": 2,
+        "options": [
+          { "id": "female_jeans_blue", "name": "Azul", "image": "/assets/previews/bottom/pants/adult_jeans_blue.png", "file": "/assets/character/bottom/pants/adult_female_jeans_blue.png" }
+        ],
+        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
       },
       {
         "id": "traditional_skirts_female",
