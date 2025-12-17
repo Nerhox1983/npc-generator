@@ -42,6 +42,17 @@
               "layer": "head", 
               "optionId": "male_human_olive" 
             } 
+          },
+          { 
+            "id": "male_body_taupe", 
+            "name": "Masculino Moreno", 
+            "image": "/assets/previews/body/male_body_taupe.png",
+            "file": "/assets/character/walk/body/male_body_taupe.png", 
+            "syncWith": 
+            { 
+              "layer": "head", 
+              "optionId": "male_human_taupe" 
+            } 
           }
         ]
       },
