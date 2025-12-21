@@ -152,6 +152,21 @@
         ]
       },
       {
+        "id": "male_jackets",
+        "name": "Chaquetas Masculinas",
+        "renderLayer": "jacket",
+        "zIndex": 3,
+        "options": 
+        [
+          {
+            "id": "male_jacket_leather_black",
+            "name": "Negra",
+            "image": "/assets/previews/top/jackets/adult_male_jacket_leather_black.png",
+            "file": "/assets/character/top/jackets/adult_male_jacket_leather_black.png"
+          }                    
+        ]
+      },
+      {
         "id": "shirts",
         "name": "Polos",
         "renderLayer": "shirt", 
