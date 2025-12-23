@@ -162,20 +162,20 @@
             "id": "male_jacket_leather_black",
             "name": "Negra",
             "image": "/assets/previews/top/jackets/adult_male_jacket_leather_black.png",
-            "file": "/assets/character/top/jackets/adult_male_jacket_leather_black.png"
+            "file": "/assets/character/walk/top/jackets/adult_male_jacket_leather_black.png"
           }                    
         ]
       },
       {
         "id": "shirts",
-        "name": "Polos",
+        "name": "Polos Manga Corta",
         "renderLayer": "shirt", 
         "zIndex": 2,
         "options": [
           { 
             "id": "shirt_polo", 
             "name": "Manga corta azul", 
-            "image": "/assets/previews/top/shirts/adult_male_polo_blue.png",
+            "image": "/assets/previews/top/polos/adult_male_shortsleeve_blue.png", 
             "file": "/assets/character/top/shirts/adult_male_polo_blue.png"
           }
         ]
@@ -194,6 +194,54 @@
           }
         ]
       },
+      {
+        "id": "longsleeve_polos",
+        "name": "Polos Manga Larga",
+        "renderLayer": "shirt",
+        "zIndex": 2,
+        "options": 
+        [
+          {
+            "id": "longsleeve_polo_white",
+            "name": "Manga larga blanco",
+            "image": "/assets/previews/top/polos/adult_male_longsleeve_white.png",
+            "file": "/assets/character/top/polos/adult_male_longsleeve_white.png"
+          }
+        ]      
+      },
+      
+      {
+        "id": "longsleeve_shirts",
+        "name": "Camisetas Manga Larga",
+        "renderLayer": "shirt",
+        "zIndex": 2,
+        "options": 
+        [          
+          {
+            "id": "longsleeve_shirt_cobalt_navy",
+            "name": "Manga larga con cuadricula Cobalto y Marino",
+            "image": "/assets/previews/top/shirts/adult_male_longsleeve_gingham_cobalt_navy.png",
+            "file": "/assets/character/top/shirts/adult_male_longsleeve_gingham_cobalt_navy.png"
+          }
+        ]      
+      },
+
+      {
+        "id": "longsleeve_polo",
+        "name": "Camisas Manga Larga",
+        "renderLayer": "shirt",
+        "zIndex": 2,
+        "options": 
+        [          
+          {
+            "id": "longsleeve_tshirt_cobalt_navy",
+            "name": "Manga larga con cuadricula Cobalto y Marino",
+            "image": "/assets/previews/top/tshirts/adult_male_longsleeve_gingham_cobalt_navy.png",
+            "file": "/assets/character/top/tshirts/adult_male_longsleeve_gingham_cobalt_navy.png"     
+          }
+        ]      
+      },
+
       {
         "id": "traditional_hats",
         "name": "Sombreros tradicionales",
