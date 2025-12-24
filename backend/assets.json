@@ -106,6 +106,17 @@
               "layer": "head", 
               "optionId": "female_human_taupe" 
             } 
+          },
+          { 
+            "id": "female_body_black", 
+            "name": "Femenino Negro", 
+            "image": "/assets/previews/body/female_body_black.png", 
+            "file": "/assets/character/body/female_body_black.png", 
+            "syncWith": 
+            { 
+              "layer": "head", 
+              "optionId": "female_human_black" 
+            } 
           }
         ]
       },
@@ -509,6 +520,17 @@
                 "layer": "body", 
                 "optionId": "female_body_taupe" 
               } 
+            },
+            { 
+              "id": "female_human_black", 
+              "name": "Femenino Moreno", 
+              "image": "/assets/previews/head/human/female_human_black.png",            
+              "file": "/assets/character/head/human/female_human_black.png", 
+              "syncWith": 
+              { 
+                "layer": "body", 
+                "optionId": "female_body_black" 
+              } 
             }          
           ]
       },          
@@ -672,12 +694,38 @@
         "dependsOn": { "layer": "body", "optionIdPrefix": "male" }
       },
       {
-        "id": "female_pants",
+        "id": "female_jeans",
         "name": "Jeans (Femenino)",
         "renderLayer": "pants",
         "zIndex": 2,
         "options": [
-          { "id": "female_jeans_blue", "name": "Azul", "image": "/assets/previews/bottom/pants/adult_jeans_blue.png", "file": "/assets/character/bottom/pants/adult_female_jeans_blue.png" }
+          { 
+            "id": "female_jeans_blue", 
+            "name": "Azul", 
+            "image": "/assets/previews/bottom/pants/adult_jeans_blue.png", 
+            "file": "/assets/character/bottom/pants/adult_female_jeans_blue.png" 
+          },
+          { 
+            "id": "female_jeans_light-blue", 
+            "name": "Azul Claro", 
+            "image": "/assets/previews/bottom/pants/adult_jeans_light-blue.png", 
+            "file": "/assets/character/bottom/pants/adult_female_jeans_light-blue.png" 
+          }
+        ],
+        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
+      },
+      {
+        "id": "female_pants",
+        "name": "Pantalones (Femenino)",
+        "renderLayer": "pants",
+        "zIndex": 2,
+        "options": [
+          { 
+            "id": "female_long_pants_blue", 
+            "name": "Azul Marino", 
+            "image": "/assets/previews/bottom/pants/adult_female_long_pants_navy.png", 
+            "file": "/assets/character/bottom/pants/adult_female_long_pants_navy.png" 
+          }          
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
       },
