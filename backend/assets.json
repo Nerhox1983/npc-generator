@@ -646,6 +646,12 @@
             "name": "Rubio", 
             "image": "/assets/previews/hairstyle/adult_wavy_blonde.png", 
             "file": "/assets/character/hairstyle/adult_wavy_blonde.png" 
+          },
+          {
+            "id": "adult_wavy_balayage_blonde", 
+            "name": "Balayage Rubio", 
+            "image": "/assets/previews/hairstyle/adult_wavy_balayage_blonde.png", 
+            "file": "/assets/character/hairstyle/adult_wavy_balayage_blonde.png" 
           }          
         ]        
       },
