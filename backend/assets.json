@@ -53,6 +53,17 @@
               "layer": "head", 
               "optionId": "male_human_taupe" 
             } 
+          },
+          { 
+            "id": "male_body_bronce", 
+            "name": "Masculino Bronceado", 
+            "image": "/assets/previews/body/male_body_bronze.png",
+            "file": "/assets/character/body/male_body_bronze.png", 
+            "syncWith": 
+            { 
+              "layer": "head", 
+              "optionId": "male_human_light" 
+            } 
           }
         ]
       },
@@ -262,7 +273,7 @@
         [
           {
             "id": "adult_wide-brimmed_hat",
-            "name": "Beige",
+            "name": "Aguadeño Beige",
             "image": "/assets/previews/top/traditional/adult_wide-brimmed_hat_beige.png",
             "file": "/assets/character/top/traditional/adult_wide-brimmed_hat_beige.png"
           }            
@@ -476,6 +487,17 @@
               "layer": "body", 
               "optionId": "male_body_taupe" 
             } 
+          },          
+          { 
+            "id": "male_human_bronce", 
+            "name": "Masculino Bronceado", 
+            "image": "/assets/previews/head/human/male_human_bronze.png",            
+            "file": "/assets/character/head/human/male_human_bronze.png", 
+            "syncWith": 
+            { 
+              "layer": "body", 
+              "optionId": "male_body_bronze" 
+            } 
           },
           { 
             "id": "female_human_light", 
@@ -508,22 +530,22 @@
             { 
               "layer": "body", 
               "optionId": "female_body_olive" 
-              } 
-            },
+            } 
+          },
+          { 
+            "id": "female_human_taupe", 
+            "name": "Femenino Moreno", 
+            "image": "/assets/previews/head/human/female_human_taupe.png",            
+            "file": "/assets/character/head/human/female_human_taupe.png", 
+            "syncWith": 
             { 
-              "id": "female_human_taupe", 
-              "name": "Femenino Moreno", 
-              "image": "/assets/previews/head/human/female_human_taupe.png",            
-              "file": "/assets/character/head/human/female_human_taupe.png", 
-              "syncWith": 
-              { 
-                "layer": "body", 
-                "optionId": "female_body_taupe" 
-              } 
-            },
-            { 
+              "layer": "body", 
+              "optionId": "female_body_taupe" 
+            } 
+          },
+          { 
               "id": "female_human_black", 
-              "name": "Femenino Moreno", 
+              "name": "Femenino Negro", 
               "image": "/assets/previews/head/human/female_human_black.png",            
               "file": "/assets/character/head/human/female_human_black.png", 
               "syncWith": 
@@ -641,6 +663,36 @@
             "file": "/assets/character/hairstyle/adult_short_hight_bun_black.png" 
           }          
         ]        
+      },
+      {
+        "id": "adult_male_quiff",
+        "name": "Peinado Tupé",
+        "renderLayer": "hairstyle",
+        "zIndex": 4,
+        "options": 
+        [
+          {
+            "id": "adult_male_quiff_silver",
+            "name": "Plateado",
+            "image": "/assets/previews/hairstyle/adult_male_quiff_silver.png",
+            "file": "/assets/character/hairstyle/adult_male_quiff_silver.png"
+          }
+        ]
+      },      
+      {
+        "id": "adult_plain",
+        "name": "Peinado Plano",
+        "renderLayer": "hairstyle",
+        "zIndex": 4,
+        "options": 
+        [
+          {
+            "id": "adult_plain_black",
+            "name": "Negro",
+            "image": "/assets/previews/hairstyle/adult_plain_black.png",
+            "file": "/assets/character/hairstyle/adult_plain_black.png"
+          }
+        ]
       },      
       {
         "id": "eye_color_01",
