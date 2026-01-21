@@ -314,11 +314,20 @@
         "name": "Polos femeninos",
         "renderLayer": "shirt",
         "zIndex": 2,
-        "options": [
-          { "id": "top_polo", 
-          "name": "Azul", 
-          "image": "/assets/previews/top/shirts/adult_female_polo_blue.png", 
-          "file": "/assets/character/top/shirts/adult_female_polo_blue.png" }                   
+        "options": 
+        [
+          { 
+            "id": "top_polo", 
+            "name": "Blanco", 
+            "image": "/assets/previews/top/polos/adult_female_shortsleeve_white.png", 
+            "file": "/assets/character/top/polos/adult_female_shortsleeve_white.png" 
+          },
+          {
+            "id": "top_polo", 
+            "name": "Azul", 
+            "image": "/assets/previews/top/shirts/adult_female_shortsleeve_blue.png", 
+            "file": "/assets/character/top/shirts/adult_female_shortsleeve_blue.png" 
+          }                   
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
       },
@@ -827,10 +836,10 @@
             "file": "/assets/character/bottom/feetwear/adult_alpargatas.png" 
           },          
           { 
-            "id": "Alpargata_blue", 
-            "name": "Alpargata Azul", 
-            "image": "/assets/previews/bottom/feetwear/adult_alpargatas.png", 
-            "file": "/assets/character/bottom/feetwear/adult_alpargatas.png" 
+            "id": "Red_shoes", 
+            "name": "Zapatos Rojos", 
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_red.png", 
+            "file": "/assets/character/bottom/feetwear/adult_basic_shoes_red.png" 
           }
         ]
       }

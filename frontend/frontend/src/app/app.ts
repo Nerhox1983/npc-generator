@@ -14,7 +14,7 @@ import { AnimationPreviewComponent } from './animation-preview.component'; // <-
   standalone: true,
   // 2. Añadir ComboBoxComponent a los imports
   imports: [CommonModule,
-    RouterOutlet, 
+    //RouterOutlet, 
     TreeNodeComponent, 
     ComboBoxComponent,
     AnimationPreviewComponent], // <-- 2. Añádelo aquí
@@ -32,13 +32,14 @@ export class AppComponent implements OnInit {
   public characterState: { [layer: string]: { option: Option, zIndex: number } } = {};
 
   // Propiedades para el ComboBox de movimiento
-  public movementTypes: string[] = ['Idle', 'Walk', 'Run', 'Sleep'];
+  public movementTypes: string[] = ['Idle', 'Walk', 'Run', 'Sleep', 'Carry'];
   public selectedMovementType: string = 'Idle'; // Valor inicial
 
   // Mapa para las configuraciones de animación
   public animationConfigs: Map<string, AnimationConfig> = new Map([
     ['Idle',  { frames: 2, duration: '1s', frameWidth: 64 }],
-    ['Walk',  { frames: 4, duration: '1s', frameWidth: 64 }],
+    ['Walk',  { frames: 9, duration: '1s', frameWidth: 64 }],    
+    ['Carry', { frames: 9, duration: '1s', frameWidth: 64 }],
     // Puedes añadir 'Run' y 'Sleep' aquí cuando tengas sus sprites
   ]);
 
@@ -141,8 +142,8 @@ export class AppComponent implements OnInit {
     // Esta es la ruta base, sin movimiento. Ej: /assets/character/body/male_body_light.png
     const baseFile = layer.option.file;
 
-    // Eliminamos cualquier posible carpeta de movimiento que ya exista en la ruta para evitar duplicados.
-    const cleanPath = baseFile.replace(/\/idle\/|\/walk\/|\/run\/|\/sleep\//, '/');
+    // Eliminamos cualquier posible carpeta de movimiento que ya exista en la ruta para evitar duplicados.    
+    const cleanPath = baseFile.replace(/\/(idle|walk|run|sleep|carry)\//gi, '/');
 
     // Ahora, insertamos la carpeta del movimiento seleccionado.
     const basePath = cleanPath.replace('/assets/character', `/assets/character/${this.selectedMovementType.toLowerCase()}`);
@@ -161,58 +162,65 @@ export class AppComponent implements OnInit {
 
   // 2. Creamos la función de descarga, que será asíncrona para poder esperar a que las imágenes se carguen.
   async downloadSpriteSheet() {
-    const canvas = document.createElement('canvas');
-    const ctx = canvas.getContext('2d');
+  const canvas = document.createElement('canvas');
+  const ctx = canvas.getContext('2d');
 
-    if (!ctx) {
-      console.error('No se pudo obtener el contexto del canvas.');
-      return;
-    }
-
-    // Definimos el tamaño del canvas dinámicamente según el movimiento
-    let canvasWidth: number;
-    let canvasHeight: number;
-
-    if (this.selectedMovementType.toLowerCase() === 'walk') {
-      canvasWidth = 9 * 64; // 576px
-      canvasHeight = 4 * 64; // 256px
-    } else { // 'idle' y otros casos
-      canvasWidth = 128;
-      canvasHeight = 256;
-    }
-    canvas.width = canvasWidth;
-    canvas.height = canvasHeight;
-
-    // 3. Ordenamos las capas por zIndex para dibujarlas en el orden correcto (cuerpo primero, luego ropa, etc.)
-    const sortedLayers = this.selectedLayers.sort((a, b) => a.zIndex - b.zIndex);
-
-    // 4. Creamos una función para cargar una imagen, que devuelve una Promesa
-    const loadImage = (src: string): Promise<HTMLImageElement> => {
-      return new Promise((resolve, reject) => {
-        const img = new Image();
-        img.crossOrigin = 'Anonymous'; // Necesario si las imágenes vienen de otro dominio
-        img.onload = () => resolve(img);
-        img.onerror = reject;
-        img.src = src;
-      });
-    };
-
-    // 5. Dibujamos cada capa en el canvas, una por una
-    for (const layer of sortedLayers) {
-      // ¡CORRECCIÓN CLAVE! Usamos getLayerSrc para obtener la URL correcta que incluye el movimiento.
-      const imageUrl = this.getLayerSrc(layer);
-      try {
-        const image = await loadImage(imageUrl);
-        ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
-      } catch (error) {
-        console.error(`Error al cargar la capa: ${imageUrl}`, error);
-      }
-    }
-
-    // 6. Creamos un enlace temporal para descargar la imagen del canvas
-    const link = document.createElement('a');
-    link.download = 'mi-personaje.png';
-    link.href = canvas.toDataURL('image/png');
-    link.click();
+  if (!ctx) {
+    console.error('No se pudo obtener el contexto del canvas.');
+    return;
   }
+
+  // 1. Definir dimensiones según el tipo de movimiento seleccionado
+  // Agrupamos los movimientos que usan el formato de 9 columnas x 4 filas
+  const movement = this.selectedMovementType.toLowerCase();
+  const largeGridMovements = ['walk', 'carry'];
+  const isLargeGrid = largeGridMovements.includes(movement);
+
+  // Dimensiones basadas en tus especificaciones: 576x256 o 128x256
+  const canvasWidth = isLargeGrid ? 576 : 128;
+  const canvasHeight = 256;
+
+  canvas.width = canvasWidth;
+  canvas.height = canvasHeight;
+
+  // 2. Ordenar las capas por zIndex para mantener la jerarquía visual
+  const sortedLayers = this.selectedLayers.sort((a, b) => a.zIndex - b.zIndex);
+
+  // 3. Helper para cargar imágenes de forma asíncrona con soporte CORS
+  const loadImage = (src: string): Promise<HTMLImageElement> => {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.crossOrigin = 'Anonymous'; // Crucial para evitar errores de seguridad al exportar el canvas
+      img.onload = () => resolve(img);
+      img.onerror = (err) => reject(`Error cargando imagen en ${src}`);
+      img.src = src;
+    });
+  };
+
+  console.log(`Generando descarga para movimiento: ${this.selectedMovementType} (${canvasWidth}x${canvasHeight})`);
+
+  // 4. Dibujar capas de forma secuencial (para respetar el orden Z)
+  for (const layer of sortedLayers) {
+    const imageUrl = this.getLayerSrc(layer);
+    try {
+      const image = await loadImage(imageUrl);
+      // Dibujamos la imagen ocupando el total del canvas configurado
+      ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+    } catch (error) {
+      console.error(error);
+      // Decidimos continuar con la siguiente capa si una falla
+    }
+  }
+
+  // 5. Proceso de exportación y descarga
+  const fileName = `personaje_${this.selectedMovementType.toLowerCase()}_${Date.now()}.png`;
+  const link = document.createElement('a');
+  link.download = fileName;
+  link.href = canvas.toDataURL('image/png');
+  
+  // Simular click para disparar la descarga y limpiar
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+}
 }

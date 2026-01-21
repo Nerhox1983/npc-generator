@@ -73,6 +73,7 @@ export class AnimationPreviewComponent implements OnChanges {
 
     switch (this.movementType.toLowerCase()) {
       case 'walk':
+      case 'carry':
         this.animationFrames = 9;
         this.animationTotalWidth = frameWidth * 9; // 576px
         this.animationDuration = this.animationFrames * timePerFrame; // 9 * 0.5 = 4.5s
@@ -97,10 +98,10 @@ export class AnimationPreviewComponent implements OnChanges {
     // Limpiamos cualquier carpeta de movimiento para evitar duplicados
     // Usamos una expresión regular global (g) para asegurarnos de que si la ruta base
     // tuviera '/character/idle/character/idle/...' (un caso raro pero posible), se limpie correctamente.
-    const cleanPath = baseFile.replace(/\/idle\/|\/walk\/|\/run\/|\/sleep\//g, '/');
+    const cleanPath = baseFile.replace(/\/(idle|walk|run|sleep|carry)\//gi, '/');
     
     // Ahora, insertamos la carpeta del movimiento seleccionado de forma segura.
-    const finalPath = cleanPath.replace('/assets/character/', `/assets/character/${this.movementType.toLowerCase()}/`);
+    const finalPath = cleanPath.replace('/assets/character', `/assets/character/${this.movementType.toLowerCase()}`);
     
     return `${this.baseAssetUrl}${finalPath}`;
   }
