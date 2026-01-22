@@ -904,7 +904,7 @@
           { 
             "id": "CardBoard", 
             "name": "Caja de Carton", 
-            "image": "/assets/character/items/boxes/adult_male_cardboadbox.png", 
+            "image": "/assets/previews/items/boxes/adult_male_cardboadbox.png", 
             "file": "/assets/character/items/boxes/adult_male_cardboadbox.png" 
           }
         ]
