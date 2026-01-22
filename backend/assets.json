@@ -450,7 +450,7 @@
         "id": "male_overalls",
         "name": "Overol",
         "renderLayer": "torso", 
-        "zIndex": 1,
+        "zIndex": 3,
         "options": [
           { 
             "id": "bottom_bikini", 
@@ -475,7 +475,7 @@
         "id": "Cabezas",
         "name": "Humanas",
         "renderLayer": "head",
-        "zIndex": 1,
+        "zIndex": 5,
         "options": 
         [
           { 
@@ -594,7 +594,7 @@
         "id": "headclothes",
         "name": "Accesorios para la cabeza",
         "renderLayer": "head accessory",
-        "zIndex": 5,
+        "zIndex": 7,
         "options": 
         [
           {
@@ -615,7 +615,7 @@
         "id": "adult_short_curved_top_hairstyle",
         "name": "Peinado corto curvado",
         "renderLayer": "hairstyle",
-        "zIndex": 4,
+        "zIndex": 6,
         "options": 
         [
           {
@@ -630,7 +630,7 @@
         "id": "adult_long_curved_top_hairstyle",
         "name": "Peinado largo curvado",
         "renderLayer": "hairstyle",
-        "zIndex": 4,
+        "zIndex": 6,
         "options": 
         [
           {
@@ -645,7 +645,7 @@
         "id": "adult_short_hight_bun_sandy",
         "name": "Peinado corto con Rodete",
         "renderLayer": "hairstyle",
-        "zIndex": 4,
+        "zIndex": 6,
         "options": 
         [
           {
@@ -666,7 +666,7 @@
         "id": "adult_wavy_hairstyle",
         "name": "Peinado Ondulado",
         "renderLayer": "hairstyle",
-        "zIndex": 4,
+        "zIndex": 6,
         "options": 
         [
           {
@@ -693,7 +693,7 @@
         "id": "adult_short_hight_bun",
         "name": "Peinado corto con Rodete",
         "renderLayer": "hairstyle",
-        "zIndex": 4,
+        "zIndex": 6,
         "options": 
         [
           {
@@ -708,7 +708,7 @@
         "id": "adult_male_quiff",
         "name": "Peinado Tupé",
         "renderLayer": "hairstyle",
-        "zIndex": 4,
+        "zIndex": 6,
         "options": 
         [
           {
@@ -723,7 +723,7 @@
         "id": "adult_plain",
         "name": "Peinado Plano",
         "renderLayer": "hairstyle",
-        "zIndex": 4,
+        "zIndex": 6,
         "options": 
         [
           {
@@ -731,6 +731,21 @@
             "name": "Negro",
             "image": "/assets/previews/hairstyle/adult_plain_black.png",
             "file": "/assets/character/hairstyle/adult_plain_black.png"
+          }
+        ]
+      },
+      {
+        "id": "adult_flat_top",
+        "name": "Peinado Militar plano",
+        "renderLayer": "hairstyle",
+        "zIndex": 6,
+        "options": 
+        [
+          {
+            "id": "adult_plain_flat_top_straight",
+            "name": "Negro",
+            "image": "/assets/previews/hairstyle/adult_flat_top_straight_black.png",
+            "file": "/assets/character/hairstyle/adult_flat_top_straight_black.png"
           }
         ]
       },      
@@ -865,6 +880,32 @@
             "name": "Zapatos Rojos", 
             "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_red.png", 
             "file": "/assets/character/bottom/feetwear/adult_basic_shoes_red.png" 
+          },             
+          { 
+            "id": "Black_Sandls", 
+            "name": "Sandalias Negras", 
+            "image": "/assets/previews/bottom/feetwear/adult_sandals_black.png", 
+            "file": "/assets/character/bottom/feetwear/adult_sandals_black.png" 
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "items",
+    "name": "Items",
+    "children": [
+      {
+        "id": "boxes",
+        "name": "Caja",
+        "renderLayer": "items",
+        "zIndex": 8,
+        "options": [
+          { 
+            "id": "CardBoard", 
+            "name": "Caja de Carton", 
+            "image": "/assets/character/items/boxes/adult_male_cardboadbox.png", 
+            "file": "/assets/character/items/boxes/adult_male_cardboadbox.png" 
           }
         ]
       }
