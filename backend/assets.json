@@ -244,6 +244,12 @@
             "name": "Manga larga con cuadricula Cobalto y Marino",
             "image": "/assets/previews/top/shirts/adult_male_longsleeve_gingham_cobalt_navy.png",
             "file": "/assets/character/top/shirts/adult_male_longsleeve_gingham_cobalt_navy.png"
+          },
+          {
+            "id": "adult_male_longsleeve_scoop_sky",
+            "name": "Manga larga con cuello en U celeste",
+            "image": "/assets/previews/top/shirts/adult_male_longsleeve_scoop_sky.png",
+            "file": "/assets/character/top/shirts/adult_male_longsleeve_scoop_sky.png"            
           }
         ]      
       },
@@ -439,6 +445,25 @@
           "layer": "body", 
           "optionIdPrefix": "female" 
         }
+      },
+      {
+        "id": "male_overalls",
+        "name": "Overol",
+        "renderLayer": "torso", 
+        "zIndex": 1,
+        "options": [
+          { 
+            "id": "bottom_bikini", 
+            "name": "Overol naranja", 
+            "image": "/assets/previews/torso/overalls/male_adult_overall_orange.png", 
+            "file": "/assets/character/torso/overalls/male_adult_overall_orange.png" 
+          }                    
+        ],
+        "dependsOn": 
+        { 
+          "layer": "body", 
+          "optionIdPrefix": "male" 
+        }        
       } 
     ]   
   },
