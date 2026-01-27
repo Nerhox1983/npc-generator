@@ -255,7 +255,7 @@
       },
 
       {
-        "id": "longsleeve_polo",
+        "id": "longsleeve_tshirt",
         "name": "Camisas Manga Larga",
         "renderLayer": "shirt",
         "zIndex": 2,
@@ -266,6 +266,27 @@
             "name": "Manga larga con cuadricula Cobalto y Marino",
             "image": "/assets/previews/top/tshirts/adult_male_longsleeve_gingham_cobalt_navy.png",
             "file": "/assets/character/top/tshirts/adult_male_longsleeve_gingham_cobalt_navy.png"     
+          }
+        ]      
+      },
+      {
+        "id": "female_shortsleeve_tshirt",
+        "name": "Camisas Manga Corta Femenina",
+        "renderLayer": "vneck",
+        "zIndex": 2,
+        "options": 
+        [          
+          {
+            "id": "shortsleeve_vneck_white",
+            "name": "Manga corta cuello en V Blanca",
+            "image": "/assets/previews/top/tshirts/adult_female_shortsleeve_vneck_white.png",
+            "file": "/assets/character/top/tshirts/adult_female_shortsleeve_vneck_white.png"     
+          },
+          {
+            "id": "shortsleeve_vneck_slate",
+            "name": "Manga corta cuello en V Gris Pizarra",
+            "image": "/assets/previews/top/tshirts/adult_female_shortsleeve_vneck_slate.png",
+            "file": "/assets/character/top/tshirts/adult_female_shortsleeve_vneck_slate.png"     
           }
         ]      
       },
@@ -323,16 +344,16 @@
         "options": 
         [
           { 
-            "id": "top_polo", 
+            "id": "shortsleeve_white", 
             "name": "Blanco", 
             "image": "/assets/previews/top/polos/adult_female_shortsleeve_white.png", 
             "file": "/assets/character/top/polos/adult_female_shortsleeve_white.png" 
           },
           {
-            "id": "top_polo", 
+            "id": "shortsleeve_blue", 
             "name": "Azul", 
-            "image": "/assets/previews/top/shirts/adult_female_shortsleeve_blue.png", 
-            "file": "/assets/character/top/shirts/adult_female_shortsleeve_blue.png" 
+            "image": "/assets/previews/top/polos/adult_female_shortsleeve_blue.png", 
+            "file": "/assets/character/top/polos/adult_female_shortsleeve_blue.png" 
           }                   
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
@@ -642,6 +663,21 @@
         ]        
       },
       {
+        "id": "adult_long_topknot",
+        "name":"Peinado largo con cola de caballo",
+        "renderLayer": "hairstyle",
+        "zIndex": 6,
+        "options":
+        [
+          {
+            "id": "carrot",
+            "name": "Rojizo",
+            "image": "/assets/previews/hairstyle/adult_long_topknot_carrot.png", 
+            "file": "/assets/character/hairstyle/adult_long_topknot_carrot_A.png"
+          }
+        ]        
+      },
+      {
         "id": "adult_short_hight_bun_sandy",
         "name": "Peinado corto con Rodete",
         "renderLayer": "hairstyle",
@@ -688,6 +724,21 @@
             "file": "/assets/character/hairstyle/adult_wavy_balayage_blonde.png" 
           }          
         ]        
+      },
+      {
+        "id": "adult_bangs_bun_hairstyle",
+        "name": "Peinado corto con rodete y flequillo",
+        "renderLayer": "hairstyle",
+        "zIndex": 6,
+        "options": 
+        [
+          {
+            "id": "blonde", 
+            "name": "Rubio", 
+            "image": "/assets/previews/hairstyle/adult_bangs_bun_blonde.png", 
+            "file": "/assets/character/hairstyle/adult_bangs_bun_blonde.png" 
+          }
+        ]      
       },
       {
         "id": "adult_short_hight_bun",
@@ -802,20 +853,21 @@
       },
       {
         "id": "female_jeans",
-        "name": "Jeans (Femenino)",
+        "name": "Jeans Femeninos",
         "renderLayer": "pants",
         "zIndex": 2,
-        "options": [
+        "options": 
+        [
           { 
-            "id": "female_jeans_blue", 
+            "id": "blue", 
             "name": "Azul", 
             "image": "/assets/previews/bottom/pants/adult_jeans_blue.png", 
             "file": "/assets/character/bottom/pants/adult_female_jeans_blue.png" 
           },
           { 
-            "id": "female_jeans_light-blue", 
+            "id": "light-blue", 
             "name": "Azul Claro", 
-            "image": "/assets/previews/bottom/pants/adult_jeans_light-blue.png", 
+            "image": "/assets/previews/bottom/pants/adult_female_jeans_light-blue.png", 
             "file": "/assets/character/bottom/pants/adult_female_jeans_light-blue.png" 
           }
         ],
@@ -828,10 +880,16 @@
         "zIndex": 2,
         "options": [
           { 
-            "id": "female_long_pants_blue", 
+            "id": "long_blue", 
             "name": "Azul Marino", 
             "image": "/assets/previews/bottom/pants/adult_female_long_pants_navy.png", 
             "file": "/assets/character/bottom/pants/adult_female_long_pants_navy.png" 
+          },
+          {
+            "id": "long_black",
+            "name": "Negro",
+            "image": "/assets/previews/bottom/pants/adult_female_long_pants_black.png",  
+            "file": "/assets/character/bottom/pants/adult_female_long_pants_black.png" 
           }          
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
@@ -874,12 +932,18 @@
             "name": "Alpargata", 
             "image": "/assets/previews/bottom/feetwear/adult_alpargatas.png", 
             "file": "/assets/character/bottom/feetwear/adult_alpargatas.png" 
-          },          
+          },
+          { 
+            "id": "Blue_shoes", 
+            "name": "Zapatos Azules", 
+            "image": "/assets/previews/bottom/feetwear/adult_female_basic_shoes_blue.png", 
+            "file": "/assets/character/bottom/feetwear/adult_female_basic_shoes_blue.png" 
+          },
           { 
             "id": "Red_shoes", 
             "name": "Zapatos Rojos", 
-            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_red.png", 
-            "file": "/assets/character/bottom/feetwear/adult_basic_shoes_red.png" 
+            "image": "/assets/previews/bottom/feetwear/adult_female_basic_shoes_red.png", 
+            "file": "/assets/character/bottom/feetwear/adult_female_basic_shoes_red.png" 
           },             
           { 
             "id": "Black_Sandls", 
@@ -897,15 +961,30 @@
     "children": [
       {
         "id": "boxes",
-        "name": "Caja",
+        "name": "Cajas",
         "renderLayer": "items",
         "zIndex": 8,
         "options": [
           { 
             "id": "CardBoard", 
             "name": "Caja de Carton", 
-            "image": "/assets/previews/items/boxes/adult_male_cardboadbox.png", 
-            "file": "/assets/character/items/boxes/adult_male_cardboadbox.png" 
+            "image": "/assets/previews/items/adult_male_cardboadbox.png", 
+            "file": "/assets/character/items/adult_male_cardboadbox.png" 
+          }
+        ]
+      },
+      {
+        "id": "axes",
+        "name": "Hachas",
+        "renderLayer": "items",
+        "zIndex": 8,
+        "options": 
+        [
+          { 
+            "id": "Smash", 
+            "name": "Hacha de choque", 
+            "image": "/assets/previews/items/adult_female_smash_axe.png", 
+            "file": "/assets/character/items/adult_female_smash_axe.png" 
           }
         ]
       }
