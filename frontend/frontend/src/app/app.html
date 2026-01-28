@@ -28,9 +28,8 @@
             <app-animation-preview
               [characterState]="characterState"
               [movementType]="selectedMovementType"
-              [baseAssetUrl]="baseAssetUrl"
-              [findOptionById]="findOptionById"
-            ></app-animation-preview>
+              [baseAssetUrl]="baseAssetUrl">
+            </app-animation-preview>
           </div>
         </td>
       </tr>
@@ -61,11 +60,18 @@
     
     <div class="right-column">
       <div class="preview-panel">
-        <h2>Vista Previa</h2>
+  <h2>Vista Previa</h2>
         <div class="character-preview">
-          <img *ngFor="let layer of selectedLayers" [src]="getLayerSrc(layer)" class="character-layer" [style.zIndex]="layer.zIndex">
-        </div>
-      </div>
+  <img *ngFor="let layer of selectedLayers; let isFirst = first" 
+       [src]="getLayerSrc(layer)" 
+       [class.character-layer-base]="isFirst"
+       [class.character-layer]="!isFirst"
+       [style.zIndex]="layer.zIndex">
+  </div>
+
+</div>
+        
+      
     </div>
   </div>
 </div>

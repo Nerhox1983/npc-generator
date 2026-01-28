@@ -71,9 +71,31 @@
 
 .character-preview {
   position: relative;
-  width: 128px;
-  height: 64px;
-  border: 1px solid var(--border-color);
+  /* Eliminamos el ancho/alto fijo para que se adapte al contenido */
+  width: fit-content; 
+  height: auto;
+  min-height: 256px; /* Altura estándar de tus spritesheets */
+  background-color: rgba(0, 0, 0, 0.2);
+  border: 1px solid #444;
+  padding: 10px;
+  overflow-x: auto; /* Permite scroll si la hoja es muy ancha (ej: walk) */
+}
+
+.character-layer {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  
+  /* Volvemos al tamaño natural del archivo */
+  width: auto;
+  height: auto; 
+  
+  /* Mantenemos la nitidez del pixel art */
+  image-rendering: pixelated;
+  
+  /* IMPORTANTE: Quitamos object-fit para ver toda la cuadrícula */
+  object-fit: fill; 
+  object-position: unset;
 }
 
 .animation-preview {
@@ -82,13 +104,4 @@
   height: 256px;
   border: 1px solid var(--border-color);
   background-color: var(--preview-bg-color);
-}
-
-.character-layer {
-  position: absolute;
-  top: 0;
-  left: 0;
-  image-rendering: pixelated;
-  image-rendering: -moz-crisp-edges;
-  image-rendering: crisp-edges;
 }
