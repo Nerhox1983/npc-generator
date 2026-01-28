@@ -51,23 +51,11 @@
   gap: 2rem; /* Espacio entre la vista previa y el panel de animación */
 }
 
-/* 3. Paneles de la izquierda (Vista previa y Animación) */
-.preview-panel, .animation-panel {
-  /* No necesitan estilos complejos, se acomodan solos en la columna */
-} 
-
-.download-button {
-  /* El botón ya no necesita estilos de ancho o margen específicos aquí */
-}
-
 /* 4. El panel de opciones (derecha) - ¡LA CLAVE! */
 .options-panel {
   flex: 1; /* Ocupa el espacio horizontal restante */
   overflow-y: auto; /* Si el contenido del árbol es más alto, ESTE panel tendrá scroll */
 }
-
-
-/* --- Estilos existentes para la vista previa --- */
 
 .character-preview {
   position: relative;

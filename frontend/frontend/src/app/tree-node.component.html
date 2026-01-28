@@ -3,24 +3,32 @@
     <button (click)="toggleExpand()" *ngIf="node.children && node.children.length > 0">
       {{ isExpanded ? '▼' : '►' }}
     </button>
-    <span>{{ node.name }}</span>
+    <span class="category-name">{{ node.name }}</span>
   </div>
 
   <div class="node-content" *ngIf="isExpanded">
     <div *ngIf="node.children" class="children-container">
-      <!-- 
-        Añadimos el binding (optionSelected) y pasamos el characterState a los hijos.
-      -->
-      <app-tree-node *ngFor="let childNode of node.children" [node]="childNode" [characterState]="characterState" (optionSelected)="optionSelected.emit($event)"></app-tree-node>
+      <app-tree-node 
+        *ngFor="let childNode of node.children" 
+        [node]="childNode" 
+        [characterState]="characterState" 
+        (optionSelected)="optionSelected.emit($event)">
+      </app-tree-node>
     </div>
 
-    <div *ngIf="node.options" class="options-container">
-      <div *ngFor="let option of node.options" class="option-item">
-        <input type="radio" [name]="node.id" [value]="option.id" [id]="option.id" (change)="onSelectionChange(option)">
-        <label [for]="option.id">
-          <img *ngIf="option.image" [src]="'http://localhost:3000' + option.image" [alt]="option.name" class="option-preview-image">
-          <span>{{ option.name }}</span>
-        </label>
+    <div *ngIf="node.options" class="options-grid">
+      <div *ngFor="let option of node.options" 
+           class="grid-item"
+           [class.selected]="characterState[node.renderLayer!]?.option?.id === option.id"
+           (click)="onSelectionChange(option)">
+        
+        <div class="image-box">
+          <img *ngIf="option.image" 
+               [src]="'http://localhost:3000' + option.image" 
+               [alt]="option.name" 
+               class="pixel-art-thumb">
+        </div>
+        <span class="option-label">{{ option.name }}</span>
       </div>
     </div>
   </div>
