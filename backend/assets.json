@@ -664,18 +664,21 @@
       },
       {
         "id": "adult_long_topknot",
-        "name":"Peinado largo con cola de caballo",
+        "name": "Peinado largo con cola de caballo",
         "renderLayer": "hairstyle",
         "zIndex": 6,
-        "options":
-        [
+        "options": [
           {
             "id": "carrot",
             "name": "Rojizo",
-            "image": "/assets/previews/hairstyle/adult_long_topknot_carrot.png", 
-            "file": "/assets/character/hairstyle/adult_long_topknot_carrot_A.png"
+            "image": "/assets/previews/hairstyle/adult_long_topknot_carrot.png",
+            "files": [
+              { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_A.png", "zOffset": 0 },
+              { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_B.png", "zOffset": 1 },
+              { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_C.png", "zOffset": 2 }
+            ]
           }
-        ]        
+        ]
       },
       {
         "id": "adult_short_hight_bun_sandy",

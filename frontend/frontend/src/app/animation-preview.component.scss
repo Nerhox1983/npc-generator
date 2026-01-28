@@ -3,75 +3,71 @@
   width: 100%;
 }
 
-/* Contenedor para las 4 vistas de dirección */
+/* Contenedor para las 4 vistas de dirección (fila horizontal) */
 .directions-container {
   display: flex;
-  justify-content: space-around; /* Distribuye el espacio entre las animaciones */
-  gap: 10px; /* Espacio entre cada animación */
+  justify-content: space-around;
+  gap: 10px;
   width: 100%;
+  padding: 10px 0;
 }
 
-/* Contenedor para una animación individual y su etiqueta */
+/* Envoltorio individual para cada dirección */
 .direction-wrapper {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 4px;
+  gap: 8px;
 }
 
 .direction-label {
-  font-size: 0.8rem;
+  font-size: 0.85rem;
+  font-weight: bold;
   text-transform: capitalize;
+  color: #ccc;
+  font-family: sans-serif;
 }
 
-/* El "viewport" o "ventana" que mostrará un solo frame.
-   Su tamaño es el de un único frame del personaje (64x64). */
+/* El Viewport: La ventana fija de 64x64 que recorta el sprite */
 .animation-viewport {
   width: 64px;
   height: 64px;
-  border: 1px solid var(--border-color);
-  overflow: hidden; /* ¡La magia está aquí! Oculta el resto de la hoja de sprites. */
+  overflow: hidden;
   position: relative;
-  background-color: var(--preview-bg-color, #333);
+  background-color: #2a2a2a;
+  border: 1px solid #444;
 }
 
-/* Contenedor que se moverá dentro del viewport. */
 .character-layers-container {
-  position: relative; /* Cambiado de absolute a relative */
-  /* El ancho de este contenedor debe ser el mismo que el de la hoja de sprites
-     para que la animación se calcule correctamente. */
-  width: calc(var(--animation-total-width, 128) * 1px);
-  height: 256px; /* Alto total del spritesheet (4 direcciones * 64px) */
-}
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 256px;
+  /* Forzamos el ancho para que las capas tengan de donde agarrarse */
+  width: calc(var(--animation-total-width) * 1px);
 
-/* Cada una de las imágenes de capa (cuerpo, pelo, etc.) */
+  &.animate {
+    /* IMPORTANTE: La animación debe ser lineal para que los steps sean precisos */
+    animation: cycle-frames var(--animation-duration) steps(var(--animation-frames)) infinite;
+  }
+}
 .character-layer-spritesheet {
   position: absolute;
   top: 0;
   left: 0;
-  width: 100%;
+  width: 100%; /* 100% del ancho del contenedor (ej: 128px o 576px) */
   height: 100%;
-  image-rendering: pixelated; /* Mantiene el estilo pixel art */
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
 }
 
-/* La animación en sí */
-.animate 
-{
-  /* Usamos la variable --direction-row para seleccionar la fila correcta de la hoja de sprites. */
-  /* La función steps() usa la variable --animation-frames para saber cuántos fotogramas tiene. */
-  animation: cycle-frames var(--animation-duration, 1s) steps(var(--animation-frames, 2)) infinite;
-}
-
-@keyframes cycle-frames 
-{
-  from 
-  { 
-    transform: translate(0, calc(var(--direction-row, 0) * -64px));
+@keyframes cycle-frames {
+  from { 
+    /* Eje Y: Fila (0, -64, -128, -192). Eje X: 0 */
+    transform: translate(0, calc(var(--direction-row) * -64px)); 
   }
-  to   
-  { 
-    /* El 'transform' debe moverse el ancho TOTAL de la hoja de sprites.
-       La función steps() se encarga de dividir este movimiento en los fotogramas correctos. */
-    transform: translate(calc(var(--animation-total-width, 128) * -1px), calc(var(--direction-row, 0) * -64px));
+  to { 
+    /* Movemos la tira completa hacia la izquierda */
+    transform: translate(-100%, calc(var(--direction-row) * -64px)); 
   }
 }

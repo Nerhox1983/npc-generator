@@ -138,7 +138,7 @@ export class AppComponent implements OnInit {
   }
 
   // Nuevo método para construir la URL de la imagen dinámicamente
-  getLayerSrc(layer: { option: Option }): string {
+  /*getLayerSrc(layer: { option: Option }): string {
     // Esta es la ruta base, sin movimiento. Ej: /assets/character/body/male_body_light.png
     const baseFile = layer.option.file;
 
@@ -150,7 +150,25 @@ export class AppComponent implements OnInit {
     console.log(`Buscando hoja de sprites en: ${basePath}`);
     return `${this.baseAssetUrl}${basePath}`;
     
-  }
+  }*/
+// En app.ts - Línea 141 aprox.
+getLayerSrc(layer: any): string {
+  if (!layer) return '';
+
+  // Intentamos obtener el archivo del nuevo formato (layer.file) 
+  // o del antiguo (layer.option.file)
+  const baseFile = layer.file || (layer.option ? layer.option.file : null);
+
+  // Si no hay archivo, retornamos vacío para evitar el error de '.replace'
+  if (!baseFile) return '';
+
+  const cleanPath = baseFile.replace(/\/(idle|walk|run|sleep|carry)\//gi, '/');
+  const basePath = cleanPath.replace('/assets/character', `/assets/character/${this.selectedMovementType.toLowerCase()}`);
+  
+  console.log(`Buscando hoja de sprites en: ${basePath}`);
+  return `${this.baseAssetUrl}${basePath}`;
+}
+    
   // Asegurarse de que el índice se construya después de que `categoryTree` tenga datos.
   // Esto se hace en ngOnInit, pero si `categoryTree` se actualiza dinámicamente,
   // deberías llamar a `buildOptionIndex` cada vez que `categoryTree` cambie.

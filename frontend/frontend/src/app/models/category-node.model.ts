@@ -8,10 +8,35 @@ export interface CategoryNode {
   options?: Option[];      // Opciones finales si no hay más hijos
 }
 
+/*export interface Sublayer {
+  file: string;
+  zOffset: number;
+}
+
 export interface Option {
-  id: string;          // Identificador único, ej: "pants_gray"
-  name: string;        // Nombre para el radio button, ej: "Gray"
-  image: string;       // Ruta a la imagen de vista previa
-  file: string;        // Ruta a la imagen final para renderizar
-  syncWith?: { layer: string, optionId: string }; // Sincronización con otra opción
+  id: string;
+  name: string;
+  image: string;
+  file: string; // Mantenemos este para los items normales
+  sublayers?: Sublayer[]; // Añadimos este para los compuestos
+  syncWith?: {
+    layer: string;
+    optionId: string;
+  };
+}*/
+export interface SubLayer {
+  url: string;
+  zOffset: number;
+}
+
+export interface Option {
+  id: string;
+  name: string;
+  image: string;
+  file?: string;        // Opcional: para el cuerpo, ojos, etc.
+  files?: SubLayer[];   // Opcional: para el peinado "carrot" y otros compuestos
+  syncWith?: {
+    layer: string;
+    optionId: string;
+  };
 }
