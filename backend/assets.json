@@ -18,7 +18,7 @@
             "syncWith": 
             { 
               "layer": "head", 
-              "optionId": "male_human_light" 
+              "optionId": "male_adult_light" 
             } 
           },
           { 
@@ -29,7 +29,7 @@
             "syncWith": 
             { 
               "layer": "head", 
-              "optionId": "male_human_amber" 
+              "optionId": "male_adult_amber" 
             } 
           },
           { 
@@ -40,7 +40,7 @@
             "syncWith": 
             { 
               "layer": "head", 
-              "optionId": "male_human_olive" 
+              "optionId": "male_adult_olive" 
             } 
           },
           { 
@@ -51,7 +51,7 @@
             "syncWith": 
             { 
               "layer": "head", 
-              "optionId": "male_human_taupe" 
+              "optionId": "male_adult_taupe" 
             } 
           },
           { 
@@ -62,7 +62,18 @@
             "syncWith": 
             { 
               "layer": "head", 
-              "optionId": "male_human_light" 
+              "optionId": "male_adult_bronze" 
+            } 
+          },
+          { 
+            "id": "male_body_black", 
+            "name": "Masculino Negro", 
+            "image": "/assets/previews/body/male_body_black.png",
+            "file": "/assets/character/body/male_body_black.png", 
+            "syncWith": 
+            { 
+              "layer": "head", 
+              "optionId": "male_adult_black" 
             } 
           }
         ]
@@ -82,7 +93,7 @@
             "syncWith": 
             { 
               "layer": "head", 
-              "optionId": "female_human_light" 
+              "optionId": "female_adult_light" 
             } 
           },
           { 
@@ -93,7 +104,7 @@
             "syncWith": 
             { 
               "layer": "head", 
-              "optionId": "female_human_amber" 
+              "optionId": "female_adult_amber" 
             } 
           },
           { 
@@ -104,7 +115,7 @@
             "syncWith": 
             { 
               "layer": "head", 
-              "optionId": "female_human_olive" 
+              "optionId": "female_adult_olive" 
             } 
           },
           { 
@@ -115,7 +126,7 @@
             "syncWith": 
             { 
               "layer": "head", 
-              "optionId": "female_human_taupe" 
+              "optionId": "female_adult_taupe" 
             } 
           },
           { 
@@ -126,7 +137,7 @@
             "syncWith": 
             { 
               "layer": "head", 
-              "optionId": "female_human_black" 
+              "optionId": "female_adult_black" 
             } 
           }
         ]
@@ -512,10 +523,10 @@
         "options": 
         [
           { 
-            "id": "male_human_light", 
+            "id": "male_adult_light", 
             "name": "Masculino claro ", 
-            "image": "/assets/previews/head/human/male_human_light.png", 
-            "file": "/assets/character/head/human/male_human_light.png", 
+            "image": "/assets/previews/head/human/male_adult_light.png", 
+            "file": "/assets/character/head/human/male_adult_light.png", 
             "syncWith": 
             { 
               "layer": "body", 
@@ -523,10 +534,10 @@
             } 
           },
           { 
-            "id": "male_human_amber", "name": 
+            "id": "male_adult_amber", "name": 
             "Masculino Trigueño", 
-            "image": "/assets/previews/head/human/male_human_amber.png", 
-            "file": "/assets/character/head/human/male_human_amber.png", 
+            "image": "/assets/previews/head/human/male_adult_amber.png", 
+            "file": "/assets/character/head/human/male_adult_amber.png", 
             "syncWith": 
             { 
               "layer": "body", 
@@ -534,10 +545,10 @@
             } 
           },
           { 
-            "id": "male_human_olive", 
+            "id": "male_adult_olive", 
             "name": "Masculino Moreno Claro", 
-            "image": "/assets/previews/head/human/male_human_olive.png",            
-            "file": "/assets/character/head/human/male_human_olive.png", 
+            "image": "/assets/previews/head/human/male_adult_olive.png",            
+            "file": "/assets/character/head/human/male_adult_olive.png", 
             "syncWith": 
             { 
               "layer": "body", 
@@ -545,10 +556,10 @@
             } 
           },
           { 
-            "id": "male_human_taupe", 
+            "id": "male_adult_taupe", 
             "name": "Masculino Moreno", 
-            "image": "/assets/previews/head/human/male_human_taupe.png",            
-            "file": "/assets/character/head/human/male_human_taupe.png", 
+            "image": "/assets/previews/head/human/male_adult_taupe.png",            
+            "file": "/assets/character/head/human/male_adult_taupe.png", 
             "syncWith": 
             { 
               "layer": "body", 
@@ -556,10 +567,10 @@
             } 
           },          
           { 
-            "id": "male_human_bronce", 
+            "id": "male_adult_bronce", 
             "name": "Masculino Bronceado", 
-            "image": "/assets/previews/head/human/male_human_bronze.png",            
-            "file": "/assets/character/head/human/male_human_bronze.png", 
+            "image": "/assets/previews/head/human/male_adult_bronze.png",            
+            "file": "/assets/character/head/human/male_adult_bronze.png", 
             "syncWith": 
             { 
               "layer": "body", 
@@ -567,10 +578,10 @@
             } 
           },
           { 
-            "id": "female_human_light", 
+            "id": "female_adult_light", 
             "name": "Femenino claro", 
-            "image": "/assets/previews/head/human/female_human_light.png", 
-            "file": "/assets/character/head/human/female_human_light.png", 
+            "image": "/assets/previews/head/human/female_adult_light.png", 
+            "file": "/assets/character/head/human/female_adult_light.png", 
             "syncWith": 
             { 
               "layer": "body", 
@@ -578,10 +589,10 @@
             } 
           },
           { 
-            "id": "female_human_amber", 
+            "id": "female_adult_amber", 
             "name": "Femenino Trigueño", 
-            "image": "/assets/previews/head/human/female_human_amber.png", 
-            "file": "/assets/character/head/human/female_human_amber.png", 
+            "image": "/assets/previews/head/human/female_adult_amber.png", 
+            "file": "/assets/character/head/human/female_adult_amber.png", 
             "syncWith": 
             { 
               "layer": "body", 
@@ -589,10 +600,10 @@
             } 
           },
           { 
-            "id": "female_human_olive", 
+            "id": "female_adult_olive", 
             "name": "Femenino Moreno Claro", 
-            "image": "/assets/previews/head/human/female_human_olive.png", 
-            "file": "/assets/character/head/human/female_human_olive.png", 
+            "image": "/assets/previews/head/human/female_adult_olive.png", 
+            "file": "/assets/character/head/human/female_adult_olive.png", 
             "syncWith": 
             { 
               "layer": "body", 
@@ -600,10 +611,10 @@
             } 
           },
           { 
-            "id": "female_human_taupe", 
+            "id": "female_adult_taupe", 
             "name": "Femenino Moreno", 
-            "image": "/assets/previews/head/human/female_human_taupe.png",            
-            "file": "/assets/character/head/human/female_human_taupe.png", 
+            "image": "/assets/previews/head/human/female_adult_taupe.png",            
+            "file": "/assets/character/head/human/female_adult_taupe.png", 
             "syncWith": 
             { 
               "layer": "body", 
@@ -611,10 +622,10 @@
             } 
           },
           { 
-              "id": "female_human_black", 
+              "id": "female_adult_black", 
               "name": "Femenino Negro", 
-              "image": "/assets/previews/head/human/female_human_black.png",            
-              "file": "/assets/character/head/human/female_human_black.png", 
+              "image": "/assets/previews/head/human/female_adult_black.png",            
+              "file": "/assets/character/head/human/female_adult_black.png", 
               "syncWith": 
               { 
                 "layer": "body", 
@@ -845,7 +856,18 @@
             "file": "/assets/character/hairstyle/adult_flat_top_straight_black.png"
           }
         ]
-      },      
+      },
+      {
+        "id": "eye_color_01",
+        "name": "Ojos tipo 01",
+        "renderLayer": "eyes", "zIndex": 4,
+        "options": 
+        [
+          { 
+            "id": "amber_closed", "name": "Trigueños Cerrados", "image": "/assets/previews/eyes/closed_adult_amber.png", "file": "/assets/character/eyes/type01_black.png" 
+          }
+        ]        
+      },
       {
         "id": "eye_color_01",
         "name": "Ojos tipo 01",
@@ -1098,6 +1120,26 @@
           }
         ]
       }
+    ]
+  },
+  {
+    "id": "indicators",
+    "name": "Indicadores",
+    "children": [
+      {
+        "id": "Sleeping",
+        "name": "Durmiendo",
+        "renderLayer": "indicators",
+        "zIndex": 20,
+        "options": [
+          { 
+            "id": "CardBoard", 
+            "name": "Caja de Carton", 
+            "image": "/assets/previews/indicators/adult_sleep_sited.png", 
+            "file": "/assets/character/indicators/adult_sleep_sited.png" 
+          }
+        ]
+      }      
     ]
   }
 ]

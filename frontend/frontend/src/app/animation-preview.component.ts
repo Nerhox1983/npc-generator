@@ -33,6 +33,7 @@ export class AnimationPreviewComponent implements OnChanges {
   animationTotalWidth: number = 128;
   animationDuration: number = 1;
   directions: string[] = ['back', 'left', 'front', 'right'];
+  private readonly SECONDS_PER_FRAME = 0.25; // 4 FPS (Más lento)
 
   ngOnChanges(changes: SimpleChanges): void {
     if (changes['characterState'] || changes['movementType']) {
@@ -48,7 +49,7 @@ export class AnimationPreviewComponent implements OnChanges {
   private updateAnimationProperties(): void {
     const movement = this.movementType?.toLowerCase() || 'idle';
     
-    if (movement === 'idle') {
+    if (movement === 'idle' || movement === 'sleep') {
       this.animationFrames = 2;
     } else if (movement === 'walk' || movement === 'carry') {
       this.animationFrames = 9;
@@ -59,7 +60,7 @@ export class AnimationPreviewComponent implements OnChanges {
     // Cada frame mide 64px de ancho
     this.animationTotalWidth = this.animationFrames * 64;
     // Duración sugerida: 0.125s por frame
-    this.animationDuration = this.animationFrames * 0.125;
+    this.animationDuration = this.animationFrames * this.SECONDS_PER_FRAME;
   }
 
   /**
@@ -110,7 +111,7 @@ export class AnimationPreviewComponent implements OnChanges {
     
     // 1. Limpiamos cualquier carpeta de movimiento previa
     // 2. Inyectamos la carpeta del movimiento actual
-    const cleanPath = path.replace(/\/(idle|walk|run|sleep|carry)\//gi, '/')
+    const cleanPath = path.replace(/\/(idle|walk|run|sleep|carry|sleep)\//gi, '/')
                           .replace('/assets/character', `/assets/character/${movement}`);
     
     return `${this.baseAssetUrl}${cleanPath}`;
