@@ -189,18 +189,44 @@
         ]
       },
       {
-        "id": "shirts",
-        "name": "Polos Manga Corta",
+        "id": "male_polos",
+        "name": "Polos Masculinos",
         "renderLayer": "shirt", 
         "zIndex": 2,
-        "options": [
-          { 
-            "id": "shirt_polo", 
-            "name": "Manga corta azul", 
-            "image": "/assets/previews/top/polos/adult_male_shortsleeve_blue.png", 
-            "file": "/assets/character/top/shirts/adult_male_polo_blue.png"
-          }
-        ]
+        "dependsOn": { "layer": "body", "optionIdPrefix": "male" },
+        "children": 
+        [
+          {
+            "id": "male_short_sleeve",
+            "name": "Manga Corta",
+            "renderLayer": "shirt",
+            "zIndex": 2,
+            "options": 
+            [
+              { 
+                "id": "shirt_polo", 
+                "name": "Manga corta azul", 
+                "image": "/assets/previews/top/polos/adult_male_shortsleeve_blue.png", 
+                "file": "/assets/character/top/shirts/adult_male_polo_blue.png"
+              }
+            ]
+          },
+          {
+            "id": "longsleeve_polos",
+            "name": "Manga Larga",
+            "renderLayer": "shirt",
+            "zIndex": 2,
+            "options": 
+            [
+              {
+                "id": "longsleeve_polo_white",
+                "name": "Manga larga blanco",
+                "image": "/assets/previews/top/polos/adult_male_longsleeve_white.png",
+                "file": "/assets/character/top/polos/adult_male_longsleeve_white.png"
+              }
+            ]      
+          } 
+        ]          
       },
       {
         "id": "everyday-work_shirts_male",
@@ -216,21 +242,7 @@
           }
         ]
       },
-      {
-        "id": "longsleeve_polos",
-        "name": "Polos Manga Larga",
-        "renderLayer": "shirt",
-        "zIndex": 2,
-        "options": 
-        [
-          {
-            "id": "longsleeve_polo_white",
-            "name": "Manga larga blanco",
-            "image": "/assets/previews/top/polos/adult_male_longsleeve_white.png",
-            "file": "/assets/character/top/polos/adult_male_longsleeve_white.png"
-          }
-        ]      
-      },
+
       
       {
         "id": "longsleeve_shirts",
@@ -677,6 +689,16 @@
               { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_B.png", "zOffset": 1 },
               { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_C.png", "zOffset": 2 }
             ]
+          },
+          {
+            "id": "light_brown",
+            "name": "Marron Claro",
+            "image": "/assets/previews/hairstyle/adult_long_topknot_light_brown.png",
+            "files": [
+              { "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_A.png", "zOffset": 0 },
+              { "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_B.png", "zOffset": 1 },
+              { "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_C.png", "zOffset": 2 }
+            ]
           }
         ]
       },
@@ -727,6 +749,21 @@
             "file": "/assets/character/hairstyle/adult_wavy_balayage_blonde.png" 
           }          
         ]        
+      },      
+      {
+        "id": "adult_short_plain_hairstyle",
+        "name": "Peinado corto plano",
+        "renderLayer": "hairstyle",       
+        "zIndex": 6,
+        "options": 
+        [
+          {
+            "id": "adult_wavy_dark_brown", 
+            "name": "Rojizo", 
+            "image": "/assets/previews/hairstyle/adult_short_plain_carrot.png", 
+            "file": "/assets/character/hairstyle/adult_short_plain_carrot.png" 
+          }                    
+        ]        
       },
       {
         "id": "adult_bangs_bun_hairstyle",
@@ -740,8 +777,14 @@
             "name": "Rubio", 
             "image": "/assets/previews/hairstyle/adult_bangs_bun_blonde.png", 
             "file": "/assets/character/hairstyle/adult_bangs_bun_blonde.png" 
+          },
+          {
+            "id": "light_brown", 
+            "name": "Marron Claro", 
+            "image": "/assets/previews/hairstyle/adult_bangs_bun_light_brown.png", 
+            "file": "/assets/character/hairstyle/adult_bangs_bun_light_brown.png" 
           }
-        ]      
+        ]     
       },
       {
         "id": "adult_short_hight_bun",
@@ -921,15 +964,20 @@
     ]
   },
   {
-    "id": "feet",
-    "name": "Calzado",
-    "children": [
+    "id": "male_feetwear",
+    "name": "Calzado Masculino",
+    "renderLayer": "feetwear", 
+    "zIndex": 3,
+    "dependsOn": { "layer": "body", "optionIdPrefix": "male" },
+    "children": 
+    [
       {
         "id": "traditional_feetwear",
-        "name": "Calzado tradicional",
+        "name": "Tradicional",
         "renderLayer": "feetwear",
-        "zIndex": 3,
-        "options": [
+        "zIndex": 3,        
+        "options": 
+        [
           { 
             "id": "Alpargata_beige", 
             "name": "Alpargata", 
@@ -937,22 +985,81 @@
             "file": "/assets/character/bottom/feetwear/adult_alpargatas.png" 
           },
           { 
-            "id": "Blue_shoes", 
-            "name": "Zapatos Azules", 
-            "image": "/assets/previews/bottom/feetwear/adult_female_basic_shoes_blue.png", 
-            "file": "/assets/character/bottom/feetwear/adult_female_basic_shoes_blue.png" 
+            "id": "Yellow_shoes", 
+            "name": "Zapatos Amarillos", 
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_yellow.png", 
+            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_yellow.png" 
           },
           { 
-            "id": "Red_shoes", 
-            "name": "Zapatos Rojos", 
-            "image": "/assets/previews/bottom/feetwear/adult_female_basic_shoes_red.png", 
-            "file": "/assets/character/bottom/feetwear/adult_female_basic_shoes_red.png" 
-          },             
+            "id": "Orange_shoes", 
+            "name": "Zapatos Naranjas", 
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_orange.png", 
+            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_orange.png" 
+          },
+          {
+            "id": "Purple_shoes",
+            "name": "Zapatos Purpuras",
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_purple.png",
+            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_purple.png"
+          },
           { 
-            "id": "Black_Sandls", 
-            "name": "Sandalias Negras", 
-            "image": "/assets/previews/bottom/feetwear/adult_sandals_black.png", 
-            "file": "/assets/character/bottom/feetwear/adult_sandals_black.png" 
+            "id": "Green_shoes", 
+            "name": "Zapatos Verdes", 
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_green.png", 
+            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_green.png" 
+          },
+          { 
+            "id": "Black_shoes", 
+            "name": "Zapatos Negros", 
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_black.png", 
+            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_black.png" 
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "female_feetwear",
+    "name": "Calzado Femenino",
+    "renderLayer": "feetwear",
+    "zIndex": 3,
+    "dependsOn": { "layer": "body", "optionIdPrefix": "female" },
+    "children": [
+      {
+        "id": "female_traditional_feetwear",
+        "name": "Tradicional",
+        "renderLayer": "feetwear",
+        "zIndex": 3,
+        "options": [
+          {
+            "id": "Alpargata_beige",
+            "name": "Alpargata",
+            "image": "/assets/previews/bottom/feetwear/adult_alpargatas.png",
+            "file": "/assets/character/bottom/feetwear/adult_alpargatas.png"
+          },
+          {
+            "id": "Blue_shoes",
+            "name": "Zapatos Azules",
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_blue.png",
+            "file": "/assets/character/bottom/feetwear/adult_female_basic_shoes_blue.png"
+          },
+          {
+            "id": "Purple_shoes",
+            "name": "Zapatos Purpuras",
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_purple.png",
+            "file": "/assets/character/bottom/feetwear/adult_female_basic_shoes_purple.png"
+          },
+          {
+            "id": "Red_shoes",
+            "name": "Zapatos Rojos",
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_red.png",
+            "file": "/assets/character/bottom/feetwear/adult_female_basic_shoes_red.png"
+          },
+          {
+            "id": "Black_Sandls",
+            "name": "Sandalias Negras",
+            "image": "/assets/previews/bottom/feetwear/adult_sandals_black.png",
+            "file": "/assets/character/bottom/feetwear/adult_sandals_black.png"
           }
         ]
       }
