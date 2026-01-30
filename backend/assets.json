@@ -200,6 +200,21 @@
         ]
       },
       {
+        "id": "male_coats",
+        "name": "Abrigos Masculinos",
+        "renderLayer": "coat",
+        "zIndex": 3,
+        "options": 
+        [
+          {
+            "id": "male_collared_coat_white",
+            "name": "Negra",
+            "image": "/assets/previews/top/jackets/adult_male_collared_coat_white.png",
+            "file": "/assets/character/walk/top/jackets/adult_male_collared_coat_white.png"
+          }                    
+        ]
+      },
+      {
         "id": "male_polos",
         "name": "Polos Masculinos",
         "renderLayer": "shirt", 
@@ -215,10 +230,16 @@
             "options": 
             [
               { 
-                "id": "shirt_polo", 
+                "id": "blue", 
                 "name": "Manga corta azul", 
                 "image": "/assets/previews/top/polos/adult_male_shortsleeve_blue.png", 
-                "file": "/assets/character/top/shirts/adult_male_polo_blue.png"
+                "file": "/assets/character/top/polos/adult_male_polo_blue.png"
+              },
+              { 
+                "id": "yellow", 
+                "name": "Manga corta amarilla", 
+                "image": "/assets/previews/top/polos/adult_male_shortsleeve_yellow.png", 
+                "file": "/assets/character/top/polos/adult_male_shortsleeve_yellow.png"
               }
             ]
           },
@@ -850,29 +871,31 @@
         "options": 
         [
           {
-            "id": "adult_plain_flat_top_straight",
+            "id": "plain_top_straight_black",
             "name": "Negro",
             "image": "/assets/previews/hairstyle/adult_flat_top_straight_black.png",
             "file": "/assets/character/hairstyle/adult_flat_top_straight_black.png"
+          },
+          {
+            "id": "plain_top_straight_blonde",
+            "name": "Rubio",
+            "image": "/assets/previews/hairstyle/adult_flat_top_straight_blonde.png",
+            "file": "/assets/character/hairstyle/adult_flat_top_straight_blonde.png"          
           }
         ]
       },
       {
         "id": "eye_color_01",
         "name": "Ojos tipo 01",
-        "renderLayer": "eyes", "zIndex": 4,
-        "options": 
-        [
-          { 
-            "id": "amber_closed", "name": "Trigueños Cerrados", "image": "/assets/previews/eyes/closed_adult_amber.png", "file": "/assets/character/eyes/type01_black.png" 
-          }
-        ]        
-      },
-      {
-        "id": "eye_color_01",
-        "name": "Ojos tipo 01",
-        "renderLayer": "eyes", "zIndex": 4,
+        "renderLayer": "eyes", 
+        "zIndex": 6,
         "options": [
+          { 
+            "id": "amber_closed", 
+            "name": "Trigueños Cerrados", 
+            "image": "/assets/previews/eyes/closed_adult_amber.png", 
+            "file": "/assets/character/eyes/closed_adult_amber.png" 
+          },
           { "id": "eye01_black", "name": "Negro", "image": "/assets/previews/eyes/type01_black.png", "file": "/assets/character/eyes/type01_black.png" },
           { "id": "eye01_blue", "name": "Azul", "image": "/assets/previews/eyes/type01_blue.png", "file": "/assets/character/eyes/type01_blue.png" },
           { "id": "eye01_brown", "name": "Marron", "image": "/assets/previews/eyes/type01_brown.png", "file": "/assets/character/eyes/type01_brown.png" },
@@ -883,7 +906,7 @@
       {
         "id": "eye_color_02",
         "name": "Ojos tipo 02",
-        "renderLayer": "eyes", "zIndex": 4,
+        "renderLayer": "eyes", "zIndex": 6,
         "options": [
           { "id": "eye02_black", "name": "Negro", "image": "/assets/previews/eyes/type02_black.png", "file": "/assets/character/eyes/type02_black.png" },
           { "id": "eye02_blue", "name": "Azul", "image": "/assets/previews/eyes/type02_blue.png", "file": "/assets/character/eyes/type02_blue.png" },
@@ -897,24 +920,52 @@
   {
     "id": "legs",
     "name": "Pantalones",
-    "children": [
+    "children": 
+    [
       {
-        "id": "male_pants",
+        "id": "male_jeans",
         "name": "Jeans (Masculino)",
         "renderLayer": "pants",
         "zIndex": 2,
         "options": [
           {
             "id": "male_jeans_blue",
-            "name": "Azul",
-            "image": "/assets/previews/bottom/pants/adult_jeans_blue.png",
+            "name": "Azules",
+            "image": "/assets/previews/bottom/pants/adult_male_jeans_blue.png",
             "file": "/assets/character/bottom/pants/adult_male_jeans_blue.png"
           },
           {
+            "id": "male_pants_green",
+            "name": "Verdes",
+            "image": "/assets/previews/bottom/pants/adult_male_jeans_green.png",
+            "file": "/assets/character/bottom/pants/adult_male_jeans_green.png"
+          }
+        ],
+        "dependsOn": { "layer": "body", "optionIdPrefix": "male" }
+      },
+      {
+        "id": "male_pants",
+        "name": "Pantalones (Masculino)",
+        "renderLayer": "pants",
+        "zIndex": 2,
+        "options": [
+          {
+            "id": "male_pants_tan",
+            "name": "Beige",
+            "image": "/assets/previews/bottom/pants/adult_male_pants_tan.png",
+            "file": "/assets/character/bottom/pants/adult_male_pants_tan.png"
+          },
+          {
             "id": "male_pants_gray",
-            "name": "Verde",
-            "image": "/assets/previews/bottom/pants/adult_jeans_green.png",
-            "file": "/assets/character/bottom/pants/adult_jeans_green.png"
+            "name": "Rosados",
+            "image": "/assets/previews/bottom/pants/adult_male_pants_pink.png",
+            "file": "/assets/character/bottom/pants/adult_male_pants_pink.png"
+          },
+          {
+            "id": "male_pants_green",
+            "name": "Verdes",
+            "image": "/assets/previews/bottom/pants/adult_male_pants_green.png",
+            "file": "/assets/character/bottom/pants/adult_male_pants_green.png"
           }
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "male" }
@@ -1023,6 +1074,12 @@
             "name": "Zapatos Purpuras",
             "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_purple.png",
             "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_purple.png"
+          },
+          {
+            "id": "Sky_shoes",
+            "name": "Zapatos Celestes",
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_sky.png",
+            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_sky.png"
           },
           { 
             "id": "Green_shoes", 
