@@ -208,9 +208,9 @@
         [
           {
             "id": "male_collared_coat_white",
-            "name": "Negra",
-            "image": "/assets/previews/top/jackets/adult_male_collared_coat_white.png",
-            "file": "/assets/character/walk/top/jackets/adult_male_collared_coat_white.png"
+            "name": "Blanca",
+            "image": "/assets/previews/top/coats/adult_male_collared_coat_white.png",
+            "file": "/assets/character/walk/top/coats/adult_male_collared_coat_white.png"
           }                    
         ]
       },
@@ -520,8 +520,8 @@
           { 
             "id": "bottom_bikini", 
             "name": "Overol naranja", 
-            "image": "/assets/previews/torso/overalls/male_adult_overall_orange.png", 
-            "file": "/assets/character/torso/overalls/male_adult_overall_orange.png" 
+            "image": "/assets/previews/torso/overalls/adult_male_overall_orange.png", 
+            "file": "/assets/character/torso/overalls/adult_male_overall_orange.png" 
           }                    
         ],
         "dependsOn": 
@@ -885,16 +885,22 @@
         ]
       },
       {
-        "id": "eye_color_01",
-        "name": "Ojos tipo 01",
+        "id": "eye_closed",
+        "name": "Ojos cerrados",
         "renderLayer": "eyes", 
         "zIndex": 6,
         "options": [
           { 
-            "id": "amber_closed", 
+            "id": "closed_amber", 
             "name": "Trigueños Cerrados", 
-            "image": "/assets/previews/eyes/closed_adult_amber.png", 
-            "file": "/assets/character/eyes/closed_adult_amber.png" 
+            "image": "/assets/previews/eyes/adult_closed_amber.png", 
+            "file": "/assets/character/eyes/adult_closed_amber.png" 
+          },
+          { 
+            "id": "closed_black", 
+            "name": "Negros Cerrados", 
+            "image": "/assets/previews/eyes/adult_closed_black.png", 
+            "file": "/assets/character/eyes/adult_closed_black.png" 
           },
           { "id": "eye01_black", "name": "Negro", "image": "/assets/previews/eyes/type01_black.png", "file": "/assets/character/eyes/type01_black.png" },
           { "id": "eye01_blue", "name": "Azul", "image": "/assets/previews/eyes/type01_blue.png", "file": "/assets/character/eyes/type01_blue.png" },
@@ -1033,6 +1039,21 @@
           }
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
+      },
+      {
+        "id": "male_shorts",
+        "name": "Shorts (Masculino)",
+        "renderLayer": "shorts",
+        "zIndex": 2,
+        "options": [
+          {
+            "id": "male_shorts_tan",
+            "name": "de Cuero",
+            "image": "/assets/previews/bottom/shorts/adult_male_shorts_leather.png",
+            "file": "/assets/character/bottom/shorts/adult_male_shorts_leather.png"
+          }
+        ],
+        "dependsOn": { "layer": "body", "optionIdPrefix": "male" }
       }
     ]
   },
@@ -1092,6 +1113,12 @@
             "name": "Zapatos Negros", 
             "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_black.png", 
             "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_black.png" 
+          },
+          {
+            "id": "Black_sandals", 
+            "name": "Sandalias Negras", 
+            "image": "/assets/previews/bottom/feetwear/adult_sandals_black.png", 
+            "file": "/assets/character/bottom/feetwear/adult_male_sandals_black.png" 
           }
         ]
       }
