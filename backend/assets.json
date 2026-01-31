@@ -337,6 +337,12 @@
             "name": "Manga corta cuello en V Gris Pizarra",
             "image": "/assets/previews/top/tshirts/adult_female_shortsleeve_vneck_slate.png",
             "file": "/assets/character/top/tshirts/adult_female_shortsleeve_vneck_slate.png"     
+          },
+          {
+            "id": "shortsleeve_vneck_yellow",
+            "name": "Manga corta cuello en V Amarilla",
+            "image": "/assets/previews/top/tshirts/adult_female_shortsleeve_vneck_yellow.png",
+            "file": "/assets/character/top/tshirts/adult_female_shortsleeve_vneck_yellow.png"     
           }
         ]      
       },
@@ -715,9 +721,24 @@
             "name": "Rojizo", 
             "image": "/assets/previews/hairstyle/adult_short_jewfro_carrot.png", 
             "file": "/assets/character/hairstyle/adult_short_jewfro_carrot.png" 
-          },       
+          }
         ]        
-      },      
+      },  
+      {
+        "id": "adult_bunches_hairstyle",
+        "name": "Peinado con dos coletas",
+        "renderLayer": "hairstyle",
+        "zIndex": 6,
+        "options": 
+        [
+          {
+            "id": "strawberry", 
+            "name": "Marron Oscuro", 
+            "image": "/assets/previews/hairstyle/adult_short_bunches_dark_brown.png", 
+            "file": "/assets/character/hairstyle/adult_short_bunches_dark_brown.png" 
+          }
+        ]
+      },    
       {
         "id": "adult_long_curved_top_hairstyle",
         "name": "Peinado largo curvado",
@@ -1199,6 +1220,12 @@
             "name": "Sandalias Negras",
             "image": "/assets/previews/bottom/feetwear/adult_sandals_black.png",
             "file": "/assets/character/bottom/feetwear/adult_sandals_black.png"
+          },
+          {
+            "id": "Brown_sandals", 
+            "name": "Sandalias Marrones", 
+            "image": "/assets/previews/bottom/feetwear/adult_sandals_brown.png", 
+            "file": "/assets/character/bottom/feetwear/adult_male_sandals_brown.png" 
           }
         ]
       }
