@@ -240,6 +240,12 @@
                 "name": "Manga corta amarilla", 
                 "image": "/assets/previews/top/polos/adult_male_shortsleeve_yellow.png", 
                 "file": "/assets/character/top/polos/adult_male_shortsleeve_yellow.png"
+              },
+              { 
+                "id": "slate", 
+                "name": "Manga corta cuello Gris Pizarra", 
+                "image": "/assets/previews/top/polos/adult_male_shortsleeve_slate.png", 
+                "file": "/assets/character/top/polos/adult_male_shortsleeve_slate.png"
               }
             ]
           },
@@ -690,6 +696,27 @@
           "file": "/assets/character/hairstyle/adult_short_curved_top_hairstyle_black.png" 
           }          
         ]        
+      },
+      {
+        "id": "adult_short_jewfro_hairstyle",
+        "name": "Peinado corto afro natural",
+        "renderLayer": "hairstyle",
+        "zIndex": 6,
+        "options": 
+        [
+          {
+            "id": "strawberry", 
+            "name": "Rubio fresa", 
+            "image": "/assets/previews/hairstyle/adult_short_jewfro_strawberry.png", 
+            "file": "/assets/character/hairstyle/adult_short_jewfro_strawberry.png" 
+          },   
+          {
+            "id": "carrot", 
+            "name": "Rojizo", 
+            "image": "/assets/previews/hairstyle/adult_short_jewfro_carrot.png", 
+            "file": "/assets/character/hairstyle/adult_short_jewfro_carrot.png" 
+          },       
+        ]        
       },      
       {
         "id": "adult_long_curved_top_hairstyle",
@@ -1051,6 +1078,12 @@
             "name": "de Cuero",
             "image": "/assets/previews/bottom/shorts/adult_male_shorts_leather.png",
             "file": "/assets/character/bottom/shorts/adult_male_shorts_leather.png"
+          },
+                    {
+            "id": "male_shorts_gray",
+            "name": "Grises",
+            "image": "/assets/previews/bottom/shorts/adult_male_shorts_gray.png",
+            "file": "/assets/character/bottom/shorts/adult_male_shorts_gray.png"
           }
         ],
         "dependsOn": { "layer": "body", "optionIdPrefix": "male" }
