@@ -55,7 +55,7 @@
             } 
           },
           { 
-            "id": "male_body_bronce", 
+            "id": "male_body_bronze", 
             "name": "Masculino Bronceado", 
             "image": "/assets/previews/body/male_body_bronze.png",
             "file": "/assets/character/body/male_body_bronze.png", 
@@ -280,8 +280,21 @@
           }
         ]
       },
-
-      
+      {
+        "id": "longsleeve",
+        "name": "Mangas Largas",
+        "renderLayer": "shirt",
+        "zIndex": 2,
+        "options": 
+        [          
+          {
+            "id": "longsleeve_black",
+            "name": "Manga larga Negra",
+            "image": "/assets/previews/top/longsleeve/adult_male_longsleeve_black.png",
+            "file": "/assets/character/top/longsleeve/adult_male_longsleeve_black.png"
+          }
+        ]      
+      },      
       {
         "id": "longsleeve_shirts",
         "name": "Camisetas Manga Larga",
@@ -547,7 +560,8 @@
   {
     "id": "head",
     "name": "Cabezas",
-        "children": [
+    "children": 
+    [
       {
         "id": "Cabezas",
         "name": "Humanas",
@@ -567,8 +581,8 @@
             } 
           },
           { 
-            "id": "male_adult_amber", "name": 
-            "Masculino Trigueño", 
+            "id": "male_adult_amber", 
+            "name": "Masculino Trigueño", 
             "image": "/assets/previews/head/human/male_adult_amber.png", 
             "file": "/assets/character/head/human/male_adult_amber.png", 
             "syncWith": 
@@ -600,7 +614,7 @@
             } 
           },          
           { 
-            "id": "male_adult_bronce", 
+            "id": "male_adult_bronze", 
             "name": "Masculino Bronceado", 
             "image": "/assets/previews/head/human/male_adult_bronze.png",            
             "file": "/assets/character/head/human/male_adult_bronze.png", 
@@ -608,6 +622,17 @@
             { 
               "layer": "body", 
               "optionId": "male_body_bronze" 
+            } 
+          },         
+          { 
+            "id": "male_adult_black", 
+            "name": "Masculino Negro", 
+            "image": "/assets/previews/head/human/male_adult_black.png",            
+            "file": "/assets/character/head/human/male_adult_black.png", 
+            "syncWith": 
+            { 
+              "layer": "body", 
+              "optionId": "male_body_black" 
             } 
           },
           { 
@@ -689,246 +714,306 @@
         ]
       },
       {
-        "id": "adult_short_curved_top_hairstyle",
-        "name": "Peinado corto curvado",
-        "renderLayer": "hairstyle",
-        "zIndex": 6,
-        "options": 
+        "id": "short_hairstyles",
+        "name": "Peinados Cortos",
+        "children":             
         [
           {
-            "id": "adult_short_curved_top_hairstyle_black", 
-          "name": "Negro", 
-          "image": "/assets/previews/hairstyle/adult_short_curved_top_hairstyle_black.png", 
-          "file": "/assets/character/hairstyle/adult_short_curved_top_hairstyle_black.png" 
-          }          
-        ]        
-      },
-      {
-        "id": "adult_short_jewfro_hairstyle",
-        "name": "Peinado corto afro natural",
-        "renderLayer": "hairstyle",
-        "zIndex": 6,
-        "options": 
-        [
+            "id": "adult_curved_top",
+            "name": "curvado",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "adult_top_black", 
+                "name": "Negro", 
+                "image": "/assets/previews/hairstyle/adult_short_curved_top_hairstyle_black.png", 
+                "file": "/assets/character/hairstyle/adult_short_curved_top_hairstyle_black.png" 
+              }          
+            ]        
+          },
           {
-            "id": "strawberry", 
-            "name": "Rubio fresa", 
-            "image": "/assets/previews/hairstyle/adult_short_jewfro_strawberry.png", 
-            "file": "/assets/character/hairstyle/adult_short_jewfro_strawberry.png" 
-          },   
+            "id": "adult_jewfro",
+            "name": "afro natural",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "strawberry", 
+                "name": "Rubio fresa", 
+                "image": "/assets/previews/hairstyle/adult_short_jewfro_strawberry.png", 
+                "file": "/assets/character/hairstyle/adult_short_jewfro_strawberry.png" 
+              },   
+              {
+                "id": "carrot", 
+                "name": "Rojizo", 
+                "image": "/assets/previews/hairstyle/adult_short_jewfro_carrot.png", 
+                "file": "/assets/character/hairstyle/adult_short_jewfro_carrot.png" 
+              }
+            ]        
+          },  
           {
-            "id": "carrot", 
-            "name": "Rojizo", 
-            "image": "/assets/previews/hairstyle/adult_short_jewfro_carrot.png", 
-            "file": "/assets/character/hairstyle/adult_short_jewfro_carrot.png" 
-          }
-        ]        
-      },  
-      {
-        "id": "adult_bunches_hairstyle",
-        "name": "Peinado con dos coletas",
-        "renderLayer": "hairstyle",
-        "zIndex": 6,
-        "options": 
-        [
-          {
-            "id": "strawberry", 
-            "name": "Marron Oscuro", 
-            "image": "/assets/previews/hairstyle/adult_short_bunches_dark_brown.png", 
-            "file": "/assets/character/hairstyle/adult_short_bunches_dark_brown.png" 
-          }
-        ]
-      },    
-      {
-        "id": "adult_long_curved_top_hairstyle",
-        "name": "Peinado largo curvado",
-        "renderLayer": "hairstyle",
-        "zIndex": 6,
-        "options": 
-        [
-          {
-            "id": "adult_long_curved_top_hairstyle_black", 
-            "name": "Negro", 
-            "image": "/assets/previews/hairstyle/adult_long_curved_top_hairstyle_black.png", 
-            "file": "/assets/character/hairstyle/adult_long_curved_top_hairstyle_black.png" 
-          }          
-        ]        
-      },
-      {
-        "id": "adult_long_topknot",
-        "name": "Peinado largo con cola de caballo",
-        "renderLayer": "hairstyle",
-        "zIndex": 6,
-        "options": [
-          {
-            "id": "carrot",
-            "name": "Rojizo",
-            "image": "/assets/previews/hairstyle/adult_long_topknot_carrot.png",
-            "files": [
-              { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_A.png", "zOffset": 0 },
-              { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_B.png", "zOffset": 1 },
-              { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_C.png", "zOffset": 2 }
+            "id": "adult_bunches",
+            "name": "con dos coletas",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "dark_brown", 
+                "name": "Marron Oscuro", 
+                "image": "/assets/previews/hairstyle/adult_short_bunches_dark_brown.png", 
+                "file": "/assets/character/hairstyle/adult_short_bunches_dark_brown.png" 
+              }
             ]
           },
           {
-            "id": "light_brown",
-            "name": "Marron Claro",
-            "image": "/assets/previews/hairstyle/adult_long_topknot_light_brown.png",
-            "files": [
-              { "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_A.png", "zOffset": 0 },
-              { "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_B.png", "zOffset": 1 },
-              { "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_C.png", "zOffset": 2 }
+            "id": "adult_hight_bun",
+            "name": "Peinado corto con Rodete",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "sandy", 
+                "name": "Sandy", 
+                "image": "/assets/previews/hairstyle/adult_short_hight_bun_sandy.png", 
+                "file": "/assets/character/hairstyle/adult_short_hight_bun_sandy.png" 
+              },
+              {
+                "id": "black", 
+                "name": "Negro", 
+                "image": "/assets/previews/hairstyle/adult_short_hight_bun_black.png", 
+                "file": "/assets/character/hairstyle/adult_short_hight_bun_black.png" 
+              }          
+            ] 
+          },    
+          {
+            "id": "adult_wavy",
+            "name": "Ondulado",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "dark_brown", 
+                "name": "Marron Oscuro", 
+                "image": "/assets/previews/hairstyle/adult_wavy_dark_brown.png", 
+                "file": "/assets/character/hairstyle/adult_wavy_dark_brown.png" 
+              },
+              {
+                "id": "dark_blonde", 
+                "name": "Rubio", 
+                "image": "/assets/previews/hairstyle/adult_wavy_blonde.png", 
+                "file": "/assets/character/hairstyle/adult_wavy_blonde.png" 
+              }          
+            ]        
+          },      
+          {
+            "id": "adult_short_plain_hairstyle",
+            "name": "Peinado corto plano",
+            "renderLayer": "hairstyle",       
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "adult_wavy_dark_brown", 
+                "name": "Rojizo", 
+                "image": "/assets/previews/hairstyle/adult_short_plain_carrot.png", 
+                "file": "/assets/character/hairstyle/adult_short_plain_carrot.png" 
+              }                    
+            ]        
+          },
+          {
+            "id": "adult_bangs_bun_hairstyle",
+            "name": "con rodete y flequillo",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "blonde", 
+                "name": "Rubio", 
+                "image": "/assets/previews/hairstyle/adult_bangs_bun_blonde.png", 
+                "file": "/assets/character/hairstyle/adult_bangs_bun_blonde.png" 
+              },
+              {
+                "id": "light_brown", 
+                "name": "Marron Claro", 
+                "image": "/assets/previews/hairstyle/adult_bangs_bun_light_brown.png", 
+                "file": "/assets/character/hairstyle/adult_bangs_bun_light_brown.png" 
+              }
+            ]     
+          },
+          {
+            "id": "adult_short_hight_bun",
+            "name": "con Rodete",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "black", 
+                "name": "Negro", 
+                "image": "/assets/previews/hairstyle/adult_short_hight_bun_black.png", 
+                "file": "/assets/character/hairstyle/adult_short_hight_bun_black.png" 
+              }          
+            ]        
+          },
+          {
+            "id": "adult_male_quiff",
+            "name": "Peinado Tupé",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "silver",
+                "name": "Plateado",
+                "image": "/assets/previews/hairstyle/adult_male_quiff_silver.png",
+                "file": "/assets/character/hairstyle/adult_male_quiff_silver.png"
+              }
+            ]
+          },      
+          {
+            "id": "adult_plain",
+            "name": "Plano",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "black",
+                "name": "Negro",
+                "image": "/assets/previews/hairstyle/adult_plain_black.png",
+                "file": "/assets/character/hairstyle/adult_plain_black.png"
+              }
+            ]
+          },
+          {
+            "id": "adult_flat_plain_top_straight",
+            "name": "Militar plano",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "black",
+                "name": "Negro",
+                "image": "/assets/previews/hairstyle/adult_flat_top_straight_black.png",
+                "file": "/assets/character/hairstyle/adult_flat_top_straight_black.png"
+              },
+              {
+                "id": "blonde",
+                "name": "Rubio",
+                "image": "/assets/previews/hairstyle/adult_flat_top_straight_blonde.png",
+                "file": "/assets/character/hairstyle/adult_flat_top_straight_blonde.png"          
+              }
+            ]
+          },
+          {
+            "id": "adult_natural",
+            "name": "Natural",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "white",
+                "name": "Blanco",
+                "image": "/assets/previews/hairstyle/adult_natural_white.png",
+                "file": "/assets/character/hairstyle/adult_natural_white.png"
+              }
+            ]
+          }
+        ]
+      },
+
+      {
+        "id": "long_hairstyles",
+        "name": "Peinados Largos",
+        "children":             
+        [
+          {
+            "id": "adult_long_curved_top",
+            "name": "curvado",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "adult_long_curved_top_black", 
+                "name": "Negro", 
+                "image": "/assets/previews/hairstyle/adult_long_curved_top_hairstyle_black.png", 
+                "file": "/assets/character/hairstyle/adult_long_curved_top_hairstyle_black.png" 
+              }          
+            ]        
+          },
+          {
+            "id": "adult_long_topknot",
+            "name": "con cola de caballo",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": [
+              {
+                "id": "carrot",
+                "name": "Rojizo",
+                "image": "/assets/previews/hairstyle/adult_long_topknot_carrot.png",
+                "files": [
+                  { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_A.png", "zOffset": 0 },
+                  { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_B.png", "zOffset": 1 },
+                  { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_C.png", "zOffset": 2 }
+                ]
+              },
+              {
+                "id": "light_brown",
+                "name": "Marron Claro",
+                "image": "/assets/previews/hairstyle/adult_long_topknot_light_brown.png",
+                "files": [
+                  { "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_A.png", "zOffset": 0 },
+                  { "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_B.png", "zOffset": 1 },
+                  { "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_C.png", "zOffset": 2 }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "adult_wavy_hairstyle",
+            "name": "Balayage",
+            "renderLayer": "hairstyle",
+            "zIndex": 6,
+            "options": 
+            [
+              {
+                "id": "blonde",
+                "name": "Rubio",
+                "image": "/assets/previews/hairstyle/adult_wavy_balayage_blonde.png",
+                "file": "/assets/character/hairstyle/adult_wavy_balayage_blonde.png"
+              }
             ]
           }
         ]
       },
       {
-        "id": "adult_short_hight_bun_sandy",
-        "name": "Peinado corto con Rodete",
-        "renderLayer": "hairstyle",
+        "id": "beards",
+        "name": "Barba",
+        "renderLayer": "beard",
         "zIndex": 6,
-        "options": 
-        [
-          {
-            "id": "adult_short_hight_bun_sandy", 
-            "name": "Sandy", 
-            "image": "/assets/previews/hairstyle/adult_short_hight_bun_sandy.png", 
-            "file": "/assets/character/hairstyle/adult_short_hight_bun_sandy.png" 
-          },
-          {
-            "id": "adult_short_hight_bun_black", 
-            "name": "Negro", 
-            "image": "/assets/previews/hairstyle/adult_short_hight_bun_black.png", 
-            "file": "/assets/character/hairstyle/adult_short_hight_bun_black.png" 
-          }          
-        ] 
-      },    
-      {
-        "id": "adult_wavy_hairstyle",
-        "name": "Peinado Ondulado",
-        "renderLayer": "hairstyle",
-        "zIndex": 6,
-        "options": 
-        [
-          {
-            "id": "adult_wavy_dark_brown", 
-            "name": "Marron Oscuro", 
-            "image": "/assets/previews/hairstyle/adult_wavy_dark_brown.png", 
-            "file": "/assets/character/hairstyle/adult_wavy_dark_brown.png" 
-          },
-          {
-            "id": "adult_wavy_dark_blonde", 
-            "name": "Rubio", 
-            "image": "/assets/previews/hairstyle/adult_wavy_blonde.png", 
-            "file": "/assets/character/hairstyle/adult_wavy_blonde.png" 
-          },
-          {
-            "id": "adult_wavy_balayage_blonde", 
-            "name": "Balayage Rubio", 
-            "image": "/assets/previews/hairstyle/adult_wavy_balayage_blonde.png", 
-            "file": "/assets/character/hairstyle/adult_wavy_balayage_blonde.png" 
-          }          
-        ]        
-      },      
-      {
-        "id": "adult_short_plain_hairstyle",
-        "name": "Peinado corto plano",
-        "renderLayer": "hairstyle",       
-        "zIndex": 6,
-        "options": 
-        [
-          {
-            "id": "adult_wavy_dark_brown", 
-            "name": "Rojizo", 
-            "image": "/assets/previews/hairstyle/adult_short_plain_carrot.png", 
-            "file": "/assets/character/hairstyle/adult_short_plain_carrot.png" 
-          }                    
-        ]        
-      },
-      {
-        "id": "adult_bangs_bun_hairstyle",
-        "name": "Peinado corto con rodete y flequillo",
-        "renderLayer": "hairstyle",
-        "zIndex": 6,
-        "options": 
+        "options":
         [
           {
             "id": "blonde", 
-            "name": "Rubio", 
-            "image": "/assets/previews/hairstyle/adult_bangs_bun_blonde.png", 
-            "file": "/assets/character/hairstyle/adult_bangs_bun_blonde.png" 
+            "name": "Rubia", 
+            "image": "/assets/previews/beards/adult_male_basic_beard_blonde.png", 
+            "file": "/assets/character/beards/adult_male_basic_beard_blonde.png" 
           },
           {
-            "id": "light_brown", 
-            "name": "Marron Claro", 
-            "image": "/assets/previews/hairstyle/adult_bangs_bun_light_brown.png", 
-            "file": "/assets/character/hairstyle/adult_bangs_bun_light_brown.png" 
-          }
-        ]     
-      },
-      {
-        "id": "adult_short_hight_bun",
-        "name": "Peinado corto con Rodete",
-        "renderLayer": "hairstyle",
-        "zIndex": 6,
-        "options": 
-        [
-          {
-            "id": "adult_short_hight_bun_black", 
-            "name": "Negro", 
-            "image": "/assets/previews/hairstyle/adult_short_hight_bun_black.png", 
-            "file": "/assets/character/hairstyle/adult_short_hight_bun_black.png" 
-          }          
-        ]        
-      },
-      {
-        "id": "adult_male_quiff",
-        "name": "Peinado Tupé",
-        "renderLayer": "hairstyle",
-        "zIndex": 6,
-        "options": 
-        [
-          {
-            "id": "adult_male_quiff_silver",
-            "name": "Plateado",
-            "image": "/assets/previews/hairstyle/adult_male_quiff_silver.png",
-            "file": "/assets/character/hairstyle/adult_male_quiff_silver.png"
-          }
-        ]
-      },      
-      {
-        "id": "adult_plain",
-        "name": "Peinado Plano",
-        "renderLayer": "hairstyle",
-        "zIndex": 6,
-        "options": 
-        [
-          {
-            "id": "adult_plain_black",
-            "name": "Negro",
-            "image": "/assets/previews/hairstyle/adult_plain_black.png",
-            "file": "/assets/character/hairstyle/adult_plain_black.png"
-          }
-        ]
-      },
-      {
-        "id": "adult_flat_top",
-        "name": "Peinado Militar plano",
-        "renderLayer": "hairstyle",
-        "zIndex": 6,
-        "options": 
-        [
-          {
-            "id": "plain_top_straight_black",
-            "name": "Negro",
-            "image": "/assets/previews/hairstyle/adult_flat_top_straight_black.png",
-            "file": "/assets/character/hairstyle/adult_flat_top_straight_black.png"
-          },
-          {
-            "id": "plain_top_straight_blonde",
-            "name": "Rubio",
-            "image": "/assets/previews/hairstyle/adult_flat_top_straight_blonde.png",
-            "file": "/assets/character/hairstyle/adult_flat_top_straight_blonde.png"          
+            "id": "gray", 
+            "name": "Gris", 
+            "image": "/assets/previews/beards/adult_male_basic_beard_gray.png", 
+            "file": "/assets/character/beards/adult_male_basic_beard_gray.png" 
           }
         ]
       },
@@ -1016,6 +1101,12 @@
             "file": "/assets/character/bottom/pants/adult_male_pants_pink.png"
           },
           {
+            "id": "male_pants_sky",
+            "name": "Celeste",
+            "image": "/assets/previews/bottom/pants/adult_male_pants_sky.png",
+            "file": "/assets/character/bottom/pants/adult_male_pants_sky.png"
+          },
+          {
             "id": "male_pants_green",
             "name": "Verdes",
             "image": "/assets/previews/bottom/pants/adult_male_pants_green.png",
@@ -1100,7 +1191,7 @@
             "image": "/assets/previews/bottom/shorts/adult_male_shorts_leather.png",
             "file": "/assets/character/bottom/shorts/adult_male_shorts_leather.png"
           },
-                    {
+          {
             "id": "male_shorts_gray",
             "name": "Grises",
             "image": "/assets/previews/bottom/shorts/adult_male_shorts_gray.png",
@@ -1155,6 +1246,12 @@
             "name": "Zapatos Celestes",
             "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_sky.png",
             "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_sky.png"
+          },
+          {
+            "id": "Blue_shoes",
+            "name": "Zapatos Azules",
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_blue.png",
+            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_blue.png"
           },
           { 
             "id": "Green_shoes", 
