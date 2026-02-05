@@ -1018,7 +1018,7 @@
         ]
       },
       {
-        "id": "eye_closed",
+        "id": "closed_eyes",
         "name": "Ojos cerrados",
         "renderLayer": "eyes", 
         "zIndex": 6,
@@ -1028,6 +1028,12 @@
             "name": "Trigueños Cerrados", 
             "image": "/assets/previews/eyes/adult_closed_amber.png", 
             "file": "/assets/character/eyes/adult_closed_amber.png" 
+          },
+          { 
+            "id": "closed_taupe", 
+            "name": "Morenos Cerrados", 
+            "image": "/assets/previews/eyes/adult_closed_taupe.png", 
+            "file": "/assets/character/eyes/adult_closed_taupe.png" 
           },
           { 
             "id": "closed_black", 
@@ -1358,7 +1364,14 @@
             "name": "Hacha de choque", 
             "image": "/assets/previews/items/adult_female_smash_axe.png", 
             "file": "/assets/character/items/adult_female_smash_axe.png" 
+          },
+          { 
+            "id": "Smash", 
+            "name": "Hacha de choque", 
+            "image": "/assets/previews/items/adult_female_smash_axe.png", 
+            "file": "/assets/character/items/adult_male_smash_axe.png" 
           }
+
         ]
       }
     ]
@@ -1374,8 +1387,8 @@
         "zIndex": 20,
         "options": [
           { 
-            "id": "CardBoard", 
-            "name": "Caja de Carton", 
+            "id": "sleep_sited", 
+            "name": "Sentado Durmiendo", 
             "image": "/assets/previews/indicators/adult_sleep_sited.png", 
             "file": "/assets/character/indicators/adult_sleep_sited.png" 
           }

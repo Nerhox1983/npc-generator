@@ -53,6 +53,8 @@ export class AnimationPreviewComponent implements OnChanges {
       this.animationFrames = 2;
     } else if (movement === 'walk' || movement === 'carry') {
       this.animationFrames = 9;
+    } else if (movement === 'slash') {
+      this.animationFrames = 6;
     } else {
       this.animationFrames = 1;
     }
@@ -111,7 +113,7 @@ export class AnimationPreviewComponent implements OnChanges {
     
     // 1. Limpiamos cualquier carpeta de movimiento previa
     // 2. Inyectamos la carpeta del movimiento actual
-    const cleanPath = path.replace(/\/(idle|walk|run|sleep|carry|sleep)\//gi, '/')
+    const cleanPath = path.replace(/\/(idle|walk|run|sleep|carry|sleep|slash)\//gi, '/')
                           .replace('/assets/character', `/assets/character/${movement}`);
     
     return `${this.baseAssetUrl}${cleanPath}`;

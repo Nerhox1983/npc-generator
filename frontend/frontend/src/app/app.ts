@@ -17,7 +17,7 @@ import { AnimationPreviewComponent } from './animation-preview.component';
 export class AppComponent implements OnInit {
   public categoryTree: CategoryNode[] = [];
   public characterState: { [layer: string]: { option: Option, zIndex: number } } = {};
-  public movementTypes: string[] = ['Idle', 'Walk', 'Run', 'Sleep', 'Carry'];
+  public movementTypes: string[] = ['Idle', 'Walk', 'Run', 'Sleep', 'Carry', 'Slash'];
   public selectedMovementType: string = 'Idle';
   public baseAssetUrl = 'http://localhost:3000';
   private indexedOptions: Map<string, { node: CategoryNode, option: Option }> = new Map();
@@ -69,7 +69,7 @@ export class AppComponent implements OnInit {
     const movement = (this.selectedMovementType || 'Idle').toLowerCase();
     
     // Limpieza de ruta e inyección de movimiento
-    const finalPath = path.replace(/\/(idle|walk|run|sleep|carry)\//gi, '/')
+    const finalPath = path.replace(/\/(idle|walk|run|sleep|carry|slash)\//gi, '/')
                           .replace('/assets/character', `/assets/character/${movement}`);
     
     return `${this.baseAssetUrl}${finalPath}`;
@@ -120,8 +120,14 @@ export class AppComponent implements OnInit {
     if (!ctx) return;
 
     const movement = this.selectedMovementType.toLowerCase();
-    const isLarge = ['walk', 'carry'].includes(movement);
-    canvas.width = isLarge ? 576 : 128;
+    
+    if (['walk', 'carry'].includes(movement)) {
+      canvas.width = 576; // 9 frames * 64
+    } else if (movement === 'slash') {
+      canvas.width = 384; // 6 frames * 64
+    } else {
+      canvas.width = 128; // Default (Idle/Sleep)
+    }
     canvas.height = 256;
 
     for (const layer of this.selectedLayers) {
