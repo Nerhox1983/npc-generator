@@ -33,11 +33,14 @@ export class TreeNodeComponent {
     const dependency = this.node.dependsOn;
     // Si el nodo no tiene dependencias, siempre es visible.
     if (!dependency) {
+      console.log(`[TreeNodeComponent] Node "${this.node.name}" (ID: ${this.node.id}) has no dependency, isVisible: true`);
       return true;
     }
 
     // Si tiene una dependencia, comprobamos si se cumple.
     const selectedLayerOption = this.characterState[dependency.layer];
-    return selectedLayerOption && selectedLayerOption.option.id.startsWith(dependency.optionIdPrefix);
+    const isDependencyMet = selectedLayerOption && selectedLayerOption.option.id.startsWith(dependency.optionIdPrefix);
+    console.log(`[TreeNodeComponent] Node "${this.node.name}" (ID: ${this.node.id}) depends on layer: "${dependency.layer}", prefix: "${dependency.optionIdPrefix}". Current selected in layer "${dependency.layer}": ${selectedLayerOption?.option?.id || 'none'}. isVisible: ${isDependencyMet}`);
+    return isDependencyMet;
   }
 }

@@ -316,7 +316,6 @@
           }
         ]      
       },
-
       {
         "id": "longsleeve_tshirt",
         "name": "Camisas Manga Larga",
@@ -359,7 +358,21 @@
           }
         ]      
       },
-
+      {
+        "id": "female_longsleeve_tshirt",
+        "name": "Camisas Manga Larga Femenina",
+        "renderLayer": "scoop",
+        "zIndex": 2,
+        "options": 
+        [          
+          {
+            "id": "shortsleeve_scoop_white",
+            "name": "Manga corta cuello en U Blanca con estampado de flores",
+            "image": "/assets/previews/top/tshirts/adult_female_longsleeve_peplum_with_sash_white.png",
+            "file": "/assets/character/top/tshirts/adult_female_longsleeve_peplum_with_sash_white.png"     
+          }
+        ]      
+      },
       {
         "id": "traditional_hats",
         "name": "Sombreros tradicionales",
@@ -528,6 +541,26 @@
             "name": "Delantal Blanco",
             "image": "/assets/previews/torso/traditional/female_adult_apron_white.png",
             "file": "/assets/character/torso/traditional/female_adult_apron_white.png"            
+            }
+        ],
+        "dependsOn": 
+        { 
+          "layer": "body", 
+          "optionIdPrefix": "female" 
+        }
+      },
+      {
+        "id": "female_cavedress",
+        "name": "Vestidos cavernicolas femeninos",
+        "renderLayer": "apron", 
+        "zIndex": 4,
+        "options": 
+        [
+          {
+            "id": "female_caveAge_brown",
+            "name": "Vestido de piel Marron",
+            "image": "/assets/previews/torso/stoneAge/adult_female_loincloth_brown.png",
+            "file": "/assets/character/torso/stoneAge/adult_female_loincloth_brown.png"            
             }
         ],
         "dependsOn": 
