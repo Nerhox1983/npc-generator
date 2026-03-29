@@ -3,142 +3,129 @@
     "id": "body_and_torso",
     "name": "Cuerpo y Torso",
     "children": [
-      { 
+      {
         "id": "base_body_male",
         "name": "Torsos Masculinos",
         "renderLayer": "body",
         "zIndex": 0,
-        "options": 
-        [
-          { 
-            "id": "male_body_light", 
-            "name": "Masculino claro", 
+        "options": [
+          {
+            "id": "male_body_light",
+            "name": "Masculino claro",
             "image": "/assets/previews/body/male_body_light.png",
-            "file": "/assets/character/body/male_body_light.png", 
-            "syncWith": 
-            { 
-              "layer": "head", 
-              "optionId": "male_adult_light" 
-            } 
+            "file": "/assets/character/body/male_body_light.png",
+            "syncWith": {
+              "layer": "head",
+              "optionId": "male_adult_light"
+            }
           },
-          { 
-            "id": "male_body_amber", 
-            "name": "Masculino Trigueño", 
+          {
+            "id": "male_body_amber",
+            "name": "Masculino Trigueño",
             "image": "/assets/previews/body/male_body_amber.png",
-            "file": "/assets/character/body/male_body_amber.png", 
-            "syncWith": 
-            { 
-              "layer": "head", 
-              "optionId": "male_adult_amber" 
-            } 
+            "file": "/assets/character/body/male_body_amber.png",
+            "syncWith": {
+              "layer": "head",
+              "optionId": "male_adult_amber"
+            }
           },
-          { 
-            "id": "male_body_olive", 
-            "name": "Masculino Moreno Claro", 
+          {
+            "id": "male_body_olive",
+            "name": "Masculino Moreno Claro",
             "image": "/assets/previews/body/male_body_olive.png",
-            "file": "/assets/character/walk/body/male_body_olive.png", 
-            "syncWith": 
-            { 
-              "layer": "head", 
-              "optionId": "male_adult_olive" 
-            } 
+            "file": "/assets/character/walk/body/male_body_olive.png",
+            "syncWith": {
+              "layer": "head",
+              "optionId": "male_adult_olive"
+            }
           },
-          { 
-            "id": "male_body_taupe", 
-            "name": "Masculino Moreno", 
+          {
+            "id": "male_body_taupe",
+            "name": "Masculino Moreno",
             "image": "/assets/previews/body/male_body_taupe.png",
-            "file": "/assets/character/walk/body/male_body_taupe.png", 
-            "syncWith": 
-            { 
-              "layer": "head", 
-              "optionId": "male_adult_taupe" 
-            } 
+            "file": "/assets/character/walk/body/male_body_taupe.png",
+            "syncWith": {
+              "layer": "head",
+              "optionId": "male_adult_taupe"
+            }
           },
-          { 
-            "id": "male_body_bronze", 
-            "name": "Masculino Bronceado", 
+          {
+            "id": "male_body_bronze",
+            "name": "Masculino Bronceado",
             "image": "/assets/previews/body/male_body_bronze.png",
-            "file": "/assets/character/body/male_body_bronze.png", 
-            "syncWith": 
-            { 
-              "layer": "head", 
-              "optionId": "male_adult_bronze" 
-            } 
+            "file": "/assets/character/body/male_body_bronze.png",
+            "syncWith": {
+              "layer": "head",
+              "optionId": "male_adult_bronze"
+            }
           },
-          { 
-            "id": "male_body_black", 
-            "name": "Masculino Negro", 
+          {
+            "id": "male_body_black",
+            "name": "Masculino Negro",
             "image": "/assets/previews/body/male_body_black.png",
-            "file": "/assets/character/body/male_body_black.png", 
-            "syncWith": 
-            { 
-              "layer": "head", 
-              "optionId": "male_adult_black" 
-            } 
+            "file": "/assets/character/body/male_body_black.png",
+            "syncWith": {
+              "layer": "head",
+              "optionId": "male_adult_black"
+            }
           }
         ]
       },
-      { 
+      {
         "id": "base_body_female",
         "name": "Torsos Femeninos",
         "renderLayer": "body",
         "zIndex": 0,
-        "options": 
-        [
-          { 
-            "id": "female_body_light", 
-            "name": "Femenino claro", 
-            "image": "/assets/previews/body/female_body_light.png", 
-            "file": "/assets/character/body/female_body_light.png", 
-            "syncWith": 
-            { 
-              "layer": "head", 
-              "optionId": "female_adult_light" 
-            } 
+        "options": [
+          {
+            "id": "female_body_light",
+            "name": "Femenino claro",
+            "image": "/assets/previews/body/female_body_light.png",
+            "file": "/assets/character/body/female_body_light.png",
+            "syncWith": {
+              "layer": "head",
+              "optionId": "female_adult_light"
+            }
           },
-          { 
-            "id": "female_body_amber", 
-            "name": "Femenino Trigueño", 
-            "image": "/assets/previews/body/female_body_amber.png", 
-            "file": "/assets/character/body/female_body_amber.png", 
-            "syncWith": 
-            { 
-              "layer": "head", 
-              "optionId": "female_adult_amber" 
-            } 
+          {
+            "id": "female_body_amber",
+            "name": "Femenino Trigueño",
+            "image": "/assets/previews/body/female_body_amber.png",
+            "file": "/assets/character/body/female_body_amber.png",
+            "syncWith": {
+              "layer": "head",
+              "optionId": "female_adult_amber"
+            }
           },
-          { 
-            "id": "female_body_olive", 
-            "name": "Femenino Moreno Claro", 
-            "image": "/assets/previews/body/female_body_olive.png", 
-            "file": "/assets/character/body/female_body_olive.png", 
-            "syncWith": 
-            { 
-              "layer": "head", 
-              "optionId": "female_adult_olive" 
-            } 
+          {
+            "id": "female_body_olive",
+            "name": "Femenino Moreno Claro",
+            "image": "/assets/previews/body/female_body_olive.png",
+            "file": "/assets/character/body/female_body_olive.png",
+            "syncWith": {
+              "layer": "head",
+              "optionId": "female_adult_olive"
+            }
           },
-          { 
-            "id": "female_body_Taupe", 
-            "name": "Femenino Moreno", 
-            "image": "/assets/previews/body/female_body_taupe.png", 
-            "file": "/assets/character/body/female_body_taupe.png", 
-            "syncWith": 
-            { 
-              "layer": "head", 
-              "optionId": "female_adult_taupe" 
-            } 
+          {
+            "id": "female_body_Taupe",
+            "name": "Femenino Moreno",
+            "image": "/assets/previews/body/female_body_taupe.png",
+            "file": "/assets/character/body/female_body_taupe.png",
+            "syncWith": {
+              "layer": "head",
+              "optionId": "female_adult_taupe"
+            }
           },
-          { 
-            "id": "female_body_black", 
-            "name": "Femenino Negro", 
-            "image": "/assets/previews/body/female_body_black.png", 
-            "file": "/assets/character/body/female_body_black.png", 
-            "syncWith": 
-            { 
-              "layer": "head", 
-              "optionId": "female_adult_black" 
-            } 
+          {
+            "id": "female_body_black",
+            "name": "Femenino Negro",
+            "image": "/assets/previews/body/female_body_black.png",
+            "file": "/assets/character/body/female_body_black.png",
+            "syncWith": {
+              "layer": "head",
+              "optionId": "female_adult_black"
+            }
           }
         ]
       },
@@ -174,7 +161,7 @@
         "id": "female_jackets",
         "name": "Chaquetas femeninas",
         "renderLayer": "jacket",
-        "zIndex": 3,
+        "zIndex": 4,
         "options": [
           {
             "id": "female_jacket_blue",
@@ -188,63 +175,62 @@
         "id": "male_jackets",
         "name": "Chaquetas Masculinas",
         "renderLayer": "jacket",
-        "zIndex": 3,
-        "options": 
-        [
+        "zIndex": 4,
+        "options": [
           {
             "id": "male_jacket_leather_black",
             "name": "Negra",
             "image": "/assets/previews/top/jackets/adult_male_jacket_leather_black.png",
             "file": "/assets/character/walk/top/jackets/adult_male_jacket_leather_black.png"
-          }                    
+          }
         ]
       },
       {
         "id": "male_coats",
         "name": "Abrigos Masculinos",
         "renderLayer": "coat",
-        "zIndex": 3,
-        "options": 
-        [
+        "zIndex": 4,
+        "options": [
           {
             "id": "male_collared_coat_white",
             "name": "Blanca",
             "image": "/assets/previews/top/coats/adult_male_collared_coat_white.png",
             "file": "/assets/character/walk/top/coats/adult_male_collared_coat_white.png"
-          }                    
+          }
         ]
       },
       {
         "id": "male_polos",
         "name": "Polos Masculinos",
-        "renderLayer": "shirt", 
-        "zIndex": 2,
-        "dependsOn": { "layer": "body", "optionIdPrefix": "male" },
-        "children": 
-        [
+        "renderLayer": "shirt",
+        "zIndex": 3,
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "male"
+        },
+        "children": [
           {
             "id": "male_short_sleeve",
             "name": "Manga Corta",
             "renderLayer": "shirt",
-            "zIndex": 2,
-            "options": 
-            [
-              { 
-                "id": "blue", 
-                "name": "Manga corta azul", 
-                "image": "/assets/previews/top/polos/adult_male_shortsleeve_blue.png", 
+            "zIndex": 3,
+            "options": [
+              {
+                "id": "blue",
+                "name": "Manga corta azul",
+                "image": "/assets/previews/top/polos/adult_male_shortsleeve_blue.png",
                 "file": "/assets/character/top/polos/adult_male_polo_blue.png"
               },
-              { 
-                "id": "yellow", 
-                "name": "Manga corta amarilla", 
-                "image": "/assets/previews/top/polos/adult_male_shortsleeve_yellow.png", 
+              {
+                "id": "yellow",
+                "name": "Manga corta amarilla",
+                "image": "/assets/previews/top/polos/adult_male_shortsleeve_yellow.png",
                 "file": "/assets/character/top/polos/adult_male_shortsleeve_yellow.png"
               },
-              { 
-                "id": "slate", 
-                "name": "Manga corta cuello Gris Pizarra", 
-                "image": "/assets/previews/top/polos/adult_male_shortsleeve_slate.png", 
+              {
+                "id": "slate",
+                "name": "Manga corta cuello Gris Pizarra",
+                "image": "/assets/previews/top/polos/adult_male_shortsleeve_slate.png",
                 "file": "/assets/character/top/polos/adult_male_shortsleeve_slate.png"
               }
             ]
@@ -253,28 +239,27 @@
             "id": "longsleeve_polos",
             "name": "Manga Larga",
             "renderLayer": "shirt",
-            "zIndex": 2,
-            "options": 
-            [
+            "zIndex": 3,
+            "options": [
               {
                 "id": "longsleeve_polo_white",
                 "name": "Manga larga blanco",
                 "image": "/assets/previews/top/polos/adult_male_longsleeve_white.png",
                 "file": "/assets/character/top/polos/adult_male_longsleeve_white.png"
               }
-            ]      
-          } 
-        ]          
+            ]
+          }
+        ]
       },
       {
         "id": "everyday-work_shirts_male",
         "name": "Camisas de trabajo",
         "renderLayer": "shirt",
-        "zIndex": 2,
+        "zIndex": 3,
         "options": [
-          { 
-            "id": "shirt_everyday-work", 
-            "name": "Manga larga beige", 
+          {
+            "id": "shirt_everyday-work",
+            "name": "Manga larga beige",
             "image": "/assets/previews/top/shirts/adult_male_everyday-work_beige.png",
             "file": "/assets/character/top/shirts/adult_male_everyday-work_beige.png"
           }
@@ -284,24 +269,22 @@
         "id": "longsleeve",
         "name": "Mangas Largas",
         "renderLayer": "shirt",
-        "zIndex": 2,
-        "options": 
-        [          
+        "zIndex": 3,
+        "options": [
           {
             "id": "longsleeve_black",
             "name": "Manga larga Negra",
             "image": "/assets/previews/top/longsleeve/adult_male_longsleeve_black.png",
             "file": "/assets/character/top/longsleeve/adult_male_longsleeve_black.png"
           }
-        ]      
-      },      
+        ]
+      },
       {
         "id": "longsleeve_shirts",
         "name": "Camisetas Manga Larga",
         "renderLayer": "shirt",
-        "zIndex": 2,
-        "options": 
-        [          
+        "zIndex": 3,
+        "options": [
           {
             "id": "longsleeve_shirt_cobalt_navy",
             "name": "Manga larga con cuadricula Cobalto y Marino",
@@ -312,95 +295,90 @@
             "id": "adult_male_longsleeve_scoop_sky",
             "name": "Manga larga con cuello en U celeste",
             "image": "/assets/previews/top/shirts/adult_male_longsleeve_scoop_sky.png",
-            "file": "/assets/character/top/shirts/adult_male_longsleeve_scoop_sky.png"            
+            "file": "/assets/character/top/shirts/adult_male_longsleeve_scoop_sky.png"
           }
-        ]      
+        ]
       },
       {
         "id": "longsleeve_tshirt",
         "name": "Camisas Manga Larga",
         "renderLayer": "shirt",
-        "zIndex": 2,
-        "options": 
-        [          
+        "zIndex": 3,
+        "options": [
           {
             "id": "longsleeve_tshirt_cobalt_navy",
             "name": "Manga larga con cuadricula Cobalto y Marino",
             "image": "/assets/previews/top/tshirts/adult_male_longsleeve_gingham_cobalt_navy.png",
-            "file": "/assets/character/top/tshirts/adult_male_longsleeve_gingham_cobalt_navy.png"     
+            "file": "/assets/character/top/tshirts/adult_male_longsleeve_gingham_cobalt_navy.png"
           }
-        ]      
+        ]
       },
       {
         "id": "female_shortsleeve_tshirt",
         "name": "Camisas Manga Corta Femenina",
         "renderLayer": "vneck",
-        "zIndex": 2,
-        "options": 
-        [          
+        "zIndex": 3,
+        "options": [
           {
             "id": "shortsleeve_vneck_white",
             "name": "Manga corta cuello en V Blanca",
             "image": "/assets/previews/top/tshirts/adult_female_shortsleeve_vneck_white.png",
-            "file": "/assets/character/top/tshirts/adult_female_shortsleeve_vneck_white.png"     
+            "file": "/assets/character/top/tshirts/adult_female_shortsleeve_vneck_white.png"
           },
           {
             "id": "shortsleeve_vneck_slate",
             "name": "Manga corta cuello en V Gris Pizarra",
             "image": "/assets/previews/top/tshirts/adult_female_shortsleeve_vneck_slate.png",
-            "file": "/assets/character/top/tshirts/adult_female_shortsleeve_vneck_slate.png"     
+            "file": "/assets/character/top/tshirts/adult_female_shortsleeve_vneck_slate.png"
           },
           {
             "id": "shortsleeve_vneck_yellow",
             "name": "Manga corta cuello en V Amarilla",
             "image": "/assets/previews/top/tshirts/adult_female_shortsleeve_vneck_yellow.png",
-            "file": "/assets/character/top/tshirts/adult_female_shortsleeve_vneck_yellow.png"     
+            "file": "/assets/character/top/tshirts/adult_female_shortsleeve_vneck_yellow.png"
           }
-        ]      
+        ]
       },
       {
         "id": "female_longsleeve_tshirt",
         "name": "Camisas Manga Larga Femenina",
         "renderLayer": "scoop",
-        "zIndex": 2,
-        "options": 
-        [          
+        "zIndex": 3,
+        "options": [
           {
             "id": "shortsleeve_scoop_white",
             "name": "Manga corta cuello en U Blanca con estampado de flores",
             "image": "/assets/previews/top/tshirts/adult_female_longsleeve_peplum_with_sash_white.png",
-            "file": "/assets/character/top/tshirts/adult_female_longsleeve_peplum_with_sash_white.png"     
+            "file": "/assets/character/top/tshirts/adult_female_longsleeve_peplum_with_sash_white.png"
           }
-        ]      
+        ]
       },
       {
         "id": "traditional_hats",
         "name": "Sombreros tradicionales",
-        "renderLayer": "colombian hats", 
+        "renderLayer": "colombian hats",
         "zIndex": 5,
-        "options":
-        [
+        "options": [
           {
             "id": "adult_wide-brimmed_hat",
             "name": "Aguadeño Beige",
             "image": "/assets/previews/top/traditional/adult_wide-brimmed_hat_beige.png",
             "file": "/assets/character/top/traditional/adult_wide-brimmed_hat_beige.png"
-          }            
+          }
         ]
       },
       {
         "id": "traditional_ponchos",
         "name": "Ponchos",
-        "renderLayer": "poncho", 
-        "zIndex": 3,
-        "options":
-        [
+        "renderLayer": "poncho",
+        "zIndex": 4,
+        "options": [
           {
             "id": "traditional_poncho",
             "name": "Lila",
             "image": "/assets/previews/top/traditional/adult_poncho_lila.png",
             "file": "/assets/character/top/traditional/adult_poncho_lila.png"
-          }            
+          }
         ]
       },
       {
@@ -409,46 +387,63 @@
         "renderLayer": "top",
         "zIndex": 1,
         "options": [
-          { "id": "top_bra_pink", "name": "Rosado", "image": "/assets/previews/top/sports/female_adult_bra_pink.png", 
-          "file": "/assets/character/top/sports/female_adult_bra_pink.png" },
-          { "id": "top_bra_red", "name": "Rojo", "image": "/assets/previews/top/sports/female_adult_bra_red.png", 
-          "file": "/assets/character/top/sports/female_adult_bra_red.png" },
-          { "id": "top_bra_white", "name": "Blanco", "image": "/assets/previews/top/sports/female_adult_bra_white.png", 
-          "file": "/assets/character/top/sports/female_adult_bra_white.png" }          
+          {
+            "id": "top_bra_pink",
+            "name": "Rosado",
+            "image": "/assets/previews/top/sports/female_adult_bra_pink.png",
+            "file": "/assets/character/top/sports/female_adult_bra_pink.png"
+          },
+          {
+            "id": "top_bra_red",
+            "name": "Rojo",
+            "image": "/assets/previews/top/sports/female_adult_bra_red.png",
+            "file": "/assets/character/top/sports/female_adult_bra_red.png"
+          },
+          {
+            "id": "top_bra_white",
+            "name": "Blanco",
+            "image": "/assets/previews/top/sports/female_adult_bra_white.png",
+            "file": "/assets/character/top/sports/female_adult_bra_white.png"
+          }
         ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
-      },      
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
+        }
+      },
       {
         "id": "female_shirts",
         "name": "Polos femeninos",
         "renderLayer": "shirt",
-        "zIndex": 2,
-        "options": 
-        [
-          { 
-            "id": "shortsleeve_white", 
-            "name": "Blanco", 
-            "image": "/assets/previews/top/polos/adult_female_shortsleeve_white.png", 
-            "file": "/assets/character/top/polos/adult_female_shortsleeve_white.png" 
+        "zIndex": 3,
+        "options": [
+          {
+            "id": "shortsleeve_white",
+            "name": "Blanco",
+            "image": "/assets/previews/top/polos/adult_female_shortsleeve_white.png",
+            "file": "/assets/character/top/polos/adult_female_shortsleeve_white.png"
           },
           {
-            "id": "shortsleeve_blue", 
-            "name": "Azul", 
-            "image": "/assets/previews/top/polos/adult_female_shortsleeve_blue.png", 
-            "file": "/assets/character/top/polos/adult_female_shortsleeve_blue.png" 
-          }                   
+            "id": "shortsleeve_blue",
+            "name": "Azul",
+            "image": "/assets/previews/top/polos/adult_female_shortsleeve_blue.png",
+            "file": "/assets/character/top/polos/adult_female_shortsleeve_blue.png"
+          }
         ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
+        }
       },
       {
         "id": "everyday-work_shirts_female",
         "name": "Camisas de trabajo",
         "renderLayer": "shirt",
-        "zIndex": 2,
+        "zIndex": 3,
         "options": [
-          { 
-            "id": "shirt_everyday-work", 
-            "name": "Manga larga beige", 
+          {
+            "id": "shirt_everyday-work",
+            "name": "Manga larga beige",
             "image": "/assets/previews/top/shirts/adult_female_everyday-work_beige.png",
             "file": "/assets/character/top/shirts/adult_female_everyday-work_beige.png"
           }
@@ -458,280 +453,290 @@
         "id": "traditonal-blouses",
         "name": "Blusas tradicionales",
         "renderLayer": "shirt",
-        "zIndex": 2,
+        "zIndex": 3,
         "options": [
-          { 
-            "id": "blouse-white", 
-            "name": "Blusa Tradicional Blanca con bordados turquesa, rosado y morado", 
+          {
+            "id": "blouse-white",
+            "name": "Blusa Tradicional Blanca con bordados turquesa, rosado y morado",
             "image": "/assets/previews/top/traditional/adult_female_white_blouse_turquoise_pink_purple.png",
             "file": "/assets/character/top/traditional/adult_female_white_blouse_turquoise_pink_purple.png"
           },
           {
-            "id": "blouse-yellow", 
-            "name": "Blusa Tradicional Amarilla con bordados azul y rojo", 
+            "id": "blouse-yellow",
+            "name": "Blusa Tradicional Amarilla con bordados azul y rojo",
             "image": "/assets/previews/top/traditional/adult_female_yellow_blouse_blue_red.png",
             "file": "/assets/character/top/traditional/adult_female_yellow_blouse_blue_red.png"
-          }          
+          }
         ]
       },
       {
         "id": "female_bottoms",
         "name": "Bikinis",
-        "renderLayer": "bottom", 
+        "renderLayer": "bottom",
         "zIndex": 1,
         "options": [
-          { "id": "bottom_bikini_pink", "name": "Rosado", "image": "/assets/previews/bottom/sports/female_adult_bikini_pink.png", 
-          "file": "/assets/character/bottom/sports/female_adult_bikini_pink.png" },
-          { "id": "bottom_bikini_red", "name": "Rojo", "image": "/assets/previews/bottom/sports/female_adult_bikini_red.png", 
-          "file": "/assets/character/bottom/sports/female_adult_bikini_red.png" },
-          { "id": "bottom_bikini_white", "name": "Blanco", "image": "/assets/previews/bottom/sports/female_adult_bikini_white.png", 
-          "file": "/assets/character/bottom/sports/female_adult_bikini_white.png" }
-          
+          {
+            "id": "bottom_bikini_pink",
+            "name": "Rosado",
+            "image": "/assets/previews/bottom/sports/female_adult_bikini_pink.png",
+            "file": "/assets/character/bottom/sports/female_adult_bikini_pink.png"
+          },
+          {
+            "id": "bottom_bikini_red",
+            "name": "Rojo",
+            "image": "/assets/previews/bottom/sports/female_adult_bikini_red.png",
+            "file": "/assets/character/bottom/sports/female_adult_bikini_red.png"
+          },
+          {
+            "id": "bottom_bikini_white",
+            "name": "Blanco",
+            "image": "/assets/previews/bottom/sports/female_adult_bikini_white.png",
+            "file": "/assets/character/bottom/sports/female_adult_bikini_white.png"
+          }
         ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
+        }
       },
       {
         "id": "female_torso",
         "name": "Bañador de una pieza femenino",
-        "renderLayer": "torso", 
+        "renderLayer": "torso",
         "zIndex": 1,
         "options": [
-          { 
-            "id": "bottom_bikini", 
-            "name": "Bañador de una pieza blanco", 
-            "image": "/assets/previews/torso/sports/female_adult_onepieceswimsuit_white.png", 
-            "file": "/assets/character/torso/sports/female_adult_onepieceswimsuit_white.png" 
-          }                    
+          {
+            "id": "bottom_bikini",
+            "name": "Bañador de una pieza blanco",
+            "image": "/assets/previews/torso/sports/female_adult_onepieceswimsuit_white.png",
+            "file": "/assets/character/torso/sports/female_adult_onepieceswimsuit_white.png"
+          }
         ],
-        "dependsOn": 
-        { 
-          "layer": "body", 
-          "optionIdPrefix": "female" 
-        }        
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
+        }
       },
       {
         "id": "female_dresses",
         "name": "Vestidos una pieza femenino",
-        "renderLayer": "torso", 
-        "zIndex": 2,
-        "options": 
-        [
-          { 
-            "id": "female_dress_red_dotted", 
-            "name": "Vestido rojo con puntos", 
-            "image": "/assets/previews/torso/traditional/female_adult_dress_red_dotted.png", 
+        "renderLayer": "torso",
+        "zIndex": 3,
+        "options": [
+          {
+            "id": "female_dress_red_dotted",
+            "name": "Vestido rojo con puntos",
+            "image": "/assets/previews/torso/traditional/female_adult_dress_red_dotted.png",
             "file": "/assets/character/torso/traditional/female_adult_dress_red_dotted.png"
-          }                    
+          }
         ],
-        "dependsOn": 
-        { 
-          "layer": "body", 
-          "optionIdPrefix": "female" 
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
         }
       },
       {
         "id": "female_aprons",
         "name": "Delantales femeninos",
-        "renderLayer": "apron", 
-        "zIndex": 4,
-        "options": 
-        [
+        "renderLayer": "apron",
+        "zIndex": 5,
+        "options": [
           {
             "id": "female_apron_white",
             "name": "Delantal Blanco",
             "image": "/assets/previews/torso/traditional/female_adult_apron_white.png",
-            "file": "/assets/character/torso/traditional/female_adult_apron_white.png"            
-            }
+            "file": "/assets/character/torso/traditional/female_adult_apron_white.png"
+          }
         ],
-        "dependsOn": 
-        { 
-          "layer": "body", 
-          "optionIdPrefix": "female" 
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
         }
       },
       {
         "id": "female_cavedress",
-        "name": "Vestidos cavernicolas femeninos",
-        "renderLayer": "apron", 
-        "zIndex": 4,
-        "options": 
-        [
+        "name": "Cavernicolas femeninos",
+        "renderLayer": "apron",
+        "zIndex": 5,
+        "options": [
           {
             "id": "female_caveAge_brown",
             "name": "Vestido de piel Marron",
             "image": "/assets/previews/torso/stoneAge/adult_female_loincloth_brown.png",
-            "file": "/assets/character/torso/stoneAge/adult_female_loincloth_brown.png"            
-            }
+            "file": "/assets/character/torso/stoneAge/adult_female_loincloth_brown.png"
+          }
         ],
-        "dependsOn": 
-        { 
-          "layer": "body", 
-          "optionIdPrefix": "female" 
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
+        }
+      },
+      {
+        "id": "male_cavedress",
+        "name": "Cavernicolas masculinos",
+        "renderLayer": "apron",
+        "zIndex": 5,
+        "options": [
+          {
+            "id": "male_caveAge_brown",
+            "name": "Vestido de piel Marron",
+            "image": "/assets/previews/torso/stoneAge/adult_male_loincloth_brown.png",
+            "file": "/assets/character/torso/stoneAge/adult_male_loincloth_brown.png"
+          }
+        ],
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "male"
         }
       },
       {
         "id": "male_overalls",
         "name": "Overol",
-        "renderLayer": "torso", 
-        "zIndex": 3,
+        "renderLayer": "torso",
+        "zIndex": 4,
         "options": [
-          { 
-            "id": "bottom_bikini", 
-            "name": "Overol naranja", 
-            "image": "/assets/previews/torso/overalls/adult_male_overall_orange.png", 
-            "file": "/assets/character/torso/overalls/adult_male_overall_orange.png" 
-          }                    
+          {
+            "id": "bottom_bikini",
+            "name": "Overol naranja",
+            "image": "/assets/previews/torso/overalls/adult_male_overall_orange.png",
+            "file": "/assets/character/torso/overalls/adult_male_overall_orange.png"
+          }
         ],
-        "dependsOn": 
-        { 
-          "layer": "body", 
-          "optionIdPrefix": "male" 
-        }        
-      } 
-    ]   
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "male"
+        }
+      }
+    ]
   },
   {
     "id": "head",
     "name": "Cabezas",
-    "children": 
-    [
+    "children": [
       {
         "id": "Cabezas",
         "name": "Humanas",
         "renderLayer": "head",
         "zIndex": 5,
-        "options": 
-        [
-          { 
-            "id": "male_adult_light", 
-            "name": "Masculino claro ", 
-            "image": "/assets/previews/head/human/male_adult_light.png", 
-            "file": "/assets/character/head/human/male_adult_light.png", 
-            "syncWith": 
-            { 
-              "layer": "body", 
-              "optionId": "male_body_light" 
-            } 
+        "options": [
+          {
+            "id": "male_adult_light",
+            "name": "Masculino claro ",
+            "image": "/assets/previews/head/human/male_adult_light.png",
+            "file": "/assets/character/head/human/male_adult_light.png",
+            "syncWith": {
+              "layer": "body",
+              "optionId": "male_body_light"
+            }
           },
-          { 
-            "id": "male_adult_amber", 
-            "name": "Masculino Trigueño", 
-            "image": "/assets/previews/head/human/male_adult_amber.png", 
-            "file": "/assets/character/head/human/male_adult_amber.png", 
-            "syncWith": 
-            { 
-              "layer": "body", 
-              "optionId": "male_body_amber" 
-            } 
+          {
+            "id": "male_adult_amber",
+            "name": "Masculino Trigueño",
+            "image": "/assets/previews/head/human/male_adult_amber.png",
+            "file": "/assets/character/head/human/male_adult_amber.png",
+            "syncWith": {
+              "layer": "body",
+              "optionId": "male_body_amber"
+            }
           },
-          { 
-            "id": "male_adult_olive", 
-            "name": "Masculino Moreno Claro", 
-            "image": "/assets/previews/head/human/male_adult_olive.png",            
-            "file": "/assets/character/head/human/male_adult_olive.png", 
-            "syncWith": 
-            { 
-              "layer": "body", 
-              "optionId": "male_body_olive" 
-            } 
+          {
+            "id": "male_adult_olive",
+            "name": "Masculino Moreno Claro",
+            "image": "/assets/previews/head/human/male_adult_olive.png",
+            "file": "/assets/character/head/human/male_adult_olive.png",
+            "syncWith": {
+              "layer": "body",
+              "optionId": "male_body_olive"
+            }
           },
-          { 
-            "id": "male_adult_taupe", 
-            "name": "Masculino Moreno", 
-            "image": "/assets/previews/head/human/male_adult_taupe.png",            
-            "file": "/assets/character/head/human/male_adult_taupe.png", 
-            "syncWith": 
-            { 
-              "layer": "body", 
-              "optionId": "male_body_taupe" 
-            } 
-          },          
-          { 
-            "id": "male_adult_bronze", 
-            "name": "Masculino Bronceado", 
-            "image": "/assets/previews/head/human/male_adult_bronze.png",            
-            "file": "/assets/character/head/human/male_adult_bronze.png", 
-            "syncWith": 
-            { 
-              "layer": "body", 
-              "optionId": "male_body_bronze" 
-            } 
-          },         
-          { 
-            "id": "male_adult_black", 
-            "name": "Masculino Negro", 
-            "image": "/assets/previews/head/human/male_adult_black.png",            
-            "file": "/assets/character/head/human/male_adult_black.png", 
-            "syncWith": 
-            { 
-              "layer": "body", 
-              "optionId": "male_body_black" 
-            } 
+          {
+            "id": "male_adult_taupe",
+            "name": "Masculino Moreno",
+            "image": "/assets/previews/head/human/male_adult_taupe.png",
+            "file": "/assets/character/head/human/male_adult_taupe.png",
+            "syncWith": {
+              "layer": "body",
+              "optionId": "male_body_taupe"
+            }
           },
-          { 
-            "id": "female_adult_light", 
-            "name": "Femenino claro", 
-            "image": "/assets/previews/head/human/female_adult_light.png", 
-            "file": "/assets/character/head/human/female_adult_light.png", 
-            "syncWith": 
-            { 
-              "layer": "body", 
-              "optionId": "female_body_light" 
-            } 
+          {
+            "id": "male_adult_bronze",
+            "name": "Masculino Bronceado",
+            "image": "/assets/previews/head/human/male_adult_bronze.png",
+            "file": "/assets/character/head/human/male_adult_bronze.png",
+            "syncWith": {
+              "layer": "body",
+              "optionId": "male_body_bronze"
+            }
           },
-          { 
-            "id": "female_adult_amber", 
-            "name": "Femenino Trigueño", 
-            "image": "/assets/previews/head/human/female_adult_amber.png", 
-            "file": "/assets/character/head/human/female_adult_amber.png", 
-            "syncWith": 
-            { 
-              "layer": "body", 
-              "optionId": "female_body_amber" 
-            } 
+          {
+            "id": "male_adult_black",
+            "name": "Masculino Negro",
+            "image": "/assets/previews/head/human/male_adult_black.png",
+            "file": "/assets/character/head/human/male_adult_black.png",
+            "syncWith": {
+              "layer": "body",
+              "optionId": "male_body_black"
+            }
           },
-          { 
-            "id": "female_adult_olive", 
-            "name": "Femenino Moreno Claro", 
-            "image": "/assets/previews/head/human/female_adult_olive.png", 
-            "file": "/assets/character/head/human/female_adult_olive.png", 
-            "syncWith": 
-            { 
-              "layer": "body", 
-              "optionId": "female_body_olive" 
-            } 
+          {
+            "id": "female_adult_light",
+            "name": "Femenino claro",
+            "image": "/assets/previews/head/human/female_adult_light.png",
+            "file": "/assets/character/head/human/female_adult_light.png",
+            "syncWith": {
+              "layer": "body",
+              "optionId": "female_body_light"
+            }
           },
-          { 
-            "id": "female_adult_taupe", 
-            "name": "Femenino Moreno", 
-            "image": "/assets/previews/head/human/female_adult_taupe.png",            
-            "file": "/assets/character/head/human/female_adult_taupe.png", 
-            "syncWith": 
-            { 
-              "layer": "body", 
-              "optionId": "female_body_taupe" 
-            } 
+          {
+            "id": "female_adult_amber",
+            "name": "Femenino Trigueño",
+            "image": "/assets/previews/head/human/female_adult_amber.png",
+            "file": "/assets/character/head/human/female_adult_amber.png",
+            "syncWith": {
+              "layer": "body",
+              "optionId": "female_body_amber"
+            }
           },
-          { 
-              "id": "female_adult_black", 
-              "name": "Femenino Negro", 
-              "image": "/assets/previews/head/human/female_adult_black.png",            
-              "file": "/assets/character/head/human/female_adult_black.png", 
-              "syncWith": 
-              { 
-                "layer": "body", 
-                "optionId": "female_body_black" 
-              } 
-            }          
-          ]
-      },          
+          {
+            "id": "female_adult_olive",
+            "name": "Femenino Moreno Claro",
+            "image": "/assets/previews/head/human/female_adult_olive.png",
+            "file": "/assets/character/head/human/female_adult_olive.png",
+            "syncWith": {
+              "layer": "body",
+              "optionId": "female_body_olive"
+            }
+          },
+          {
+            "id": "female_adult_taupe",
+            "name": "Femenino Moreno",
+            "image": "/assets/previews/head/human/female_adult_taupe.png",
+            "file": "/assets/character/head/human/female_adult_taupe.png",
+            "syncWith": {
+              "layer": "body",
+              "optionId": "female_body_taupe"
+            }
+          },
+          {
+            "id": "female_adult_black",
+            "name": "Femenino Negro",
+            "image": "/assets/previews/head/human/female_adult_black.png",
+            "file": "/assets/character/head/human/female_adult_black.png",
+            "syncWith": {
+              "layer": "body",
+              "optionId": "female_body_black"
+            }
+          }
+        ]
+      },
       {
         "id": "headclothes",
         "name": "Accesorios para la cabeza",
         "renderLayer": "head accessory",
         "zIndex": 7,
-        "options": 
-        [
+        "options": [
           {
             "id": "headband lila",
             "name": "Balaca Lila",
@@ -742,63 +747,59 @@
             "id": "headwarp red",
             "name": "Pañoleta Roja con nudo",
             "image": "/assets/previews/top/headclothes/adult_female_red_headwrap.png",
-            "file": "/assets/character/top/headclothes/adult_female_red_headwrap.png"       
+            "file": "/assets/character/top/headclothes/adult_female_red_headwrap.png"
           }
         ]
       },
       {
         "id": "short_hairstyles",
         "name": "Peinados Cortos",
-        "children":             
-        [
+        "children": [
           {
             "id": "adult_curved_top",
             "name": "curvado",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
-                "id": "adult_top_black", 
-                "name": "Negro", 
-                "image": "/assets/previews/hairstyle/adult_short_curved_top_hairstyle_black.png", 
-                "file": "/assets/character/hairstyle/adult_short_curved_top_hairstyle_black.png" 
-              }          
-            ]        
+                "id": "adult_top_black",
+                "name": "Negro",
+                "image": "/assets/previews/hairstyle/adult_short_curved_top_hairstyle_black.png",
+                "file": "/assets/character/hairstyle/adult_short_curved_top_hairstyle_black.png"
+              }
+            ]
           },
           {
             "id": "adult_jewfro",
             "name": "afro natural",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
-                "id": "strawberry", 
-                "name": "Rubio fresa", 
-                "image": "/assets/previews/hairstyle/adult_short_jewfro_strawberry.png", 
-                "file": "/assets/character/hairstyle/adult_short_jewfro_strawberry.png" 
-              },   
+                "id": "strawberry",
+                "name": "Rubio fresa",
+                "image": "/assets/previews/hairstyle/adult_short_jewfro_strawberry.png",
+                "file": "/assets/character/hairstyle/adult_short_jewfro_strawberry.png"
+              },
               {
-                "id": "carrot", 
-                "name": "Rojizo", 
-                "image": "/assets/previews/hairstyle/adult_short_jewfro_carrot.png", 
-                "file": "/assets/character/hairstyle/adult_short_jewfro_carrot.png" 
+                "id": "carrot",
+                "name": "Rojizo",
+                "image": "/assets/previews/hairstyle/adult_short_jewfro_carrot.png",
+                "file": "/assets/character/hairstyle/adult_short_jewfro_carrot.png"
               }
-            ]        
-          },  
+            ]
+          },
           {
             "id": "adult_bunches",
             "name": "con dos coletas",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
-                "id": "dark_brown", 
-                "name": "Marron Oscuro", 
-                "image": "/assets/previews/hairstyle/adult_short_bunches_dark_brown.png", 
-                "file": "/assets/character/hairstyle/adult_short_bunches_dark_brown.png" 
+                "id": "dark_brown",
+                "name": "Marron Oscuro",
+                "image": "/assets/previews/hairstyle/adult_short_bunches_dark_brown.png",
+                "file": "/assets/character/hairstyle/adult_short_bunches_dark_brown.png"
               }
             ]
           },
@@ -807,101 +808,95 @@
             "name": "Peinado corto con Rodete",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
-                "id": "sandy", 
-                "name": "Sandy", 
-                "image": "/assets/previews/hairstyle/adult_short_hight_bun_sandy.png", 
-                "file": "/assets/character/hairstyle/adult_short_hight_bun_sandy.png" 
+                "id": "sandy",
+                "name": "Sandy",
+                "image": "/assets/previews/hairstyle/adult_short_hight_bun_sandy.png",
+                "file": "/assets/character/hairstyle/adult_short_hight_bun_sandy.png"
               },
               {
-                "id": "black", 
-                "name": "Negro", 
-                "image": "/assets/previews/hairstyle/adult_short_hight_bun_black.png", 
-                "file": "/assets/character/hairstyle/adult_short_hight_bun_black.png" 
-              }          
-            ] 
-          },    
+                "id": "black",
+                "name": "Negro",
+                "image": "/assets/previews/hairstyle/adult_short_hight_bun_black.png",
+                "file": "/assets/character/hairstyle/adult_short_hight_bun_black.png"
+              }
+            ]
+          },
           {
             "id": "adult_wavy",
             "name": "Ondulado",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
-                "id": "dark_brown", 
-                "name": "Marron Oscuro", 
-                "image": "/assets/previews/hairstyle/adult_wavy_dark_brown.png", 
-                "file": "/assets/character/hairstyle/adult_wavy_dark_brown.png" 
+                "id": "dark_brown",
+                "name": "Marron Oscuro",
+                "image": "/assets/previews/hairstyle/adult_wavy_dark_brown.png",
+                "file": "/assets/character/hairstyle/adult_wavy_dark_brown.png"
               },
               {
-                "id": "dark_blonde", 
-                "name": "Rubio", 
-                "image": "/assets/previews/hairstyle/adult_wavy_blonde.png", 
-                "file": "/assets/character/hairstyle/adult_wavy_blonde.png" 
-              }          
-            ]        
-          },      
+                "id": "dark_blonde",
+                "name": "Rubio",
+                "image": "/assets/previews/hairstyle/adult_wavy_blonde.png",
+                "file": "/assets/character/hairstyle/adult_wavy_blonde.png"
+              }
+            ]
+          },
           {
             "id": "adult_short_plain_hairstyle",
             "name": "Peinado corto plano",
-            "renderLayer": "hairstyle",       
+            "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
-                "id": "adult_wavy_dark_brown", 
-                "name": "Rojizo", 
-                "image": "/assets/previews/hairstyle/adult_short_plain_carrot.png", 
-                "file": "/assets/character/hairstyle/adult_short_plain_carrot.png" 
-              }                    
-            ]        
+                "id": "adult_wavy_dark_brown",
+                "name": "Rojizo",
+                "image": "/assets/previews/hairstyle/adult_short_plain_carrot.png",
+                "file": "/assets/character/hairstyle/adult_short_plain_carrot.png"
+              }
+            ]
           },
           {
             "id": "adult_bangs_bun_hairstyle",
             "name": "con rodete y flequillo",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
-                "id": "blonde", 
-                "name": "Rubio", 
-                "image": "/assets/previews/hairstyle/adult_bangs_bun_blonde.png", 
-                "file": "/assets/character/hairstyle/adult_bangs_bun_blonde.png" 
+                "id": "blonde",
+                "name": "Rubio",
+                "image": "/assets/previews/hairstyle/adult_bangs_bun_blonde.png",
+                "file": "/assets/character/hairstyle/adult_bangs_bun_blonde.png"
               },
               {
-                "id": "light_brown", 
-                "name": "Marron Claro", 
-                "image": "/assets/previews/hairstyle/adult_bangs_bun_light_brown.png", 
-                "file": "/assets/character/hairstyle/adult_bangs_bun_light_brown.png" 
+                "id": "light_brown",
+                "name": "Marron Claro",
+                "image": "/assets/previews/hairstyle/adult_bangs_bun_light_brown.png",
+                "file": "/assets/character/hairstyle/adult_bangs_bun_light_brown.png"
               }
-            ]     
+            ]
           },
           {
             "id": "adult_short_hight_bun",
             "name": "con Rodete",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
-                "id": "black", 
-                "name": "Negro", 
-                "image": "/assets/previews/hairstyle/adult_short_hight_bun_black.png", 
-                "file": "/assets/character/hairstyle/adult_short_hight_bun_black.png" 
-              }          
-            ]        
+                "id": "black",
+                "name": "Negro",
+                "image": "/assets/previews/hairstyle/adult_short_hight_bun_black.png",
+                "file": "/assets/character/hairstyle/adult_short_hight_bun_black.png"
+              }
+            ]
           },
           {
             "id": "adult_male_quiff",
             "name": "Peinado Tupé",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
                 "id": "silver",
                 "name": "Plateado",
@@ -909,14 +904,13 @@
                 "file": "/assets/character/hairstyle/adult_male_quiff_silver.png"
               }
             ]
-          },      
+          },
           {
             "id": "adult_plain",
             "name": "Plano",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
                 "id": "black",
                 "name": "Negro",
@@ -930,8 +924,7 @@
             "name": "Militar plano",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
                 "id": "black",
                 "name": "Negro",
@@ -942,7 +935,7 @@
                 "id": "blonde",
                 "name": "Rubio",
                 "image": "/assets/previews/hairstyle/adult_flat_top_straight_blonde.png",
-                "file": "/assets/character/hairstyle/adult_flat_top_straight_blonde.png"          
+                "file": "/assets/character/hairstyle/adult_flat_top_straight_blonde.png"
               }
             ]
           },
@@ -951,8 +944,7 @@
             "name": "Natural",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
                 "id": "white",
                 "name": "Blanco",
@@ -963,26 +955,23 @@
           }
         ]
       },
-
       {
         "id": "long_hairstyles",
         "name": "Peinados Largos",
-        "children":             
-        [
+        "children": [
           {
             "id": "adult_long_curved_top",
             "name": "curvado",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
-                "id": "adult_long_curved_top_black", 
-                "name": "Negro", 
-                "image": "/assets/previews/hairstyle/adult_long_curved_top_hairstyle_black.png", 
-                "file": "/assets/character/hairstyle/adult_long_curved_top_hairstyle_black.png" 
-              }          
-            ]        
+                "id": "adult_long_curved_top_black",
+                "name": "Negro",
+                "image": "/assets/previews/hairstyle/adult_long_curved_top_hairstyle_black.png",
+                "file": "/assets/character/hairstyle/adult_long_curved_top_hairstyle_black.png"
+              }
+            ]
           },
           {
             "id": "adult_long_topknot",
@@ -995,9 +984,18 @@
                 "name": "Rojizo",
                 "image": "/assets/previews/hairstyle/adult_long_topknot_carrot.png",
                 "files": [
-                  { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_A.png", "zOffset": 0 },
-                  { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_B.png", "zOffset": 1 },
-                  { "url": "/assets/character/hairstyle/adult_long_topknot_carrot_C.png", "zOffset": 2 }
+                  {
+                    "url": "/assets/character/hairstyle/adult_long_topknot_carrot_A.png",
+                    "zOffset": 0
+                  },
+                  {
+                    "url": "/assets/character/hairstyle/adult_long_topknot_carrot_B.png",
+                    "zOffset": 1
+                  },
+                  {
+                    "url": "/assets/character/hairstyle/adult_long_topknot_carrot_C.png",
+                    "zOffset": 2
+                  }
                 ]
               },
               {
@@ -1005,9 +1003,18 @@
                 "name": "Marron Claro",
                 "image": "/assets/previews/hairstyle/adult_long_topknot_light_brown.png",
                 "files": [
-                  { "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_A.png", "zOffset": 0 },
-                  { "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_B.png", "zOffset": 1 },
-                  { "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_C.png", "zOffset": 2 }
+                  {
+                    "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_A.png",
+                    "zOffset": 0
+                  },
+                  {
+                    "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_B.png",
+                    "zOffset": 1
+                  },
+                  {
+                    "url": "/assets/character/hairstyle/adult_long_topknot_light_brown_C.png",
+                    "zOffset": 2
+                  }
                 ]
               }
             ]
@@ -1017,8 +1024,7 @@
             "name": "Balayage",
             "renderLayer": "hairstyle",
             "zIndex": 6,
-            "options": 
-            [
+            "options": [
               {
                 "id": "blonde",
                 "name": "Rubio",
@@ -1034,63 +1040,113 @@
         "name": "Barba",
         "renderLayer": "beard",
         "zIndex": 6,
-        "options":
-        [
+        "options": [
           {
-            "id": "blonde", 
-            "name": "Rubia", 
-            "image": "/assets/previews/beards/adult_male_basic_beard_blonde.png", 
-            "file": "/assets/character/beards/adult_male_basic_beard_blonde.png" 
+            "id": "blonde",
+            "name": "Rubia",
+            "image": "/assets/previews/beards/adult_male_basic_beard_blonde.png",
+            "file": "/assets/character/beards/adult_male_basic_beard_blonde.png"
           },
           {
-            "id": "gray", 
-            "name": "Gris", 
-            "image": "/assets/previews/beards/adult_male_basic_beard_gray.png", 
-            "file": "/assets/character/beards/adult_male_basic_beard_gray.png" 
+            "id": "gray",
+            "name": "Gris",
+            "image": "/assets/previews/beards/adult_male_basic_beard_gray.png",
+            "file": "/assets/character/beards/adult_male_basic_beard_gray.png"
           }
         ]
       },
       {
         "id": "closed_eyes",
         "name": "Ojos cerrados",
-        "renderLayer": "eyes", 
+        "renderLayer": "eyes",
         "zIndex": 6,
         "options": [
-          { 
-            "id": "closed_amber", 
-            "name": "Trigueños Cerrados", 
-            "image": "/assets/previews/eyes/adult_closed_amber.png", 
-            "file": "/assets/character/eyes/adult_closed_amber.png" 
+          {
+            "id": "closed_amber",
+            "name": "Trigueños Cerrados",
+            "image": "/assets/previews/eyes/adult_closed_amber.png",
+            "file": "/assets/character/eyes/adult_closed_amber.png"
           },
-          { 
-            "id": "closed_taupe", 
-            "name": "Morenos Cerrados", 
-            "image": "/assets/previews/eyes/adult_closed_taupe.png", 
-            "file": "/assets/character/eyes/adult_closed_taupe.png" 
+          {
+            "id": "closed_taupe",
+            "name": "Morenos Cerrados",
+            "image": "/assets/previews/eyes/adult_closed_taupe.png",
+            "file": "/assets/character/eyes/adult_closed_taupe.png"
           },
-          { 
-            "id": "closed_black", 
-            "name": "Negros Cerrados", 
-            "image": "/assets/previews/eyes/adult_closed_black.png", 
-            "file": "/assets/character/eyes/adult_closed_black.png" 
+          {
+            "id": "closed_black",
+            "name": "Negros Cerrados",
+            "image": "/assets/previews/eyes/adult_closed_black.png",
+            "file": "/assets/character/eyes/adult_closed_black.png"
           },
-          { "id": "eye01_black", "name": "Negro", "image": "/assets/previews/eyes/type01_black.png", "file": "/assets/character/eyes/type01_black.png" },
-          { "id": "eye01_blue", "name": "Azul", "image": "/assets/previews/eyes/type01_blue.png", "file": "/assets/character/eyes/type01_blue.png" },
-          { "id": "eye01_brown", "name": "Marron", "image": "/assets/previews/eyes/type01_brown.png", "file": "/assets/character/eyes/type01_brown.png" },
-          { "id": "eye01_green", "name": "Verde", "image": "/assets/previews/eyes/type01_green.png", "file": "/assets/character/eyes/type01_green.png" },
-          { "id": "eye01_pink", "name": "Rosa", "image": "/assets/previews/eyes/type01_pink.png", "file": "/assets/character/eyes/type01_pink.png" }
+          {
+            "id": "eye01_black",
+            "name": "Negro",
+            "image": "/assets/previews/eyes/type01_black.png",
+            "file": "/assets/character/eyes/type01_black.png"
+          },
+          {
+            "id": "eye01_blue",
+            "name": "Azul",
+            "image": "/assets/previews/eyes/type01_blue.png",
+            "file": "/assets/character/eyes/type01_blue.png"
+          },
+          {
+            "id": "eye01_brown",
+            "name": "Marron",
+            "image": "/assets/previews/eyes/type01_brown.png",
+            "file": "/assets/character/eyes/type01_brown.png"
+          },
+          {
+            "id": "eye01_green",
+            "name": "Verde",
+            "image": "/assets/previews/eyes/type01_green.png",
+            "file": "/assets/character/eyes/type01_green.png"
+          },
+          {
+            "id": "eye01_pink",
+            "name": "Rosa",
+            "image": "/assets/previews/eyes/type01_pink.png",
+            "file": "/assets/character/eyes/type01_pink.png"
+          }
         ]
       },
       {
         "id": "eye_color_02",
         "name": "Ojos tipo 02",
-        "renderLayer": "eyes", "zIndex": 6,
+        "renderLayer": "eyes",
+        "zIndex": 6,
         "options": [
-          { "id": "eye02_black", "name": "Negro", "image": "/assets/previews/eyes/type02_black.png", "file": "/assets/character/eyes/type02_black.png" },
-          { "id": "eye02_blue", "name": "Azul", "image": "/assets/previews/eyes/type02_blue.png", "file": "/assets/character/eyes/type02_blue.png" },
-          { "id": "eye02_green", "name": "Verde", "image": "/assets/previews/eyes/type02_green.png", "file": "/assets/character/eyes/type02_green.png" },
-          { "id": "eye02_brown", "name": "Marron", "image": "/assets/previews/eyes/type02_brown.png", "file": "/assets/character/eyes/type02_brown.png" },
-          { "id": "eye02_pink", "name": "Rosa", "image": "/assets/previews/eyes/type02_pink.png", "file": "/assets/character/eyes/type02_pink.png" }
+          {
+            "id": "eye02_black",
+            "name": "Negro",
+            "image": "/assets/previews/eyes/type02_black.png",
+            "file": "/assets/character/eyes/type02_black.png"
+          },
+          {
+            "id": "eye02_blue",
+            "name": "Azul",
+            "image": "/assets/previews/eyes/type02_blue.png",
+            "file": "/assets/character/eyes/type02_blue.png"
+          },
+          {
+            "id": "eye02_green",
+            "name": "Verde",
+            "image": "/assets/previews/eyes/type02_green.png",
+            "file": "/assets/character/eyes/type02_green.png"
+          },
+          {
+            "id": "eye02_brown",
+            "name": "Marron",
+            "image": "/assets/previews/eyes/type02_brown.png",
+            "file": "/assets/character/eyes/type02_brown.png"
+          },
+          {
+            "id": "eye02_pink",
+            "name": "Rosa",
+            "image": "/assets/previews/eyes/type02_pink.png",
+            "file": "/assets/character/eyes/type02_pink.png"
+          }
         ]
       }
     ]
@@ -1098,8 +1154,7 @@
   {
     "id": "legs",
     "name": "Pantalones",
-    "children": 
-    [
+    "children": [
       {
         "id": "male_jeans",
         "name": "Jeans (Masculino)",
@@ -1119,7 +1174,10 @@
             "file": "/assets/character/bottom/pants/adult_male_jeans_green.png"
           }
         ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "male" }
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "male"
+        }
       },
       {
         "id": "male_pants",
@@ -1152,29 +1210,34 @@
             "file": "/assets/character/bottom/pants/adult_male_pants_green.png"
           }
         ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "male" }
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "male"
+        }
       },
       {
         "id": "female_jeans",
         "name": "Jeans Femeninos",
         "renderLayer": "pants",
         "zIndex": 2,
-        "options": 
-        [
-          { 
-            "id": "blue", 
-            "name": "Azul", 
-            "image": "/assets/previews/bottom/pants/adult_jeans_blue.png", 
-            "file": "/assets/character/bottom/pants/adult_female_jeans_blue.png" 
+        "options": [
+          {
+            "id": "blue",
+            "name": "Azul",
+            "image": "/assets/previews/bottom/pants/adult_jeans_blue.png",
+            "file": "/assets/character/bottom/pants/adult_female_jeans_blue.png"
           },
-          { 
-            "id": "light-blue", 
-            "name": "Azul Claro", 
-            "image": "/assets/previews/bottom/pants/adult_female_jeans_light-blue.png", 
-            "file": "/assets/character/bottom/pants/adult_female_jeans_light-blue.png" 
+          {
+            "id": "light-blue",
+            "name": "Azul Claro",
+            "image": "/assets/previews/bottom/pants/adult_female_jeans_light-blue.png",
+            "file": "/assets/character/bottom/pants/adult_female_jeans_light-blue.png"
           }
         ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
+        }
       },
       {
         "id": "female_pants",
@@ -1182,20 +1245,23 @@
         "renderLayer": "pants",
         "zIndex": 2,
         "options": [
-          { 
-            "id": "long_blue", 
-            "name": "Azul Marino", 
-            "image": "/assets/previews/bottom/pants/adult_female_long_pants_navy.png", 
-            "file": "/assets/character/bottom/pants/adult_female_long_pants_navy.png" 
+          {
+            "id": "long_blue",
+            "name": "Azul Marino",
+            "image": "/assets/previews/bottom/pants/adult_female_long_pants_navy.png",
+            "file": "/assets/character/bottom/pants/adult_female_long_pants_navy.png"
           },
           {
             "id": "long_black",
             "name": "Negro",
-            "image": "/assets/previews/bottom/pants/adult_female_long_pants_black.png",  
-            "file": "/assets/character/bottom/pants/adult_female_long_pants_black.png" 
-          }          
+            "image": "/assets/previews/bottom/pants/adult_female_long_pants_black.png",
+            "file": "/assets/character/bottom/pants/adult_female_long_pants_black.png"
+          }
         ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
+        }
       },
       {
         "id": "traditional_skirts_female",
@@ -1203,11 +1269,11 @@
         "renderLayer": "pants",
         "zIndex": 2,
         "options": [
-          { 
-            "id": "adult_female_white_skirt_turquoise_pink_purple", 
-            "name": "Falda tradicional blanca", 
-            "image": "/assets/previews/bottom/traditional/adult_female_white_skirt_turquoise_pink_purple.png", 
-            "file": "/assets/character/bottom/traditional/adult_female_white_skirt_turquoise_pink_purple.png" 
+          {
+            "id": "adult_female_white_skirt_turquoise_pink_purple",
+            "name": "Falda tradicional blanca",
+            "image": "/assets/previews/bottom/traditional/adult_female_white_skirt_turquoise_pink_purple.png",
+            "file": "/assets/character/bottom/traditional/adult_female_white_skirt_turquoise_pink_purple.png"
           },
           {
             "id": "adult_female_yellow_skirt_blue_red",
@@ -1216,7 +1282,10 @@
             "file": "/assets/character/bottom/traditional/adult_female_yellow_skirt_blue_red.png"
           }
         ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "female" }
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
+        }
       },
       {
         "id": "male_shorts",
@@ -1237,42 +1306,46 @@
             "file": "/assets/character/bottom/shorts/adult_male_shorts_gray.png"
           }
         ],
-        "dependsOn": { "layer": "body", "optionIdPrefix": "male" }
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "male"
+        }
       }
     ]
   },
   {
     "id": "male_feetwear",
     "name": "Calzado Masculino",
-    "renderLayer": "feetwear", 
-    "zIndex": 3,
-    "dependsOn": { "layer": "body", "optionIdPrefix": "male" },
-    "children": 
-    [
+    "renderLayer": "feetwear",
+    "zIndex": 4,
+    "dependsOn": {
+      "layer": "body",
+      "optionIdPrefix": "male"
+    },
+    "children": [
       {
         "id": "traditional_feetwear",
         "name": "Tradicional",
         "renderLayer": "feetwear",
-        "zIndex": 3,        
-        "options": 
-        [
-          { 
-            "id": "Alpargata_beige", 
-            "name": "Alpargata", 
-            "image": "/assets/previews/bottom/feetwear/adult_alpargatas.png", 
-            "file": "/assets/character/bottom/feetwear/adult_alpargatas.png" 
+        "zIndex": 4,
+        "options": [
+          {
+            "id": "Alpargata_beige",
+            "name": "Alpargata",
+            "image": "/assets/previews/bottom/feetwear/adult_alpargatas.png",
+            "file": "/assets/character/bottom/feetwear/adult_alpargatas.png"
           },
-          { 
-            "id": "Yellow_shoes", 
-            "name": "Zapatos Amarillos", 
-            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_yellow.png", 
-            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_yellow.png" 
+          {
+            "id": "Yellow_shoes",
+            "name": "Zapatos Amarillos",
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_yellow.png",
+            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_yellow.png"
           },
-          { 
-            "id": "Orange_shoes", 
-            "name": "Zapatos Naranjas", 
-            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_orange.png", 
-            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_orange.png" 
+          {
+            "id": "Orange_shoes",
+            "name": "Zapatos Naranjas",
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_orange.png",
+            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_orange.png"
           },
           {
             "id": "Purple_shoes",
@@ -1292,23 +1365,23 @@
             "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_blue.png",
             "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_blue.png"
           },
-          { 
-            "id": "Green_shoes", 
-            "name": "Zapatos Verdes", 
-            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_green.png", 
-            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_green.png" 
-          },
-          { 
-            "id": "Black_shoes", 
-            "name": "Zapatos Negros", 
-            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_black.png", 
-            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_black.png" 
+          {
+            "id": "Green_shoes",
+            "name": "Zapatos Verdes",
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_green.png",
+            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_green.png"
           },
           {
-            "id": "Black_sandals", 
-            "name": "Sandalias Negras", 
-            "image": "/assets/previews/bottom/feetwear/adult_sandals_black.png", 
-            "file": "/assets/character/bottom/feetwear/adult_male_sandals_black.png" 
+            "id": "Black_shoes",
+            "name": "Zapatos Negros",
+            "image": "/assets/previews/bottom/feetwear/adult_basic_shoes_black.png",
+            "file": "/assets/character/bottom/feetwear/adult_male_basic_shoes_black.png"
+          },
+          {
+            "id": "Black_sandals",
+            "name": "Sandalias Negras",
+            "image": "/assets/previews/bottom/feetwear/adult_sandals_black.png",
+            "file": "/assets/character/bottom/feetwear/adult_male_sandals_black.png"
           }
         ]
       }
@@ -1318,14 +1391,17 @@
     "id": "female_feetwear",
     "name": "Calzado Femenino",
     "renderLayer": "feetwear",
-    "zIndex": 3,
-    "dependsOn": { "layer": "body", "optionIdPrefix": "female" },
+    "zIndex": 4,
+    "dependsOn": {
+      "layer": "body",
+      "optionIdPrefix": "female"
+    },
     "children": [
       {
         "id": "female_traditional_feetwear",
         "name": "Tradicional",
         "renderLayer": "feetwear",
-        "zIndex": 3,
+        "zIndex": 4,
         "options": [
           {
             "id": "Alpargata_beige",
@@ -1358,10 +1434,10 @@
             "file": "/assets/character/bottom/feetwear/adult_sandals_black.png"
           },
           {
-            "id": "Brown_sandals", 
-            "name": "Sandalias Marrones", 
-            "image": "/assets/previews/bottom/feetwear/adult_sandals_brown.png", 
-            "file": "/assets/character/bottom/feetwear/adult_male_sandals_brown.png" 
+            "id": "Brown_sandals",
+            "name": "Sandalias Marrones",
+            "image": "/assets/previews/bottom/feetwear/adult_sandals_brown.png",
+            "file": "/assets/character/bottom/feetwear/adult_male_sandals_brown.png"
           }
         ]
       }
@@ -1377,11 +1453,11 @@
         "renderLayer": "items",
         "zIndex": 8,
         "options": [
-          { 
-            "id": "CardBoard", 
-            "name": "Caja de Carton", 
-            "image": "/assets/previews/items/adult_male_cardboadbox.png", 
-            "file": "/assets/character/items/adult_male_cardboadbox.png" 
+          {
+            "id": "CardBoard",
+            "name": "Caja de Carton",
+            "image": "/assets/previews/items/adult_male_cardboadbox.png",
+            "file": "/assets/character/items/adult_male_cardboadbox.png"
           }
         ]
       },
@@ -1390,21 +1466,19 @@
         "name": "Hachas",
         "renderLayer": "items",
         "zIndex": 8,
-        "options": 
-        [
-          { 
-            "id": "Smash", 
-            "name": "Hacha de choque", 
-            "image": "/assets/previews/items/adult_female_smash_axe.png", 
-            "file": "/assets/character/items/adult_female_smash_axe.png" 
+        "options": [
+          {
+            "id": "Smash",
+            "name": "Hacha de choque",
+            "image": "/assets/previews/items/adult_female_smash_axe.png",
+            "file": "/assets/character/items/adult_female_smash_axe.png"
           },
-          { 
-            "id": "Smash", 
-            "name": "Hacha de choque", 
-            "image": "/assets/previews/items/adult_female_smash_axe.png", 
-            "file": "/assets/character/items/adult_male_smash_axe.png" 
+          {
+            "id": "Smash",
+            "name": "Hueso de choque",
+            "image": "/assets/previews/items/adult_male_smash_bone.png",
+            "file": "/assets/character/items/adult_male_smash_bone.png"
           }
-
         ]
       }
     ]
@@ -1419,14 +1493,34 @@
         "renderLayer": "indicators",
         "zIndex": 20,
         "options": [
-          { 
-            "id": "sleep_sited", 
-            "name": "Sentado Durmiendo", 
-            "image": "/assets/previews/indicators/adult_sleep_sited.png", 
-            "file": "/assets/character/indicators/adult_sleep_sited.png" 
+          {
+            "id": "sleep_sited",
+            "name": "Sentado Durmiendo",
+            "image": "/assets/previews/indicators/adult_sleep_sited.png",
+            "file": "/assets/character/indicators/adult_sleep_sited.png"
           }
         ]
-      }      
+      }
+    ]
+  },
+{
+"id": "indicators",
+"name": "Indicadores",
+"children": [
+  {
+    "id": "Sleeping",
+    "name": "Durmiendo",
+    "renderLayer": "indicators",
+    "zIndex": 20,
+    "options": [
+      {
+        "id": "sleep_sited",
+        "name": "Sentado Durmiendo",
+        "image": "/assets/previews/indicators/adult_sleep_sited.png",
+        "file": "/assets/character/indicators/adult_sleep_sited.png"
+      }
     ]
   }
+]
+}
 ]
