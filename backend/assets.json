@@ -560,7 +560,7 @@
         "zIndex": 5,
         "options": [
           {
-            "id": "female_caveAge_brown",
+            "id": "female_loincloth_brown",
             "name": "Vestido de piel Marron",
             "image": "/assets/previews/torso/stoneAge/adult_female_loincloth_brown.png",
             "file": "/assets/character/torso/stoneAge/adult_female_loincloth_brown.png"
@@ -578,7 +578,7 @@
         "zIndex": 5,
         "options": [
           {
-            "id": "male_caveAge_brown",
+            "id": "male_loincloth_brown",
             "name": "Vestido de piel Marron",
             "image": "/assets/previews/torso/stoneAge/adult_male_loincloth_brown.png",
             "file": "/assets/character/torso/stoneAge/adult_male_loincloth_brown.png"
@@ -587,6 +587,24 @@
         "dependsOn": {
           "layer": "body",
           "optionIdPrefix": "male"
+        }
+      },
+            {
+        "id": "female_classicalAgeDress",
+        "name": "Clasicas femeninas",
+        "renderLayer": "apron",
+        "zIndex": 5,
+        "options": [
+          {
+            "id": "female_tunic_white",
+            "name": "Tunica Clasica Griega Blanca",
+            "image": "/assets/previews/torso/classicalAge/adult_female_tunic_white.png",
+            "file": "/assets/character/torso/classicalAge/adult_female_tunic_white.png"
+          }
+        ],
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
         }
       },
       {
