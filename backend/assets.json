@@ -588,8 +588,26 @@
           "layer": "body",
           "optionIdPrefix": "male"
         }
+      },      
+      {
+        "id": "female_acientHistory",
+        "name": "Antiguos femeninos",
+        "renderLayer": "apron",
+        "zIndex": 5,
+        "options": [
+          {
+            "id": "female_kalasiris_white",
+            "name": "Kalasiris Blanco",
+            "image": "/assets/previews/torso/ancientHistory/adult_female_kalasiris_white.png",
+            "file": "/assets/character/torso/ancientHistory/adult_female_kalasiris_white.png"
+          }
+        ],
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
+        }
       },
-            {
+      {
         "id": "female_classicalAgeDress",
         "name": "Clasicas femeninas",
         "renderLayer": "apron",
@@ -766,6 +784,12 @@
             "name": "Pañoleta Roja con nudo",
             "image": "/assets/previews/top/headclothes/adult_female_red_headwrap.png",
             "file": "/assets/character/top/headclothes/adult_female_red_headwrap.png"
+          },
+          {
+            "id": "headcap black",
+            "name": "Gorra Negra",
+            "image": "/assets/previews/top/headclothes/adult_black_cap.png",
+            "file": "/assets/character/top/headclothes/adult_black_cap.png"
           }
         ]
       },
