@@ -582,6 +582,12 @@
             "name": "Vestido de piel Marron",
             "image": "/assets/previews/torso/stoneAge/adult_male_loincloth_brown.png",
             "file": "/assets/character/torso/stoneAge/adult_male_loincloth_brown.png"
+          },
+          {
+            "id": "male_fursTunic_brown",
+            "name": "Tunica de piel Marron",
+            "image": "/assets/previews/torso/stoneAge/adult_male_fursTunic_brown.png",
+            "file": "/assets/character/torso/stoneAge/adult_male_fursTunic_brown.png"
           }
         ],
         "dependsOn": {
