@@ -1522,10 +1522,16 @@
             "file": "/assets/character/items/adult_female_smash_axe.png"
           },
           {
-            "id": "Smash",
+            "id": "SmashBone",
             "name": "Hueso de choque",
             "image": "/assets/previews/items/adult_male_smash_bone.png",
             "file": "/assets/character/items/adult_male_smash_bone.png"
+          },
+          {
+            "id": "SmashStoneAxe",
+            "name": "Hacha de Piedra",
+            "image": "/assets/previews/items/adult_male_smash_stoneAxe.png",
+            "file": "/assets/character/items/adult_male_smash_stoneAxe.png"
           }
         ]
       }
