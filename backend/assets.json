@@ -357,13 +357,19 @@
         "id": "traditional_hats",
         "name": "Sombreros tradicionales",
         "renderLayer": "colombian hats",
-        "zIndex": 5,
+        "zIndex": 7,
         "options": [
           {
             "id": "adult_wide-brimmed_hat",
             "name": "Aguadeño Beige",
             "image": "/assets/previews/top/traditional/adult_wide-brimmed_hat_beige.png",
             "file": "/assets/character/top/traditional/adult_wide-brimmed_hat_beige.png"
+          },
+          {
+            "id": "adult_female_strawHat",
+            "name": "Sombrero de Paja",
+            "image": "/assets/previews/top/traditional/adult_female_strawHat.png",
+            "file": "/assets/character/top/traditional/adult_female_strawHat.png"
           }
         ]
       },
@@ -594,7 +600,7 @@
           "layer": "body",
           "optionIdPrefix": "male"
         }
-      },      
+      },
       {
         "id": "female_acientHistory",
         "name": "Antiguos femeninos",
@@ -624,6 +630,24 @@
             "name": "Tunica Clasica Griega Blanca",
             "image": "/assets/previews/torso/classicalAge/adult_female_tunic_white.png",
             "file": "/assets/character/torso/classicalAge/adult_female_tunic_white.png"
+          }
+        ],
+        "dependsOn": {
+          "layer": "body",
+          "optionIdPrefix": "female"
+        }
+      },
+      {
+        "id": "female_classicalAgeArmors",
+        "name": "Clasicas femeninas",
+        "renderLayer": "apron",
+        "zIndex": 5,
+        "options": [
+          {
+            "id": "adult_female_armor_gold",
+            "name": "Armadura Clasica Griega Dorada",
+            "image": "/assets/previews/torso/classicalAge/adult_female_armor_gold.png",
+            "file": "/assets/character/torso/classicalAge/adult_female_armor_gold.png"
           }
         ],
         "dependsOn": {
@@ -797,6 +821,20 @@
             "image": "/assets/previews/top/headclothes/adult_black_cap.png",
             "file": "/assets/character/top/headclothes/adult_black_cap.png"
           }
+        ]
+      },
+      {
+        "id": "Helmets",
+        "name": "Cascos",
+        "renderLayer": "head accessory",
+        "zIndex": 7,
+        "options": [
+          {
+            "id": "Helmet gold",
+            "name": "Yelmo dorado",
+            "image": "/assets/previews/top/classicalAge/adult_female_helmet_gold.png",
+            "file": "/assets/character/top/classicalAge/adult_female_helmet_gold.png"
+          }          
         ]
       },
       {
@@ -1536,6 +1574,26 @@
         ]
       }
     ]
+  },  
+  {
+    "id": "packs",
+    "name": "Packs",
+    "children": [
+      {
+        "id": "packs",
+        "name": "Bolsas y Maletines",
+        "renderLayer": "packs",
+        "zIndex": 8,
+        "options": [
+          {
+            "id": "Bolso Terciado",
+            "name": "Carriel",
+            "image": "/assets/previews/pack/adult_female_sideBag_leather.png",
+            "file": "/assets/character/pack/adult_female_sideBag_leather.png"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "indicators",
@@ -1557,24 +1615,24 @@
       }
     ]
   },
-{
-"id": "indicators",
-"name": "Indicadores",
-"children": [
   {
-    "id": "Sleeping",
-    "name": "Durmiendo",
-    "renderLayer": "indicators",
-    "zIndex": 20,
-    "options": [
+    "id": "indicators",
+    "name": "Indicadores",
+    "children": [
       {
-        "id": "sleep_sited",
-        "name": "Sentado Durmiendo",
-        "image": "/assets/previews/indicators/adult_sleep_sited.png",
-        "file": "/assets/character/indicators/adult_sleep_sited.png"
+        "id": "Sleeping",
+        "name": "Durmiendo",
+        "renderLayer": "indicators",
+        "zIndex": 20,
+        "options": [
+          {
+            "id": "sleep_sited",
+            "name": "Sentado Durmiendo",
+            "image": "/assets/previews/indicators/adult_sleep_sited.png",
+            "file": "/assets/character/indicators/adult_sleep_sited.png"
+          }
+        ]
       }
     ]
   }
-]
-}
 ]
