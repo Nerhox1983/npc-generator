@@ -636,7 +636,7 @@
           "layer": "body",
           "optionIdPrefix": "female"
         }
-      },
+      },      
       {
         "id": "female_classicalAgeArmors",
         "name": "Clasicas femeninas",
@@ -644,8 +644,8 @@
         "zIndex": 5,
         "options": [
           {
-            "id": "adult_female_armor_gold",
-            "name": "Armadura Clasica Griega Dorada",
+            "id": "adult_female_muscle_cuirass",
+            "name": "Coraza musculada dorada",
             "image": "/assets/previews/torso/classicalAge/adult_female_armor_gold.png",
             "file": "/assets/character/torso/classicalAge/adult_female_armor_gold.png"
           }
@@ -830,8 +830,8 @@
         "zIndex": 7,
         "options": [
           {
-            "id": "Helmet gold",
-            "name": "Yelmo dorado",
+            "id": "Corinthian helmet gold",
+            "name": "Corintio dorado",
             "image": "/assets/previews/top/classicalAge/adult_female_helmet_gold.png",
             "file": "/assets/character/top/classicalAge/adult_female_helmet_gold.png"
           }          
@@ -1548,13 +1548,27 @@
         ]
       },
       {
-        "id": "axes",
-        "name": "Hachas",
+        "id": "Shields",
+        "name": "Escudos",
         "renderLayer": "items",
         "zIndex": 8,
+        "options": [          
+          {
+            "id": "Clasical_Hoplon_gold",
+            "name": "Aspis Dorado",
+            "image": "/assets/previews/items/adult_female_shield_gold.png",
+            "file": "/assets/character/items/adult_female_shield_gold.png"
+          }
+        ]
+      },
+      {
+        "id": "Weapons",
+        "name": "Armas",
+        "renderLayer": "items",
+        "zIndex": 9,
         "options": [
           {
-            "id": "Smash",
+            "id": "Axe",
             "name": "Hacha de choque",
             "image": "/assets/previews/items/adult_female_smash_axe.png",
             "file": "/assets/character/items/adult_female_smash_axe.png"
@@ -1570,6 +1584,12 @@
             "name": "Hacha de Piedra",
             "image": "/assets/previews/items/adult_male_smash_stoneAxe.png",
             "file": "/assets/character/items/adult_male_smash_stoneAxe.png"
+          },          
+          {
+            "id": "Clasical_spear_brown",
+            "name": "Lanza de Madera en mano izquierda",
+            "image": "/assets/previews/items/adult_female_spear_brown_left.png",
+            "file": "/assets/character/items/adult_female_spear_brown_left.png"
           }
         ]
       }
